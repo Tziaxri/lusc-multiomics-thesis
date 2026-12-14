@@ -1,0 +1,384 @@
+macro	canonical	spec	thesis_v11_4	thesis_status	claim_id	category	label	source
+nEligible	494	int	494	match	C00	headline	Eligible tumours	v113/inputs_manifest.tsv
+nSubtypeClassical	199	int	199	match	C01	headline	Subtype classical	v113/inputs_manifest.tsv
+nSubtypeBasal	123	int	123	match	C01	headline	Subtype basal	v113/inputs_manifest.tsv
+nSubtypeSecretory	120	int	120	match	C01	headline	Subtype secretory	v113/inputs_manifest.tsv
+nSubtypePrimitive	52	int	52	match	C01	headline	Subtype primitive	v113/inputs_manifest.tsv
+nBenchmark	329	int	329	match	C02	headline	Three-view tumours with DNA labels	nrf2_label_summary.tsv
+nNRFtwoAltered	145	int	145	match	C03	headline	NRF2 altered	nrf2_label_summary.tsv
+nNRFtwoProfiled	476	int	476	match	C03	headline	NRF2 profiled	nrf2_label_summary.tsv
+pctNRFtwoAltered	30.5	d1	30.5	match	C04	headline	NRF2 prevalence (%)	nrf2_label_summary.tsv
+nBenchmarkAltered	95	int	95	match	C05	headline	Benchmark altered	nrf2_label_summary.tsv
+nAlteredClassical	119	int	119	match	C06	headline	Altered classical tumours	v113/tumour_annotation.tsv
+nWildtypeClassical	74	int	74	match	C07	headline	Wild-type classical	v113/tumour_annotation.tsv
+nWildtype	331	int	331	match	C07	headline	Wild-type total	v113/tumour_annotation.tsv
+nGenesTested	18064	int	18064	match	C08	headline	RNA genes tested	de_s18/paired_limma_trend_RNA.tsv
+nGenesUp	2564	int	2564	match	C09	headline	RNA up (FDR<0.05, log2FC>=1)	de_s18/paired_limma_trend_RNA.tsv
+nGenesDown	3536	int	3536	match	C09	headline	RNA down	de_s18/paired_limma_trend_RNA.tsv
+nMirTested	416	int	416	match	C10	headline	microRNA precursors tested	de_s18/paired_limma_trend_miRNA.tsv
+nMirChanged	133	int	133	match	C10	headline	microRNA precursors changed	de_s18/paired_limma_trend_miRNA.tsv
+nCpGsTested	4621	int	4621	match	C11	headline	CpGs tested (paired)	omics/methylation_context.tsv
+nIslandGained	1624	int	1624	match	C12	headline	Island CpGs gained	omics/methylation_context.tsv
+orIslandGained	4.13	d2	4.13	match	C13	headline	Island OR (gained)	omics/methylation_context.tsv
+pctPromoterNegRho	70.0	d0	70	match	C14	headline	Promoter CpGs with negative rho (%)	omics/methylation_cis_summary.tsv
+nMirTargetAnalysis	117	int	117	match	C15	headline	miRNA precursors in target analysis	omics/mirna_target_control.tsv
+nMirTwoHundredExcess	2	int	2	match	C16	headline	miR-200 members with target excess	omics/mirna_target_control.tsv
+namesMirTwoHundredExcess	mir-200b, mir-429	str	mir-200b, mir-429	match	C16	headline	miR-200 members with target excess (names)	omics/mirna_target_control.tsv
+nMirTwoHundredZEB	5	int	5	match	C17	headline	miR-200 members negatively correlated with ZEB1 and ZEB2	omics/mirna_target_pairs.tsv
+etaFOneSubtype	0.61	d2	0.61	match	C18	headline	Factor 1 eta2 subtype	mofa_covariates.tsv
+etaFFiveSubtype	0.5	d2	0.5	match	C19	headline	Factor 5 eta2 subtype	mofa_covariates.tsv
+rhoFThreeIsland	-0.91	d2	-0.91	match	C20	headline	F3 vs island score rho	v113/tumour_annotation.tsv + v113/methylome_scores.tsv
+rhoFFourPurity	-0.75	d2	-0.75	match	C21	headline	F4 vs ESTIMATE purity rho	v113/tumour_annotation.tsv
+rhoIslandPurity	0.42	d2	0.42	match	C22	headline	Island score vs purity rho	v113/tumour_annotation.tsv + v113/methylome_scores.tsv
+diffFOne	0.95	d2	0.95	match	C23	headline	Factor1 unadjusted difference (SD)	mofa_associations.tsv
+diffFTwo	-0.72	d2	-0.72	match	C24	headline	Factor2 unadjusted difference (SD)	mofa_associations.tsv
+diffFSix	-0.7	d2	-0.7	match	C25	headline	Factor6 unadjusted difference (SD)	mofa_associations.tsv
+adjFOne	0.01	d2	0.01	match	C26	headline	Factor1 adjusted difference (SD)	mofa_associations.tsv
+adjFTwo	-0.58	d2	-0.58	match	C27	headline	Factor2 adjusted difference (SD)	mofa_associations.tsv
+adjFSix	-0.56	d2	-0.56	match	C28	headline	Factor6 adjusted difference (SD)	mofa_associations.tsv
+adjFFive	-0.25	d2	-0.25	match	C29	headline	Factor5 adjusted difference (SD)	mofa_associations.tsv
+qAdjFFive	0.017	d3	0.017	match	C30	headline	Factor 5 adjusted FDR	mofa_associations.tsv
+nCoxFactorOS	478	int	478	match	C31	headline	Factor Cox OS n	survival/factor_refits.tsv
+nCoxFactorOSEvents	206	int	206	match	C31	headline	Factor Cox OS events	survival/factor_refits.tsv
+minFdrCoxFactorOS	0.2	d2	0.2	match	C32	headline	Factor Cox OS min FDR (adjusted)	survival/factor_refits.tsv
+hrCoxFactorNominalMin	1.17	d2	1.17	match	C33	headline	Nominal factor HR range F3/F4/F9, lower	survival/factor_refits.tsv
+hrCoxFactorNominalMax	1.25	d2	1.25	match	C33	headline	Nominal factor HR range F3/F4/F9, upper	survival/factor_refits.tsv
+nNRFtwoOS	469	int	469	match	C34	headline	NRF2 OS n	nrf2_survival.tsv
+nNRFtwoOSDeaths	198	int	198	match	C34	headline	NRF2 OS deaths	nrf2_survival.tsv
+aurocENthree	0.922	d3	0.922	match	C35	headline	AUROC Elastic net (3 views)	bench_eval/benchmark_metrics.tsv
+aurocENrna	0.913	d3	0.913	match	C36	headline	AUROC Elastic net (RNA)	bench_eval/benchmark_metrics.tsv
+aurocTargetScore	0.914	d3	0.914	match	C37	headline	AUROC Target score (19 genes)	bench_eval/benchmark_metrics.tsv
+aurocMOGONET	0.842	d3	0.842	match	C38	headline	AUROC MOGONET (3 views)	bench_eval/benchmark_metrics.tsv
+aurocSubtype	0.825	d3	0.825	match	C39	headline	AUROC Subtype only	bench_eval/benchmark_metrics.tsv
+dAurocENthree	0.009	d3	0.009	match	C40	headline	Delta AUROC Elastic net (3 views) vs elastic net (RNA) estimate	bench_eval/benchmark_metrics.tsv
+dAurocENthreeLo	-0.016	d3	-0.016	match	C40	headline	Delta AUROC Elastic net (3 views) vs elastic net (RNA) Lo	bench_eval/benchmark_metrics.tsv
+dAurocENthreeHi	0.034	d3	0.034	match	C40	headline	Delta AUROC Elastic net (3 views) vs elastic net (RNA) Hi	bench_eval/benchmark_metrics.tsv
+dAurocMOGONET	-0.071	d3	-0.071	match	C41	headline	Delta AUROC MOGONET (3 views) vs elastic net (RNA) estimate	bench_eval/benchmark_metrics.tsv
+dAurocMOGONETLo	-0.116	d3	-0.116	match	C41	headline	Delta AUROC MOGONET (3 views) vs elastic net (RNA) Lo	bench_eval/benchmark_metrics.tsv
+dAurocMOGONETHi	-0.027	d3	-0.027	match	C41	headline	Delta AUROC MOGONET (3 views) vs elastic net (RNA) Hi	bench_eval/benchmark_metrics.tsv
+aurocMOGONETpooled	0.88	d3	0.88	match	C42	headline	MOGONET pooled AUROC	bench_eval/benchmark_metrics.tsv
+pctSOXtwoAmpClassical	65.0	d0	66	corrected_in_v11.5	C43	headline	SOX2 amplification in classical (%) [v11.4 Fig 3.5 note prints 66; 127/194 = 65.5%]	v113/subtype_tracks.tsv
+nGenesFactorCorr	17452	int	17452	match	C44	headline	Genes ranked for factor correlations	factor_gene_correlations.tsv
+nMogonetRnaPositive	403	int	403	match	C45	headline	RNA features with positive MOGONET importance	bench_biomarkers/biomarkers_mogonet.tsv
+nMogonetRna	2281	int	2281	match	C45	headline	RNA features in MOGONET	bench_biomarkers/biomarkers_mogonet.tsv
+nValidOS	487	int	487	match	C46	headline	Valid-OS patients	v113/tumour_annotation.tsv
+nStageOneTwo	394	int	394	match	C47	headline	Stage I-II among valid-OS	v113/tumour_annotation.tsv
+nStageOne	241	int	241	match	C57	headline	Stage I among valid-OS	v113/tumour_annotation.tsv
+nStageTwo	153	int	153	match	C57	headline	Stage II among valid-OS	v113/tumour_annotation.tsv
+pctStageOneTwo	81.0	d0	81	match	C57	headline	Stage I-II among valid-OS (%)	v113/tumour_annotation.tsv
+nClinCoxOS	424	int	424	match	C48	headline	Clinical Cox OS n	survival/clinical_cox.tsv
+nClinCoxOSDeaths	186	int	186	match	C48	headline	Clinical Cox OS deaths	survival/clinical_cox.tsv
+hrAgeTen	1.24	d2	1.24	match	C49	headline	Clinical Cox OS age10 hr	survival/clinical_cox.tsv
+hrAgeTenLo	1.04	d2	1.04	match	C49	headline	Clinical Cox OS age10 lo	survival/clinical_cox.tsv
+hrAgeTenHi	1.49	d2	1.49	match	C49	headline	Clinical Cox OS age10 hi	survival/clinical_cox.tsv
+hrStageThreeFour	1.55	d2	1.55	match	C50	headline	Clinical Cox OS stage3III-IV hr	survival/clinical_cox.tsv
+hrStageThreeFourLo	1.07	d2	1.07	match	C50	headline	Clinical Cox OS stage3III-IV lo	survival/clinical_cox.tsv
+hrStageThreeFourHi	2.25	d2	2.25	match	C50	headline	Clinical Cox OS stage3III-IV hi	survival/clinical_cox.tsv
+nGOBPTested	3885	int	3885	match	C51	headline	GOBP sets tested	enrichment_de.tsv
+nKEGGTested	174	int	174	match	C51	headline	KEGG sets tested	enrichment_de.tsv
+nGOBPSig	1391	int	1391	match	C51	headline	GOBP sets FDR<0.05	enrichment_de.tsv
+nKEGGSig	61	int	61	match	C51	headline	KEGG sets FDR<0.05	enrichment_de.tsv
+rTwoFTwoMethylation	11.1	d1	11.1	match	C53	headline	Factor 2 methylation R2 (%)	mofa_factor_atlas.tsv
+stableSeedsFOne	9	int	9	match	C53	headline	Factor 1 stable seeds (of 9)	mofa_factor_atlas.tsv
+stableSeedsFTwo	9	int	9	match	C53	headline	Factor 2 stable seeds (of 9)	mofa_factor_atlas.tsv
+stableSeedsFFive	9	int	9	match	C53	headline	Factor 5 stable seeds (of 9)	mofa_factor_atlas.tsv
+stableSeedsFThirteen	9	int	9	match	C53	headline	Factor 13 stable seeds (of 9)	mofa_factor_atlas.tsv
+stableSeedsFSix	5	int	5	match	C53	headline	Factor 6 stable seeds (of 9)	mofa_factor_atlas.tsv
+stableSeedsFEleven	1	int	1	match	C53	headline	Factor 11 stable seeds (of 9)	mofa_factor_atlas.tsv
+rTwoTotalRNA	44.1	d1	44.1	match	C54	headline	MOFA2 total R2 mRNA (%)	mofa_fit_summary.tsv
+rTwoTotalMethylation	44.9	d1	44.9	match	C54	headline	MOFA2 total R2 methylation (%)	mofa_fit_summary.tsv
+rTwoTotalMiRNA	31.5	d1	31.5	match	C54	headline	MOFA2 total R2 miRNA (%)	mofa_fit_summary.tsv
+nIterMin	427	int	427	match	C55	headline	MOFA2 iterations_min across 10 seeds	mofa_fit_summary.tsv
+nIterMax	651	int	651	match	C55	headline	MOFA2 iterations_max across 10 seeds	mofa_fit_summary.tsv
+nActiveFactorsMin	12	int	12	match	C55	headline	MOFA2 active_factors_min across 10 seeds	mofa_fit_summary.tsv
+nActiveFactorsMax	13	int	13	match	C55	headline	MOFA2 active_factors_max across 10 seeds	mofa_fit_summary.tsv
+nSmokersCurrent	131	int	131	match	C56	headline	Current smokers among valid-OS	LUNG/lung tobacco_smoking_history
+nSmokersFormer	327	int	327	match	C56	headline	Reformed smokers among valid-OS	LUNG/lung tobacco_smoking_history
+nSmokersEver	458	int	458	match	C56	headline	Current + former smokers among valid-OS	LUNG/lung tobacco_smoking_history
+pctSmokersEver	94.0	d0	94	match	C56	headline	Current + former smokers (%)	LUNG/lung tobacco_smoking_history
+nRawGenes	20531	int	20531	match	C52	headline	Raw benchmark rows: exp	LUNG/exp
+nRawMirnas	1046	int	1046	match	C52	headline	Raw benchmark rows: mirna	LUNG/mirna
+nRawCpGs	5000	int	5000	match	C52	headline	Raw benchmark rows: methy	LUNG/methy
+robEndpointsCdrOsN	487	int		new_in_v11.5	RE	robustness	endpoints: cdr_os_n	robustness/endpoints/key_numbers.json:cdr_os_n
+robEndpointsCdrOsEvents	208	int		new_in_v11.5	RE	robustness	endpoints: cdr_os_events	robustness/endpoints/key_numbers.json:cdr_os_events
+robEndpointsCdrDssN	437	int		new_in_v11.5	RE	robustness	endpoints: cdr_dss_n	robustness/endpoints/key_numbers.json:cdr_dss_n
+robEndpointsCdrDssEvents	85	int		new_in_v11.5	RE	robustness	endpoints: cdr_dss_events	robustness/endpoints/key_numbers.json:cdr_dss_events
+robEndpointsCdrPfiN	488	int		new_in_v11.5	RE	robustness	endpoints: cdr_pfi_n	robustness/endpoints/key_numbers.json:cdr_pfi_n
+robEndpointsCdrPfiEvents	144	int		new_in_v11.5	RE	robustness	endpoints: cdr_pfi_events	robustness/endpoints/key_numbers.json:cdr_pfi_events
+robEndpointsDeathsCancer	87	int		new_in_v11.5	RE	robustness	endpoints: deaths_cancer	robustness/endpoints/key_numbers.json:deaths_cancer
+robEndpointsDeathsOther	75	int		new_in_v11.5	RE	robustness	endpoints: deaths_other	robustness/endpoints/key_numbers.json:deaths_other
+robEndpointsDeathsUnknown	50	int		new_in_v11.5	RE	robustness	endpoints: deaths_unknown	robustness/endpoints/key_numbers.json:deaths_unknown
+robEndpointsShareOtherOfKnown	0.463	s4		new_in_v11.5	RE	robustness	endpoints: share_other_of_known	robustness/endpoints/key_numbers.json:share_other_of_known
+robEndpointsMedianFollowupMonths	36.14	s4		new_in_v11.5	RE	robustness	endpoints: median_followup_months	robustness/endpoints/key_numbers.json:median_followup_months
+robEndpointsOsFivey	0.478	s4		new_in_v11.5	RE	robustness	endpoints: os_5y	robustness/endpoints/key_numbers.json:os_5y
+robEndpointsDssFivey	0.6936	s4		new_in_v11.5	RE	robustness	endpoints: dss_5y	robustness/endpoints/key_numbers.json:dss_5y
+robEndpointsPfiFivey	0.5445	s4		new_in_v11.5	RE	robustness	endpoints: pfi_5y	robustness/endpoints/key_numbers.json:pfi_5y
+robEndpointsOsPrimitiveVsBasalHR	1.704	s4		new_in_v11.5	RE	robustness	endpoints: os_primitive_vs_basal_HR	robustness/endpoints/key_numbers.json:os_primitive_vs_basal_HR
+robEndpointsOsPrimitiveVsBasalLo	1.013	s4		new_in_v11.5	RE	robustness	endpoints: os_primitive_vs_basal_lo	robustness/endpoints/key_numbers.json:os_primitive_vs_basal_lo
+robEndpointsOsPrimitiveVsBasalHi	2.864	s4		new_in_v11.5	RE	robustness	endpoints: os_primitive_vs_basal_hi	robustness/endpoints/key_numbers.json:os_primitive_vs_basal_hi
+robEndpointsOsPrimitiveVsBasalP	0.04442	s4		new_in_v11.5	RE	robustness	endpoints: os_primitive_vs_basal_p	robustness/endpoints/key_numbers.json:os_primitive_vs_basal_p
+robEndpointsOsSecretoryVsBasalHR	1.699	s4		new_in_v11.5	RE	robustness	endpoints: os_secretory_vs_basal_HR	robustness/endpoints/key_numbers.json:os_secretory_vs_basal_HR
+robEndpointsOsSecretoryVsBasalLo	1.101	s4		new_in_v11.5	RE	robustness	endpoints: os_secretory_vs_basal_lo	robustness/endpoints/key_numbers.json:os_secretory_vs_basal_lo
+robEndpointsOsSecretoryVsBasalHi	2.621	s4		new_in_v11.5	RE	robustness	endpoints: os_secretory_vs_basal_hi	robustness/endpoints/key_numbers.json:os_secretory_vs_basal_hi
+robEndpointsOsSecretoryVsBasalP	0.01664	s4		new_in_v11.5	RE	robustness	endpoints: os_secretory_vs_basal_p	robustness/endpoints/key_numbers.json:os_secretory_vs_basal_p
+robEndpointsOsClassicalVsBasalHR	1.332	s4		new_in_v11.5	RE	robustness	endpoints: os_classical_vs_basal_HR	robustness/endpoints/key_numbers.json:os_classical_vs_basal_HR
+robEndpointsOsClassicalVsBasalLo	0.9121	s4		new_in_v11.5	RE	robustness	endpoints: os_classical_vs_basal_lo	robustness/endpoints/key_numbers.json:os_classical_vs_basal_lo
+robEndpointsOsClassicalVsBasalHi	1.946	s4		new_in_v11.5	RE	robustness	endpoints: os_classical_vs_basal_hi	robustness/endpoints/key_numbers.json:os_classical_vs_basal_hi
+robEndpointsOsClassicalVsBasalP	0.1379	s4		new_in_v11.5	RE	robustness	endpoints: os_classical_vs_basal_p	robustness/endpoints/key_numbers.json:os_classical_vs_basal_p
+robEndpointsOsNModels	478	int		new_in_v11.5	RE	robustness	endpoints: os_n_models	robustness/endpoints/key_numbers.json:os_n_models
+robEndpointsOsEventsModels	206	int		new_in_v11.5	RE	robustness	endpoints: os_events_models	robustness/endpoints/key_numbers.json:os_events_models
+robEndpointsOsFactorsFdrLtZeroZeroFive		str		new_in_v11.5	RE	robustness	endpoints: os_factors_fdr_lt_0.05	robustness/endpoints/key_numbers.json:os_factors_fdr_lt_0.05
+robEndpointsOsNrfTwoAlteredHR	1.032	s4		new_in_v11.5	RE	robustness	endpoints: os_nrf2_altered_HR	robustness/endpoints/key_numbers.json:os_nrf2_altered_HR
+robEndpointsOsNrfTwoAlteredP	0.8404	s4		new_in_v11.5	RE	robustness	endpoints: os_nrf2_altered_p	robustness/endpoints/key_numbers.json:os_nrf2_altered_p
+robEndpointsDssPrimitiveVsBasalHR	3.681	s4		new_in_v11.5	RE	robustness	endpoints: dss_primitive_vs_basal_HR	robustness/endpoints/key_numbers.json:dss_primitive_vs_basal_HR
+robEndpointsDssPrimitiveVsBasalLo	1.697	s4		new_in_v11.5	RE	robustness	endpoints: dss_primitive_vs_basal_lo	robustness/endpoints/key_numbers.json:dss_primitive_vs_basal_lo
+robEndpointsDssPrimitiveVsBasalHi	7.982	s4		new_in_v11.5	RE	robustness	endpoints: dss_primitive_vs_basal_hi	robustness/endpoints/key_numbers.json:dss_primitive_vs_basal_hi
+robEndpointsDssPrimitiveVsBasalP	0.0009687	s4		new_in_v11.5	RE	robustness	endpoints: dss_primitive_vs_basal_p	robustness/endpoints/key_numbers.json:dss_primitive_vs_basal_p
+robEndpointsDssSecretoryVsBasalHR	2.956	s4		new_in_v11.5	RE	robustness	endpoints: dss_secretory_vs_basal_HR	robustness/endpoints/key_numbers.json:dss_secretory_vs_basal_HR
+robEndpointsDssSecretoryVsBasalLo	1.456	s4		new_in_v11.5	RE	robustness	endpoints: dss_secretory_vs_basal_lo	robustness/endpoints/key_numbers.json:dss_secretory_vs_basal_lo
+robEndpointsDssSecretoryVsBasalHi	5.999	s4		new_in_v11.5	RE	robustness	endpoints: dss_secretory_vs_basal_hi	robustness/endpoints/key_numbers.json:dss_secretory_vs_basal_hi
+robEndpointsDssSecretoryVsBasalP	0.002695	s4		new_in_v11.5	RE	robustness	endpoints: dss_secretory_vs_basal_p	robustness/endpoints/key_numbers.json:dss_secretory_vs_basal_p
+robEndpointsDssClassicalVsBasalHR	1.54	s4		new_in_v11.5	RE	robustness	endpoints: dss_classical_vs_basal_HR	robustness/endpoints/key_numbers.json:dss_classical_vs_basal_HR
+robEndpointsDssClassicalVsBasalLo	0.8114	s4		new_in_v11.5	RE	robustness	endpoints: dss_classical_vs_basal_lo	robustness/endpoints/key_numbers.json:dss_classical_vs_basal_lo
+robEndpointsDssClassicalVsBasalHi	2.924	s4		new_in_v11.5	RE	robustness	endpoints: dss_classical_vs_basal_hi	robustness/endpoints/key_numbers.json:dss_classical_vs_basal_hi
+robEndpointsDssClassicalVsBasalP	0.1866	s4		new_in_v11.5	RE	robustness	endpoints: dss_classical_vs_basal_p	robustness/endpoints/key_numbers.json:dss_classical_vs_basal_p
+robEndpointsDssNModels	428	int		new_in_v11.5	RE	robustness	endpoints: dss_n_models	robustness/endpoints/key_numbers.json:dss_n_models
+robEndpointsDssEventsModels	84	int		new_in_v11.5	RE	robustness	endpoints: dss_events_models	robustness/endpoints/key_numbers.json:dss_events_models
+robEndpointsDssFactorsFdrLtZeroZeroFive	F5;F7	str		new_in_v11.5	RE	robustness	endpoints: dss_factors_fdr_lt_0.05	robustness/endpoints/key_numbers.json:dss_factors_fdr_lt_0.05
+robEndpointsDssNrfTwoAlteredHR	0.7388	s4		new_in_v11.5	RE	robustness	endpoints: dss_nrf2_altered_HR	robustness/endpoints/key_numbers.json:dss_nrf2_altered_HR
+robEndpointsDssNrfTwoAlteredP	0.256	s4		new_in_v11.5	RE	robustness	endpoints: dss_nrf2_altered_p	robustness/endpoints/key_numbers.json:dss_nrf2_altered_p
+robEndpointsPfiPrimitiveVsBasalHR	2.856	s4		new_in_v11.5	RE	robustness	endpoints: pfi_primitive_vs_basal_HR	robustness/endpoints/key_numbers.json:pfi_primitive_vs_basal_HR
+robEndpointsPfiPrimitiveVsBasalLo	1.612	s4		new_in_v11.5	RE	robustness	endpoints: pfi_primitive_vs_basal_lo	robustness/endpoints/key_numbers.json:pfi_primitive_vs_basal_lo
+robEndpointsPfiPrimitiveVsBasalHi	5.06	s4		new_in_v11.5	RE	robustness	endpoints: pfi_primitive_vs_basal_hi	robustness/endpoints/key_numbers.json:pfi_primitive_vs_basal_hi
+robEndpointsPfiPrimitiveVsBasalP	0.0003247	s4		new_in_v11.5	RE	robustness	endpoints: pfi_primitive_vs_basal_p	robustness/endpoints/key_numbers.json:pfi_primitive_vs_basal_p
+robEndpointsPfiSecretoryVsBasalHR	1.91	s4		new_in_v11.5	RE	robustness	endpoints: pfi_secretory_vs_basal_HR	robustness/endpoints/key_numbers.json:pfi_secretory_vs_basal_HR
+robEndpointsPfiSecretoryVsBasalLo	1.132	s4		new_in_v11.5	RE	robustness	endpoints: pfi_secretory_vs_basal_lo	robustness/endpoints/key_numbers.json:pfi_secretory_vs_basal_lo
+robEndpointsPfiSecretoryVsBasalHi	3.223	s4		new_in_v11.5	RE	robustness	endpoints: pfi_secretory_vs_basal_hi	robustness/endpoints/key_numbers.json:pfi_secretory_vs_basal_hi
+robEndpointsPfiSecretoryVsBasalP	0.01539	s4		new_in_v11.5	RE	robustness	endpoints: pfi_secretory_vs_basal_p	robustness/endpoints/key_numbers.json:pfi_secretory_vs_basal_p
+robEndpointsPfiClassicalVsBasalHR	1.205	s4		new_in_v11.5	RE	robustness	endpoints: pfi_classical_vs_basal_HR	robustness/endpoints/key_numbers.json:pfi_classical_vs_basal_HR
+robEndpointsPfiClassicalVsBasalLo	0.7538	s4		new_in_v11.5	RE	robustness	endpoints: pfi_classical_vs_basal_lo	robustness/endpoints/key_numbers.json:pfi_classical_vs_basal_lo
+robEndpointsPfiClassicalVsBasalHi	1.925	s4		new_in_v11.5	RE	robustness	endpoints: pfi_classical_vs_basal_hi	robustness/endpoints/key_numbers.json:pfi_classical_vs_basal_hi
+robEndpointsPfiClassicalVsBasalP	0.4363	s4		new_in_v11.5	RE	robustness	endpoints: pfi_classical_vs_basal_p	robustness/endpoints/key_numbers.json:pfi_classical_vs_basal_p
+robEndpointsPfiNModels	479	int		new_in_v11.5	RE	robustness	endpoints: pfi_n_models	robustness/endpoints/key_numbers.json:pfi_n_models
+robEndpointsPfiEventsModels	141	int		new_in_v11.5	RE	robustness	endpoints: pfi_events_models	robustness/endpoints/key_numbers.json:pfi_events_models
+robEndpointsPfiFactorsFdrLtZeroZeroFive	F7	str		new_in_v11.5	RE	robustness	endpoints: pfi_factors_fdr_lt_0.05	robustness/endpoints/key_numbers.json:pfi_factors_fdr_lt_0.05
+robEndpointsPfiNrfTwoAlteredHR	0.7739	s4		new_in_v11.5	RE	robustness	endpoints: pfi_nrf2_altered_HR	robustness/endpoints/key_numbers.json:pfi_nrf2_altered_HR
+robEndpointsPfiNrfTwoAlteredP	0.2047	s4		new_in_v11.5	RE	robustness	endpoints: pfi_nrf2_altered_p	robustness/endpoints/key_numbers.json:pfi_nrf2_altered_p
+robEndpointsCshCancerStThreeFourHR	2.887	s4		new_in_v11.5	RE	robustness	endpoints: csh_cancer_st34_HR	robustness/endpoints/key_numbers.json:csh_cancer_st34_HR
+robEndpointsCshCancerStThreeFourP	0.00018	s4		new_in_v11.5	RE	robustness	endpoints: csh_cancer_st34_p	robustness/endpoints/key_numbers.json:csh_cancer_st34_p
+robEndpointsCshOtherStThreeFourHR	0.5391	s4		new_in_v11.5	RE	robustness	endpoints: csh_other_st34_HR	robustness/endpoints/key_numbers.json:csh_other_st34_HR
+robEndpointsCshOtherStThreeFourP	0.1594	s4		new_in_v11.5	RE	robustness	endpoints: csh_other_st34_p	robustness/endpoints/key_numbers.json:csh_other_st34_p
+robEndpointsCshCancerAgeOneZeroHR	1.067	s4		new_in_v11.5	RE	robustness	endpoints: csh_cancer_age10_HR	robustness/endpoints/key_numbers.json:csh_cancer_age10_HR
+robEndpointsCshCancerAgeOneZeroP	0.6507	s4		new_in_v11.5	RE	robustness	endpoints: csh_cancer_age10_p	robustness/endpoints/key_numbers.json:csh_cancer_age10_p
+robEndpointsCshOtherAgeOneZeroHR	1.392	s4		new_in_v11.5	RE	robustness	endpoints: csh_other_age10_HR	robustness/endpoints/key_numbers.json:csh_other_age10_HR
+robEndpointsCshOtherAgeOneZeroP	0.0382	s4		new_in_v11.5	RE	robustness	endpoints: csh_other_age10_p	robustness/endpoints/key_numbers.json:csh_other_age10_p
+robEndpointsDssFFiveBaseHR	0.7363	s4		new_in_v11.5	RE	robustness	endpoints: dss_F5_base_HR	robustness/endpoints/key_numbers.json:dss_F5_base_HR
+robEndpointsDssFFiveBaseP	0.005984	s4		new_in_v11.5	RE	robustness	endpoints: dss_F5_base_p	robustness/endpoints/key_numbers.json:dss_F5_base_p
+robEndpointsDssFFiveAdjSubtypeHR	0.9845	s4		new_in_v11.5	RE	robustness	endpoints: dss_F5_adj_subtype_HR	robustness/endpoints/key_numbers.json:dss_F5_adj_subtype_HR
+robEndpointsDssFFiveAdjSubtypeP	0.9194	s4		new_in_v11.5	RE	robustness	endpoints: dss_F5_adj_subtype_p	robustness/endpoints/key_numbers.json:dss_F5_adj_subtype_p
+robEndpointsDssFFiveAdjSubtypeEraHR	0.9898	s4		new_in_v11.5	RE	robustness	endpoints: dss_F5_adj_subtype_era_HR	robustness/endpoints/key_numbers.json:dss_F5_adj_subtype_era_HR
+robEndpointsDssFFiveAdjSubtypeEraP	0.948	s4		new_in_v11.5	RE	robustness	endpoints: dss_F5_adj_subtype_era_p	robustness/endpoints/key_numbers.json:dss_F5_adj_subtype_era_p
+robEndpointsDssFSevenBaseHR	0.7298	s4		new_in_v11.5	RE	robustness	endpoints: dss_F7_base_HR	robustness/endpoints/key_numbers.json:dss_F7_base_HR
+robEndpointsDssFSevenBaseP	0.007441	s4		new_in_v11.5	RE	robustness	endpoints: dss_F7_base_p	robustness/endpoints/key_numbers.json:dss_F7_base_p
+robEndpointsDssFSevenAdjSubtypeHR	0.7776	s4		new_in_v11.5	RE	robustness	endpoints: dss_F7_adj_subtype_HR	robustness/endpoints/key_numbers.json:dss_F7_adj_subtype_HR
+robEndpointsDssFSevenAdjSubtypeP	0.04462	s4		new_in_v11.5	RE	robustness	endpoints: dss_F7_adj_subtype_p	robustness/endpoints/key_numbers.json:dss_F7_adj_subtype_p
+robEndpointsDssFSevenAdjSubtypeEraHR	0.7915	s4		new_in_v11.5	RE	robustness	endpoints: dss_F7_adj_subtype_era_HR	robustness/endpoints/key_numbers.json:dss_F7_adj_subtype_era_HR
+robEndpointsDssFSevenAdjSubtypeEraP	0.06871	s4		new_in_v11.5	RE	robustness	endpoints: dss_F7_adj_subtype_era_p	robustness/endpoints/key_numbers.json:dss_F7_adj_subtype_era_p
+robEndpointsPfiFFiveBaseHR	0.823	s4		new_in_v11.5	RE	robustness	endpoints: pfi_F5_base_HR	robustness/endpoints/key_numbers.json:pfi_F5_base_HR
+robEndpointsPfiFFiveBaseP	0.02527	s4		new_in_v11.5	RE	robustness	endpoints: pfi_F5_base_p	robustness/endpoints/key_numbers.json:pfi_F5_base_p
+robEndpointsPfiFFiveAdjSubtypeHR	1.113	s4		new_in_v11.5	RE	robustness	endpoints: pfi_F5_adj_subtype_HR	robustness/endpoints/key_numbers.json:pfi_F5_adj_subtype_HR
+robEndpointsPfiFFiveAdjSubtypeP	0.3852	s4		new_in_v11.5	RE	robustness	endpoints: pfi_F5_adj_subtype_p	robustness/endpoints/key_numbers.json:pfi_F5_adj_subtype_p
+robEndpointsPfiFFiveAdjSubtypeEraHR	1.12	s4		new_in_v11.5	RE	robustness	endpoints: pfi_F5_adj_subtype_era_HR	robustness/endpoints/key_numbers.json:pfi_F5_adj_subtype_era_HR
+robEndpointsPfiFFiveAdjSubtypeEraP	0.3786	s4		new_in_v11.5	RE	robustness	endpoints: pfi_F5_adj_subtype_era_p	robustness/endpoints/key_numbers.json:pfi_F5_adj_subtype_era_p
+robEndpointsPfiFSevenBaseHR	0.7709	s4		new_in_v11.5	RE	robustness	endpoints: pfi_F7_base_HR	robustness/endpoints/key_numbers.json:pfi_F7_base_HR
+robEndpointsPfiFSevenBaseP	0.003278	s4		new_in_v11.5	RE	robustness	endpoints: pfi_F7_base_p	robustness/endpoints/key_numbers.json:pfi_F7_base_p
+robEndpointsPfiFSevenAdjSubtypeHR	0.7982	s4		new_in_v11.5	RE	robustness	endpoints: pfi_F7_adj_subtype_HR	robustness/endpoints/key_numbers.json:pfi_F7_adj_subtype_HR
+robEndpointsPfiFSevenAdjSubtypeP	0.01439	s4		new_in_v11.5	RE	robustness	endpoints: pfi_F7_adj_subtype_p	robustness/endpoints/key_numbers.json:pfi_F7_adj_subtype_p
+robEndpointsPfiFSevenAdjSubtypeEraHR	0.8017	s4		new_in_v11.5	RE	robustness	endpoints: pfi_F7_adj_subtype_era_HR	robustness/endpoints/key_numbers.json:pfi_F7_adj_subtype_era_HR
+robEndpointsPfiFSevenAdjSubtypeEraP	0.02103	s4		new_in_v11.5	RE	robustness	endpoints: pfi_F7_adj_subtype_era_p	robustness/endpoints/key_numbers.json:pfi_F7_adj_subtype_era_p
+robBatchCramersVPlateRnaMeth	0.9959	s4		new_in_v11.5	RB	robustness	batch: cramers_v_plate_rna_meth	robustness/batch/key_numbers.json:cramers_v_plate_rna_meth
+robBatchCramersVPlateRnaMir	0.9947	s4		new_in_v11.5	RB	robustness	batch: cramers_v_plate_rna_mir	robustness/batch/key_numbers.json:cramers_v_plate_rna_mir
+robBatchCramersVPlateRnaTss	0.4912	s4		new_in_v11.5	RB	robustness	batch: cramers_v_plate_rna_tss	robustness/batch/key_numbers.json:cramers_v_plate_rna_tss
+robBatchEtaTwoYearOnPlateRna	0.421	s4		new_in_v11.5	RB	robustness	batch: eta2_year_on_plate_rna	robustness/batch/key_numbers.json:eta2_year_on_plate_rna
+robBatchGpcaPMin	0.07641	s4		new_in_v11.5	RB	robustness	batch: gpca_p_min	robustness/batch/key_numbers.json:gpca_p_min
+robBatchDscMin	0.2499	s4		new_in_v11.5	RB	robustness	batch: dsc_min	robustness/batch/key_numbers.json:dsc_min
+robBatchDscMax	0.3306	s4		new_in_v11.5	RB	robustness	batch: dsc_max	robustness/batch/key_numbers.json:dsc_max
+robBatchNFactorBatchTestsAdjusted	65	int		new_in_v11.5	RB	robustness	batch: n_factor_batch_tests_adjusted	robustness/batch/key_numbers.json:n_factor_batch_tests_adjusted
+robBatchNFactorBatchFdrLtZeroZeroFiveAdjusted	34	int		new_in_v11.5	RB	robustness	batch: n_factor_batch_fdr_lt_0.05_adjusted	robustness/batch/key_numbers.json:n_factor_batch_fdr_lt_0.05_adjusted
+robBatchMaxExcessEtaTwoAdjustedFactorOne	0.02647	s4		new_in_v11.5	RB	robustness	batch: max_excess_eta2_adjusted_Factor1	robustness/batch/key_numbers.json:max_excess_eta2_adjusted_Factor1
+robBatchMaxExcessEtaTwoAdjustedFactorTwo	0.07097	s4		new_in_v11.5	RB	robustness	batch: max_excess_eta2_adjusted_Factor2	robustness/batch/key_numbers.json:max_excess_eta2_adjusted_Factor2
+robBatchMaxExcessEtaTwoAdjustedFactorThree	0.0769	s4		new_in_v11.5	RB	robustness	batch: max_excess_eta2_adjusted_Factor3	robustness/batch/key_numbers.json:max_excess_eta2_adjusted_Factor3
+robBatchMaxExcessEtaTwoAdjustedFactorFour	0.05728	s4		new_in_v11.5	RB	robustness	batch: max_excess_eta2_adjusted_Factor4	robustness/batch/key_numbers.json:max_excess_eta2_adjusted_Factor4
+robBatchMaxExcessEtaTwoAdjustedFactorFive	0.008634	s4		new_in_v11.5	RB	robustness	batch: max_excess_eta2_adjusted_Factor5	robustness/batch/key_numbers.json:max_excess_eta2_adjusted_Factor5
+robBatchMaxExcessEtaTwoAdjustedFactorSix	0.05991	s4		new_in_v11.5	RB	robustness	batch: max_excess_eta2_adjusted_Factor6	robustness/batch/key_numbers.json:max_excess_eta2_adjusted_Factor6
+robBatchMaxExcessEtaTwoAdjustedFactorSeven	0.09438	s4		new_in_v11.5	RB	robustness	batch: max_excess_eta2_adjusted_Factor7	robustness/batch/key_numbers.json:max_excess_eta2_adjusted_Factor7
+robBatchMaxExcessEtaTwoAdjustedFactorEight	0.1376	s4		new_in_v11.5	RB	robustness	batch: max_excess_eta2_adjusted_Factor8	robustness/batch/key_numbers.json:max_excess_eta2_adjusted_Factor8
+robBatchMaxExcessEtaTwoAdjustedFactorNine	0.04036	s4		new_in_v11.5	RB	robustness	batch: max_excess_eta2_adjusted_Factor9	robustness/batch/key_numbers.json:max_excess_eta2_adjusted_Factor9
+robBatchMaxExcessEtaTwoAdjustedFactorOneZero	0.07816	s4		new_in_v11.5	RB	robustness	batch: max_excess_eta2_adjusted_Factor10	robustness/batch/key_numbers.json:max_excess_eta2_adjusted_Factor10
+robBatchMaxExcessEtaTwoAdjustedFactorOneOne	0.02829	s4		new_in_v11.5	RB	robustness	batch: max_excess_eta2_adjusted_Factor11	robustness/batch/key_numbers.json:max_excess_eta2_adjusted_Factor11
+robBatchMaxExcessEtaTwoAdjustedFactorOneTwo	0.06995	s4		new_in_v11.5	RB	robustness	batch: max_excess_eta2_adjusted_Factor12	robustness/batch/key_numbers.json:max_excess_eta2_adjusted_Factor12
+robBatchMaxExcessEtaTwoAdjustedFactorOneThree	0.05023	s4		new_in_v11.5	RB	robustness	batch: max_excess_eta2_adjusted_Factor13	robustness/batch/key_numbers.json:max_excess_eta2_adjusted_Factor13
+robBatchMaxExcessEtaTwoAdjustedPROGENyAndrogen	0.2137	s4		new_in_v11.5	RB	robustness	batch: max_excess_eta2_adjusted_PROGENy_Androgen	robustness/batch/key_numbers.json:max_excess_eta2_adjusted_PROGENy_Androgen
+robBatchMaxExcessEtaTwoAdjustedPROGENyEGFR	0.1653	s4		new_in_v11.5	RB	robustness	batch: max_excess_eta2_adjusted_PROGENy_EGFR	robustness/batch/key_numbers.json:max_excess_eta2_adjusted_PROGENy_EGFR
+robBatchMaxExcessEtaTwoAdjustedPROGENyEstrogen	0.0625	s4		new_in_v11.5	RB	robustness	batch: max_excess_eta2_adjusted_PROGENy_Estrogen	robustness/batch/key_numbers.json:max_excess_eta2_adjusted_PROGENy_Estrogen
+robBatchMaxExcessEtaTwoAdjustedPROGENyHypoxia	0.02396	s4		new_in_v11.5	RB	robustness	batch: max_excess_eta2_adjusted_PROGENy_Hypoxia	robustness/batch/key_numbers.json:max_excess_eta2_adjusted_PROGENy_Hypoxia
+robBatchMaxExcessEtaTwoAdjustedPROGENyJAKSTAT	0.01002	s4		new_in_v11.5	RB	robustness	batch: max_excess_eta2_adjusted_PROGENy_JAK-STAT	robustness/batch/key_numbers.json:max_excess_eta2_adjusted_PROGENy_JAK-STAT
+robBatchMaxExcessEtaTwoAdjustedPROGENyMAPK	0.04622	s4		new_in_v11.5	RB	robustness	batch: max_excess_eta2_adjusted_PROGENy_MAPK	robustness/batch/key_numbers.json:max_excess_eta2_adjusted_PROGENy_MAPK
+robBatchMaxExcessEtaTwoAdjustedPROGENyNFkB	0.03285	s4		new_in_v11.5	RB	robustness	batch: max_excess_eta2_adjusted_PROGENy_NFkB	robustness/batch/key_numbers.json:max_excess_eta2_adjusted_PROGENy_NFkB
+robBatchMaxExcessEtaTwoAdjustedPROGENyPIThreeK	0.0917	s4		new_in_v11.5	RB	robustness	batch: max_excess_eta2_adjusted_PROGENy_PI3K	robustness/batch/key_numbers.json:max_excess_eta2_adjusted_PROGENy_PI3K
+robBatchMaxExcessEtaTwoAdjustedPROGENyTGFb	0.05331	s4		new_in_v11.5	RB	robustness	batch: max_excess_eta2_adjusted_PROGENy_TGFb	robustness/batch/key_numbers.json:max_excess_eta2_adjusted_PROGENy_TGFb
+robBatchMaxExcessEtaTwoAdjustedPROGENyTNFa	0.02547	s4		new_in_v11.5	RB	robustness	batch: max_excess_eta2_adjusted_PROGENy_TNFa	robustness/batch/key_numbers.json:max_excess_eta2_adjusted_PROGENy_TNFa
+robBatchMaxExcessEtaTwoAdjustedPROGENyTrail	0.07858	s4		new_in_v11.5	RB	robustness	batch: max_excess_eta2_adjusted_PROGENy_Trail	robustness/batch/key_numbers.json:max_excess_eta2_adjusted_PROGENy_Trail
+robBatchMaxExcessEtaTwoAdjustedPROGENyVEGF	0.06074	s4		new_in_v11.5	RB	robustness	batch: max_excess_eta2_adjusted_PROGENy_VEGF	robustness/batch/key_numbers.json:max_excess_eta2_adjusted_PROGENy_VEGF
+robBatchMaxExcessEtaTwoAdjustedPROGENyWNT	0.1634	s4		new_in_v11.5	RB	robustness	batch: max_excess_eta2_adjusted_PROGENy_WNT	robustness/batch/key_numbers.json:max_excess_eta2_adjusted_PROGENy_WNT
+robBatchMaxExcessEtaTwoAdjustedPROGENyPFiveThree	0.02557	s4		new_in_v11.5	RB	robustness	batch: max_excess_eta2_adjusted_PROGENy_p53	robustness/batch/key_numbers.json:max_excess_eta2_adjusted_PROGENy_p53
+robBatchFactorOneSubtypeEtaTwoOriginal	0.615	s4		new_in_v11.5	RB	robustness	batch: Factor1_subtype_eta2_original	robustness/batch/key_numbers.json:Factor1_subtype_eta2_original
+robBatchFactorOneSubtypeEtaTwoPlateCentred	0.5716	s4		new_in_v11.5	RB	robustness	batch: Factor1_subtype_eta2_plate-centred	robustness/batch/key_numbers.json:Factor1_subtype_eta2_plate-centred
+robBatchFactorFiveSubtypeEtaTwoOriginal	0.5026	s4		new_in_v11.5	RB	robustness	batch: Factor5_subtype_eta2_original	robustness/batch/key_numbers.json:Factor5_subtype_eta2_original
+robBatchFactorFiveSubtypeEtaTwoPlateCentred	0.4639	s4		new_in_v11.5	RB	robustness	batch: Factor5_subtype_eta2_plate-centred	robustness/batch/key_numbers.json:Factor5_subtype_eta2_plate-centred
+robBatchFactorFourPurityRhoOriginal	-0.7469	s4		new_in_v11.5	RB	robustness	batch: Factor4_purity_rho_original	robustness/batch/key_numbers.json:Factor4_purity_rho_original
+robBatchFactorFourPurityRhoPlateCentred	-0.6601	s4		new_in_v11.5	RB	robustness	batch: Factor4_purity_rho_plate-centred	robustness/batch/key_numbers.json:Factor4_purity_rho_plate-centred
+robBatchFactorTwoNrfTwoORPerSDOriginal	0.529	s4		new_in_v11.5	RB	robustness	batch: Factor2_nrf2_OR_perSD_original	robustness/batch/key_numbers.json:Factor2_nrf2_OR_perSD_original
+robBatchFactorTwoNrfTwoORPerSDPlateCentred	0.5454	s4		new_in_v11.5	RB	robustness	batch: Factor2_nrf2_OR_perSD_plate-centred	robustness/batch/key_numbers.json:Factor2_nrf2_OR_perSD_plate-centred
+robBatchFactorSixNrfTwoORPerSDOriginal	0.4477	s4		new_in_v11.5	RB	robustness	batch: Factor6_nrf2_OR_perSD_original	robustness/batch/key_numbers.json:Factor6_nrf2_OR_perSD_original
+robBatchFactorSixNrfTwoORPerSDPlateCentred	0.4652	s4		new_in_v11.5	RB	robustness	batch: Factor6_nrf2_OR_perSD_plate-centred	robustness/batch/key_numbers.json:Factor6_nrf2_OR_perSD_plate-centred
+robBatchFactorThreeOSPOriginal	0.04694	s4		new_in_v11.5	RB	robustness	batch: Factor3_OS_p_original	robustness/batch/key_numbers.json:Factor3_OS_p_original
+robBatchFactorThreeOSPPlateCentred	0.1874	s4		new_in_v11.5	RB	robustness	batch: Factor3_OS_p_plate-centred	robustness/batch/key_numbers.json:Factor3_OS_p_plate-centred
+robBatchFactorFourOSPOriginal	0.04614	s4		new_in_v11.5	RB	robustness	batch: Factor4_OS_p_original	robustness/batch/key_numbers.json:Factor4_OS_p_original
+robBatchFactorFourOSPPlateCentred	0.2149	s4		new_in_v11.5	RB	robustness	batch: Factor4_OS_p_plate-centred	robustness/batch/key_numbers.json:Factor4_OS_p_plate-centred
+robPhOsN	478	int		new_in_v11.5	RP	robustness	ph: os_n	robustness/ph/key_numbers.json:os_n
+robPhOsEvents	206	int		new_in_v11.5	RP	robustness	ph: os_events	robustness/ph/key_numbers.json:os_events
+robPhPfiN	463	int		new_in_v11.5	RP	robustness	ph: pfi_n	robustness/ph/key_numbers.json:pfi_n
+robPhPfiEvents	133	int		new_in_v11.5	RP	robustness	ph: pfi_events	robustness/ph/key_numbers.json:pfi_events
+robPhOsZphScoreMin	0.06245	s4		new_in_v11.5	RP	robustness	ph: os_zph_score_min	robustness/ph/key_numbers.json:os_zph_score_min
+robPhOsZphGlobalMin	0.3356	s4		new_in_v11.5	RP	robustness	ph: os_zph_global_min	robustness/ph/key_numbers.json:os_zph_global_min
+robPhOsNonlinPMin	0.3453	s4		new_in_v11.5	RP	robustness	ph: os_nonlin_p_min	robustness/ph/key_numbers.json:os_nonlin_p_min
+robPhOsMaxDfbetas	0.3973	s4		new_in_v11.5	RP	robustness	ph: os_max_dfbetas	robustness/ph/key_numbers.json:os_max_dfbetas
+robPhPfiZphStageMin	0.0293	s4		new_in_v11.5	RP	robustness	ph: pfi_zph_stage_min	robustness/ph/key_numbers.json:pfi_zph_stage_min
+robPhPfiZphStageMax	0.04531	s4		new_in_v11.5	RP	robustness	ph: pfi_zph_stage_max	robustness/ph/key_numbers.json:pfi_zph_stage_max
+robPhPfiStagestratZphGlobalMin	0.1744	s4		new_in_v11.5	RP	robustness	ph: pfi_stagestrat_zph_global_min	robustness/ph/key_numbers.json:pfi_stagestrat_zph_global_min
+robPhPfiFSevenHrStagestrat	0.758	s4		new_in_v11.5	RP	robustness	ph: pfi_F7_hr_stagestrat	robustness/ph/key_numbers.json:pfi_F7_hr_stagestrat
+robPhPfiFSevenFdrStagestrat	0.02918	s4		new_in_v11.5	RP	robustness	ph: pfi_F7_fdr_stagestrat	robustness/ph/key_numbers.json:pfi_F7_fdr_stagestrat
+robPhPfiFOneTwoHrEarly	1.031	s4		new_in_v11.5	RP	robustness	ph: pfi_F12_hr_early	robustness/ph/key_numbers.json:pfi_F12_hr_early
+robPhPfiFOneTwoHrLate	0.7076	s4		new_in_v11.5	RP	robustness	ph: pfi_F12_hr_late	robustness/ph/key_numbers.json:pfi_F12_hr_late
+robPhClinOsN	424	int		new_in_v11.5	RP	robustness	ph: clin_os_n	robustness/ph/key_numbers.json:clin_os_n
+robPhClinOsEvents	186	int		new_in_v11.5	RP	robustness	ph: clin_os_events	robustness/ph/key_numbers.json:clin_os_events
+robPhClinOsZphPackTwoZero	0.009537	s4		new_in_v11.5	RP	robustness	ph: clin_os_zph_pack20	robustness/ph/key_numbers.json:clin_os_zph_pack20
+robPhNrfTwoTermZphMin	0.225	s4		new_in_v11.5	RP	robustness	ph: nrf2_term_zph_min	robustness/ph/key_numbers.json:nrf2_term_zph_min
+robPhNrfTwoModelsStageTermZphMinPFI	0.04342	s4		new_in_v11.5	RP	robustness	ph: nrf2_models_stage_term_zph_min_PFI	robustness/ph/key_numbers.json:nrf2_models_stage_term_zph_min_PFI
+robClinicalEdaNTests	437	int		new_in_v11.5	RC	robustness	clinical_eda: n_tests	robustness/clinical_eda/key_numbers.json:n_tests
+robClinicalEdaNFdrLtZeroZeroFive	38	int		new_in_v11.5	RC	robustness	clinical_eda: n_fdr_lt_0.05	robustness/clinical_eda/key_numbers.json:n_fdr_lt_0.05
+robClinicalEdaHOneP	0.4843	s4		new_in_v11.5	RC	robustness	clinical_eda: H1_p	robustness/clinical_eda/key_numbers.json:H1_p
+robClinicalEdaHOneFdr	0.7427	s4		new_in_v11.5	RC	robustness	clinical_eda: H1_fdr	robustness/clinical_eda/key_numbers.json:H1_fdr
+robClinicalEdaHOneEffect	0.05419	s4		new_in_v11.5	RC	robustness	clinical_eda: H1_effect	robustness/clinical_eda/key_numbers.json:H1_effect
+robClinicalEdaHTwoaP	0.5739	s4		new_in_v11.5	RC	robustness	clinical_eda: H2a_p	robustness/clinical_eda/key_numbers.json:H2a_p
+robClinicalEdaHTwoaFdr	0.8086	s4		new_in_v11.5	RC	robustness	clinical_eda: H2a_fdr	robustness/clinical_eda/key_numbers.json:H2a_fdr
+robClinicalEdaHTwoaEffect	0.03019	s4		new_in_v11.5	RC	robustness	clinical_eda: H2a_effect	robustness/clinical_eda/key_numbers.json:H2a_effect
+robClinicalEdaHTwobP	0.9265	s4		new_in_v11.5	RC	robustness	clinical_eda: H2b_p	robustness/clinical_eda/key_numbers.json:H2b_p
+robClinicalEdaHTwobFdr	0.96	s4		new_in_v11.5	RC	robustness	clinical_eda: H2b_fdr	robustness/clinical_eda/key_numbers.json:H2b_fdr
+robClinicalEdaHTwobEffect	0.005703	s4		new_in_v11.5	RC	robustness	clinical_eda: H2b_effect	robustness/clinical_eda/key_numbers.json:H2b_effect
+robClinicalEdaHThreeP	0.02626	s4		new_in_v11.5	RC	robustness	clinical_eda: H3_p	robustness/clinical_eda/key_numbers.json:H3_p
+robClinicalEdaHThreeFdr	0.1572	s4		new_in_v11.5	RC	robustness	clinical_eda: H3_fdr	robustness/clinical_eda/key_numbers.json:H3_fdr
+robClinicalEdaHFourP	0.1636	s4		new_in_v11.5	RC	robustness	clinical_eda: H4_p	robustness/clinical_eda/key_numbers.json:H4_p
+robClinicalEdaHFourFdr	0.438	s4		new_in_v11.5	RC	robustness	clinical_eda: H4_fdr	robustness/clinical_eda/key_numbers.json:H4_fdr
+robClinicalEdaHFiveaP	3.244e-09	s4		new_in_v11.5	RC	robustness	clinical_eda: H5a_p	robustness/clinical_eda/key_numbers.json:H5a_p
+robClinicalEdaHFiveaFdr	1.417e-06	s4		new_in_v11.5	RC	robustness	clinical_eda: H5a_fdr	robustness/clinical_eda/key_numbers.json:H5a_fdr
+robClinicalEdaHFiveaEffect	-0.2668	s4		new_in_v11.5	RC	robustness	clinical_eda: H5a_effect	robustness/clinical_eda/key_numbers.json:H5a_effect
+robClinicalEdaHFivebP	1.933e-05	s4		new_in_v11.5	RC	robustness	clinical_eda: H5b_p	robustness/clinical_eda/key_numbers.json:H5b_p
+robClinicalEdaHFivebFdr	0.00328	s4		new_in_v11.5	RC	robustness	clinical_eda: H5b_fdr	robustness/clinical_eda/key_numbers.json:H5b_fdr
+robClinicalEdaHFivebEffect	-0.2343	s4		new_in_v11.5	RC	robustness	clinical_eda: H5b_effect	robustness/clinical_eda/key_numbers.json:H5b_effect
+robClinicalEdaHSixP	0.000403	s4		new_in_v11.5	RC	robustness	clinical_eda: H6_p	robustness/clinical_eda/key_numbers.json:H6_p
+robClinicalEdaHSixFdr	0.01329	s4		new_in_v11.5	RC	robustness	clinical_eda: H6_fdr	robustness/clinical_eda/key_numbers.json:H6_fdr
+robClinicalEdaHSixEffect	0.2973	s4		new_in_v11.5	RC	robustness	clinical_eda: H6_effect	robustness/clinical_eda/key_numbers.json:H6_effect
+robClinicalEdaHSevenP	0.002992	s4		new_in_v11.5	RC	robustness	clinical_eda: H7_p	robustness/clinical_eda/key_numbers.json:H7_p
+robClinicalEdaHSevenFdr	0.03962	s4		new_in_v11.5	RC	robustness	clinical_eda: H7_fdr	robustness/clinical_eda/key_numbers.json:H7_fdr
+robClinicalEdaHSevenEffect	0.1894	s4		new_in_v11.5	RC	robustness	clinical_eda: H7_effect	robustness/clinical_eda/key_numbers.json:H7_effect
+robGoTermsDE	1391	int		new_in_v11.5	RG	robustness	GO:BP terms clustered (DE, FDR<0.05)	robustness/go_themes/*.tsv
+robGoClustersDE	24	int		new_in_v11.5	RG	robustness	DE GO clusters	robustness/go_themes/*.tsv
+robGoClustersDEfive	14	int		new_in_v11.5	RG	robustness	DE GO clusters with >=5 terms	robustness/go_themes/*.tsv
+robGoClustersUp	12	int		new_in_v11.5	RG	robustness	Up-regulated clusters	robustness/go_themes/*.tsv
+robGoClustersUpFive	8	int		new_in_v11.5	RG	robustness	Up clusters >=5 terms	robustness/go_themes/*.tsv
+robGoClustersDown	25	int		new_in_v11.5	RG	robustness	Down-regulated clusters	robustness/go_themes/*.tsv
+robGoClustersDownFive	14	int		new_in_v11.5	RG	robustness	Down clusters >=5 terms	robustness/go_themes/*.tsv
+robGoTermsFactors	1387	int		new_in_v11.5	RG	robustness	Factor GO:BP terms clustered (simona drops terms without annotation)	robustness/go_themes/*.tsv
+robGoThemesFactors	18	int		new_in_v11.5	RG	robustness	Factor themes	robustness/go_themes/*.tsv
+robGoThemesFactorsFive	15	int		new_in_v11.5	RG	robustness	Factor themes >=5 terms	robustness/go_themes/*.tsv
+fitMofaInitialFactors	15	int		new_in_v11.5	MF	mofa_fit	MOFA2 fit: initial_factors	mofa_fit_summary.tsv:initial_factors
+fitMofaDropFactorThreshold	0.01	s6		new_in_v11.5	MF	mofa_fit	MOFA2 fit: drop_factor_threshold	mofa_fit_summary.tsv:drop_factor_threshold
+fitMofaConvergenceMode	slow	str		new_in_v11.5	MF	mofa_fit	MOFA2 fit: convergence_mode	mofa_fit_summary.tsv:convergence_mode
+fitMofaMaxiter	5000	int		new_in_v11.5	MF	mofa_fit	MOFA2 fit: maxiter	mofa_fit_summary.tsv:maxiter
+fitMofaScaleViews	True	str		new_in_v11.5	MF	mofa_fit	MOFA2 fit: scale_views	mofa_fit_summary.tsv:scale_views
+fitMofaSeeds	10	int		new_in_v11.5	MF	mofa_fit	MOFA2 fit: seeds	mofa_fit_summary.tsv:seeds
+fitMofaBestSeed	4	int		new_in_v11.5	MF	mofa_fit	MOFA2 fit: best_seed	mofa_fit_summary.tsv:best_seed
+fitMofaActiveFactorsBest	13	int		new_in_v11.5	MF	mofa_fit	MOFA2 fit: active_factors_best	mofa_fit_summary.tsv:active_factors_best
+fitMofaActiveFactorsMin	12	int		new_in_v11.5	MF	mofa_fit	MOFA2 fit: active_factors_min	mofa_fit_summary.tsv:active_factors_min
+fitMofaActiveFactorsMax	13	int		new_in_v11.5	MF	mofa_fit	MOFA2 fit: active_factors_max	mofa_fit_summary.tsv:active_factors_max
+fitMofaIterationsMin	427	int		new_in_v11.5	MF	mofa_fit	MOFA2 fit: iterations_min	mofa_fit_summary.tsv:iterations_min
+fitMofaIterationsMax	651	int		new_in_v11.5	MF	mofa_fit	MOFA2 fit: iterations_max	mofa_fit_summary.tsv:iterations_max
+fitMofaAllConverged	True	str		new_in_v11.5	MF	mofa_fit	MOFA2 fit: all_converged	mofa_fit_summary.tsv:all_converged
+fitMofaRTwoTotalMRNA	44.0857	s6		new_in_v11.5	MF	mofa_fit	MOFA2 fit: r2_total_mRNA	mofa_fit_summary.tsv:r2_total_mRNA
+fitMofaRTwoTotalMethylation	44.8866	s6		new_in_v11.5	MF	mofa_fit	MOFA2 fit: r2_total_methylation	mofa_fit_summary.tsv:r2_total_methylation
+fitMofaRTwoTotalMiRNA	31.5381	s6		new_in_v11.5	MF	mofa_fit	MOFA2 fit: r2_total_miRNA	mofa_fit_summary.tsv:r2_total_miRNA
+fitMofaNSamples	494	int		new_in_v11.5	MF	mofa_fit	MOFA2 fit: n_samples	mofa_fit_summary.tsv:n_samples
+fitMofaNMRNA	494	int		new_in_v11.5	MF	mofa_fit	MOFA2 fit: n_mRNA	mofa_fit_summary.tsv:n_mRNA
+fitMofaNMethylation	368	int		new_in_v11.5	MF	mofa_fit	MOFA2 fit: n_methylation	mofa_fit_summary.tsv:n_methylation
+fitMofaNMiRNA	340	int		new_in_v11.5	MF	mofa_fit	MOFA2 fit: n_miRNA	mofa_fit_summary.tsv:n_miRNA
+fitMofaFeaturesMRNA	4000	int		new_in_v11.5	MF	mofa_fit	MOFA2 fit: features_mRNA	mofa_fit_summary.tsv:features_mRNA
+fitMofaFeaturesMethylation	3371	int		new_in_v11.5	MF	mofa_fit	MOFA2 fit: features_methylation	mofa_fit_summary.tsv:features_methylation
+fitMofaFeaturesMiRNA	324	int		new_in_v11.5	MF	mofa_fit	MOFA2 fit: features_miRNA	mofa_fit_summary.tsv:features_miRNA
+fitMofaFactorsNineofNine	4	int		new_in_v11.5	MF	mofa_fit	MOFA2 fit: factors_9of9	mofa_fit_summary.tsv:factors_9of9
+clinClinOSAgeOneZeroHr	1.243	s4		new_in_v11.5	RS	survival	Clinical Cox OS age10 hr	survival/clinical_cox.tsv:OS/age10/hr
+clinClinOSAgeOneZeroLo	1.039	s4		new_in_v11.5	RS	survival	Clinical Cox OS age10 lo	survival/clinical_cox.tsv:OS/age10/lo
+clinClinOSAgeOneZeroHi	1.487	s4		new_in_v11.5	RS	survival	Clinical Cox OS age10 hi	survival/clinical_cox.tsv:OS/age10/hi
+clinClinOSAgeOneZeroP	0.01741	s4		new_in_v11.5	RS	survival	Clinical Cox OS age10 p	survival/clinical_cox.tsv:OS/age10/p
+clinClinOSAgeOneZeroZphTermP	0.3016	s4		new_in_v11.5	RS	survival	Clinical Cox OS age10 zph_term_p	survival/clinical_cox.tsv:OS/age10/zph_term_p
+clinClinOSMaleHr	1.201	s4		new_in_v11.5	RS	survival	Clinical Cox OS male hr	survival/clinical_cox.tsv:OS/male/hr
+clinClinOSMaleLo	0.8554	s4		new_in_v11.5	RS	survival	Clinical Cox OS male lo	survival/clinical_cox.tsv:OS/male/lo
+clinClinOSMaleHi	1.686	s4		new_in_v11.5	RS	survival	Clinical Cox OS male hi	survival/clinical_cox.tsv:OS/male/hi
+clinClinOSMaleP	0.2901	s4		new_in_v11.5	RS	survival	Clinical Cox OS male p	survival/clinical_cox.tsv:OS/male/p
+clinClinOSMaleZphTermP	0.9007	s4		new_in_v11.5	RS	survival	Clinical Cox OS male zph_term_p	survival/clinical_cox.tsv:OS/male/zph_term_p
+clinClinOSStageThreeIIHr	1.072	s4		new_in_v11.5	RS	survival	Clinical Cox OS stage3II hr	survival/clinical_cox.tsv:OS/stage3II/hr
+clinClinOSStageThreeIILo	0.7608	s4		new_in_v11.5	RS	survival	Clinical Cox OS stage3II lo	survival/clinical_cox.tsv:OS/stage3II/lo
+clinClinOSStageThreeIIHi	1.511	s4		new_in_v11.5	RS	survival	Clinical Cox OS stage3II hi	survival/clinical_cox.tsv:OS/stage3II/hi
+clinClinOSStageThreeIIP	0.6901	s4		new_in_v11.5	RS	survival	Clinical Cox OS stage3II p	survival/clinical_cox.tsv:OS/stage3II/p
+clinClinOSStageThreeIIZphTermP	0.5102	s4		new_in_v11.5	RS	survival	Clinical Cox OS stage3II zph_term_p	survival/clinical_cox.tsv:OS/stage3II/zph_term_p
+clinClinOSStageThreeIIIIVHr	1.551	s4		new_in_v11.5	RS	survival	Clinical Cox OS stage3III-IV hr	survival/clinical_cox.tsv:OS/stage3III-IV/hr
+clinClinOSStageThreeIIIIVLo	1.068	s4		new_in_v11.5	RS	survival	Clinical Cox OS stage3III-IV lo	survival/clinical_cox.tsv:OS/stage3III-IV/lo
+clinClinOSStageThreeIIIIVHi	2.253	s4		new_in_v11.5	RS	survival	Clinical Cox OS stage3III-IV hi	survival/clinical_cox.tsv:OS/stage3III-IV/hi
+clinClinOSStageThreeIIIIVP	0.02109	s4		new_in_v11.5	RS	survival	Clinical Cox OS stage3III-IV p	survival/clinical_cox.tsv:OS/stage3III-IV/p
+clinClinOSStageThreeIIIIVZphTermP	0.5102	s4		new_in_v11.5	RS	survival	Clinical Cox OS stage3III-IV zph_term_p	survival/clinical_cox.tsv:OS/stage3III-IV/zph_term_p
+clinClinOSPackTwoZeroHr	0.9863	s4		new_in_v11.5	RS	survival	Clinical Cox OS pack20 hr	survival/clinical_cox.tsv:OS/pack20/hr
+clinClinOSPackTwoZeroLo	0.8996	s4		new_in_v11.5	RS	survival	Clinical Cox OS pack20 lo	survival/clinical_cox.tsv:OS/pack20/lo
+clinClinOSPackTwoZeroHi	1.081	s4		new_in_v11.5	RS	survival	Clinical Cox OS pack20 hi	survival/clinical_cox.tsv:OS/pack20/hi
+clinClinOSPackTwoZeroP	0.769	s4		new_in_v11.5	RS	survival	Clinical Cox OS pack20 p	survival/clinical_cox.tsv:OS/pack20/p
+clinClinOSPackTwoZeroZphTermP	0.009636	s4		new_in_v11.5	RS	survival	Clinical Cox OS pack20 zph_term_p	survival/clinical_cox.tsv:OS/pack20/zph_term_p
+clinClinPFIAgeOneZeroHr	1.132	s4		new_in_v11.5	RS	survival	Clinical Cox PFI age10 hr	survival/clinical_cox.tsv:PFI/age10/hr
+clinClinPFIAgeOneZeroLo	0.9094	s4		new_in_v11.5	RS	survival	Clinical Cox PFI age10 lo	survival/clinical_cox.tsv:PFI/age10/lo
+clinClinPFIAgeOneZeroHi	1.409	s4		new_in_v11.5	RS	survival	Clinical Cox PFI age10 hi	survival/clinical_cox.tsv:PFI/age10/hi
+clinClinPFIAgeOneZeroP	0.2673	s4		new_in_v11.5	RS	survival	Clinical Cox PFI age10 p	survival/clinical_cox.tsv:PFI/age10/p
+clinClinPFIAgeOneZeroZphTermP	0.1307	s4		new_in_v11.5	RS	survival	Clinical Cox PFI age10 zph_term_p	survival/clinical_cox.tsv:PFI/age10/zph_term_p
+clinClinPFIMaleHr	1.085	s4		new_in_v11.5	RS	survival	Clinical Cox PFI male hr	survival/clinical_cox.tsv:PFI/male/hr
+clinClinPFIMaleLo	0.7103	s4		new_in_v11.5	RS	survival	Clinical Cox PFI male lo	survival/clinical_cox.tsv:PFI/male/lo
+clinClinPFIMaleHi	1.658	s4		new_in_v11.5	RS	survival	Clinical Cox PFI male hi	survival/clinical_cox.tsv:PFI/male/hi
+clinClinPFIMaleP	0.7057	s4		new_in_v11.5	RS	survival	Clinical Cox PFI male p	survival/clinical_cox.tsv:PFI/male/p
+clinClinPFIMaleZphTermP	0.8753	s4		new_in_v11.5	RS	survival	Clinical Cox PFI male zph_term_p	survival/clinical_cox.tsv:PFI/male/zph_term_p
+clinClinPFIStageThreeIIHr	1.551	s4		new_in_v11.5	RS	survival	Clinical Cox PFI stage3II hr	survival/clinical_cox.tsv:PFI/stage3II/hr
+clinClinPFIStageThreeIILo	1.017	s4		new_in_v11.5	RS	survival	Clinical Cox PFI stage3II lo	survival/clinical_cox.tsv:PFI/stage3II/lo
+clinClinPFIStageThreeIIHi	2.364	s4		new_in_v11.5	RS	survival	Clinical Cox PFI stage3II hi	survival/clinical_cox.tsv:PFI/stage3II/hi
+clinClinPFIStageThreeIIP	0.04142	s4		new_in_v11.5	RS	survival	Clinical Cox PFI stage3II p	survival/clinical_cox.tsv:PFI/stage3II/p
+clinClinPFIStageThreeIIZphTermP	0.03334	s4		new_in_v11.5	RS	survival	Clinical Cox PFI stage3II zph_term_p	survival/clinical_cox.tsv:PFI/stage3II/zph_term_p
+clinClinPFIStageThreeIIIIVHr	2.311	s4		new_in_v11.5	RS	survival	Clinical Cox PFI stage3III-IV hr	survival/clinical_cox.tsv:PFI/stage3III-IV/hr
+clinClinPFIStageThreeIIIIVLo	1.46	s4		new_in_v11.5	RS	survival	Clinical Cox PFI stage3III-IV lo	survival/clinical_cox.tsv:PFI/stage3III-IV/lo
+clinClinPFIStageThreeIIIIVHi	3.66	s4		new_in_v11.5	RS	survival	Clinical Cox PFI stage3III-IV hi	survival/clinical_cox.tsv:PFI/stage3III-IV/hi
+clinClinPFIStageThreeIIIIVP	0.0003542	s4		new_in_v11.5	RS	survival	Clinical Cox PFI stage3III-IV p	survival/clinical_cox.tsv:PFI/stage3III-IV/p
+clinClinPFIStageThreeIIIIVZphTermP	0.03334	s4		new_in_v11.5	RS	survival	Clinical Cox PFI stage3III-IV zph_term_p	survival/clinical_cox.tsv:PFI/stage3III-IV/zph_term_p
+clinClinPFIPackTwoZeroHr	1.04	s4		new_in_v11.5	RS	survival	Clinical Cox PFI pack20 hr	survival/clinical_cox.tsv:PFI/pack20/hr
+clinClinPFIPackTwoZeroLo	0.9254	s4		new_in_v11.5	RS	survival	Clinical Cox PFI pack20 lo	survival/clinical_cox.tsv:PFI/pack20/lo
+clinClinPFIPackTwoZeroHi	1.168	s4		new_in_v11.5	RS	survival	Clinical Cox PFI pack20 hi	survival/clinical_cox.tsv:PFI/pack20/hi
+clinClinPFIPackTwoZeroP	0.5133	s4		new_in_v11.5	RS	survival	Clinical Cox PFI pack20 p	survival/clinical_cox.tsv:PFI/pack20/p
+clinClinPFIPackTwoZeroZphTermP	0.2211	s4		new_in_v11.5	RS	survival	Clinical Cox PFI pack20 zph_term_p	survival/clinical_cox.tsv:PFI/pack20/zph_term_p
+nUnionTumours	501	int		new_in_v11.5	K	cohort	Cohort denominator nUnionTumours	00_cohort/denominators.tsv
+nNeoadjuvantExcluded	7	int		new_in_v11.5	K	cohort	Cohort denominator nNeoadjuvantExcluded	00_cohort/denominators.tsv
+nCompleteMolecular	339	int		new_in_v11.5	K	cohort	Cohort denominator nCompleteMolecular	00_cohort/denominators.tsv
+nAnalysisOS	334	int		new_in_v11.5	K	cohort	Cohort denominator nAnalysisOS	00_cohort/denominators.tsv
+nDeathsAnalysis	136	int		new_in_v11.5	K	cohort	Cohort denominator nDeathsAnalysis	00_cohort/denominators.tsv

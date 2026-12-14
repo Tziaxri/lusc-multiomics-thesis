@@ -1,0 +1,90 @@
+{
+ "repeat": 5,
+ "outer_fold": 5,
+ "n_train": 264,
+ "n_test": 65,
+ "edge_scores": {
+  "2": 0.7947604605669122,
+  "5": 0.7623021781086298,
+  "10": 0.7721576273189177
+ },
+ "edges_per_node": 2,
+ "seed_ensemble": {
+  "balanced_accuracy": 0.7242562929061784,
+  "accuracy": 0.7846153846153846,
+  "f1_macro": 0.7310874704491725,
+  "auroc": 0.8667048054919908
+ },
+ "per_seed": [
+  {
+   "seed": 1,
+   "batch": {
+    "balanced_accuracy": 0.7768878718535469,
+    "accuracy": 0.8153846153846154,
+    "f1_macro": 0.7768878718535469,
+    "auroc": 0.8764302059496568
+   },
+   "single": {
+    "balanced_accuracy": 0.8032036613272311,
+    "accuracy": 0.8307692307692308,
+    "f1_macro": 0.7985347985347986,
+    "auroc": 0.874141876430206
+   },
+   "max_abs_prob_diff_batch_vs_single": 0.984593391418457,
+   "final_train_loss": {
+    "view0": 0.001998662715777755
+   }
+  },
+  {
+   "seed": 2,
+   "batch": {
+    "balanced_accuracy": 0.7088100686498855,
+    "accuracy": 0.7846153846153846,
+    "f1_macro": 0.7212009803921569,
+    "auroc": 0.8850114416475973
+   },
+   "single": {
+    "balanced_accuracy": 0.7351258581235698,
+    "accuracy": 0.8,
+    "f1_macro": 0.7458646616541353,
+    "auroc": 0.8838672768878719
+   },
+   "max_abs_prob_diff_batch_vs_single": 0.9971826672554016,
+   "final_train_loss": {
+    "view0": 0.005006269086152315
+   }
+  },
+  {
+   "seed": 3,
+   "batch": {
+    "balanced_accuracy": 0.6979405034324943,
+    "accuracy": 0.7692307692307693,
+    "f1_macro": 0.706766917293233,
+    "auroc": 0.8667048054919909
+   },
+   "single": {
+    "balanced_accuracy": 0.7242562929061784,
+    "accuracy": 0.7846153846153846,
+    "f1_macro": 0.7310874704491725,
+    "auroc": 0.8655606407322655
+   },
+   "max_abs_prob_diff_batch_vs_single": 0.9998145699501038,
+   "final_train_loss": {
+    "view0": 0.006061181426048279
+   }
+  }
+ ],
+ "seed_ensemble_single": {
+  "balanced_accuracy": 0.7505720823798627,
+  "accuracy": 0.8,
+  "f1_macro": 0.7544318512060448,
+  "auroc": 0.8667048054919908
+ },
+ "max_abs_prob_diff_batch_vs_single": 0.9938635230064392,
+ "pred_changed_batch_vs_single": 1,
+ "run_hash": "a90e13ce2938",
+ "n_features": {
+  "rna": 2000
+ },
+ "seconds": 54.8
+}

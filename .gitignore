@@ -1,0 +1,19 @@
+# raw data and local paths are never committed
+data/raw/
+config/local_paths.env
+articles/
+# regenerated intermediates
+build/
+**/*.hdf5
+**/*.parquet
+results/v12/bench_data/*.tsv.gz
+# caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.Rhistory
+.RData
+renv/library/
+.DS_Store
+Thumbs.db

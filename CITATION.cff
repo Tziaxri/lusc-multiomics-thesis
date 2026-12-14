@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+title: "Multi-omics integration of TCGA lung squamous cell carcinoma: MOFA2 factors and the KEAP1-NRF2-CUL3 axis (MSc thesis code, v7)"
+message: If you use this code or its results, please cite the thesis and this repository.
+type: software
+authors:
+  - family-names: Tziastas
+    given-names: Christos
+    affiliation: "MSc Applied Bioinformatics, Aristotle University of Thessaloniki"
+version: "7.0"
+date-released: "2026-12-14"
+license: MIT
+keywords:
+  - lung squamous cell carcinoma
+  - multi-omics integration
+  - MOFA2
+  - NRF2
+  - DNA methylation
+  - microRNA
+references:
+  - type: article
+    title: "Multi-omic and multi-view clustering algorithms: review and cancer benchmark"
+    authors:
+      - family-names: Rappoport
+        given-names: Nimrod
+      - family-names: Shamir
+        given-names: Ron
+    journal: Nucleic Acids Research
+    year: 2018
+    doi: 10.1093/nar/gky889
+  - type: article
+    title: "MOFA+: a statistical framework for comprehensive integration of multi-modal single-cell data"
+    authors:
+      - family-names: Argelaguet
+        given-names: Ricard
+    journal: Genome Biology
+    year: 2020
+    doi: 10.1186/s13059-020-02015-1
+  - type: article
+    title: "An Integrated TCGA Pan-Cancer Clinical Data Resource to Drive High-Quality Survival Outcome Analytics"
+    authors:
+      - family-names: Liu
+        given-names: Jianfang
+    journal: Cell
+    year: 2018
+    doi: 10.1016/j.cell.2018.02.052
+  - type: article
+    title: "MOGONET integrates multi-omics data using graph convolutional networks allowing patient classification and biomarker identification"
+    authors:
+      - family-names: Wang
+        given-names: Tongxin
+    journal: Nature Communications
+    year: 2021
+    doi: 10.1038/s41467-021-23774-w

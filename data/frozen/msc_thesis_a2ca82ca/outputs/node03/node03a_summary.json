@@ -1,0 +1,150 @@
+{
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "num_factors": 15,
+  "drop_factor_threshold": 0.01,
+  "convergence_mode": "slow",
+  "maxiter": 5000,
+  "scale_views": true,
+  "likelihoods": "gaussian x3",
+  "methylation_gene_associated_candidates": 3371,
+  "designs": {
+    "union": {
+      "n_samples": 494,
+      "n_samples_per_view": {
+        "mRNA": 494,
+        "methylation": 368,
+        "miRNA": 340
+      },
+      "n_features": {
+        "mRNA": 4000,
+        "methylation": 3371,
+        "miRNA": 324
+      },
+      "best_seed": 4,
+      "best_elbo": -3702699.392696265,
+      "factors": 13,
+      "factors_per_seed": {
+        "1": 12,
+        "2": 12,
+        "3": 12,
+        "4": 13,
+        "5": 12,
+        "6": 13,
+        "7": 12,
+        "8": 12,
+        "9": 12,
+        "10": 12
+      },
+      "elbo_per_seed": {
+        "1": -3726673.9098037137,
+        "2": -3726425.850783958,
+        "3": -3726438.0584118846,
+        "4": -3702699.392696265,
+        "5": -3726441.5979867666,
+        "6": -3703357.666878774,
+        "7": -3727107.8712923005,
+        "8": -3726436.497274977,
+        "9": -3726477.0232358123,
+        "10": -3726660.0593414227
+      },
+      "iterations_per_seed": {
+        "1": 647,
+        "2": 620,
+        "3": 553,
+        "4": 624,
+        "5": 520,
+        "6": 427,
+        "7": 643,
+        "8": 548,
+        "9": 572,
+        "10": 651
+      },
+      "all_converged": true,
+      "r2_total": {
+        "mRNA": 44.0857474980107,
+        "methylation": 44.88657536219917,
+        "miRNA": 31.538126862623095
+      },
+      "optimiser_rounds": 1,
+      "winsorised_samples": [],
+      "n_reproducible": 4,
+      "n_partially_reproducible": 2,
+      "leverage_fail_final": 0
+    },
+    "complete": {
+      "n_samples": 339,
+      "n_samples_per_view": {
+        "mRNA": 339,
+        "methylation": 339,
+        "miRNA": 339
+      },
+      "n_features": {
+        "mRNA": 4000,
+        "methylation": 3371,
+        "miRNA": 324
+      },
+      "best_seed": 8,
+      "best_elbo": -2929798.178537506,
+      "factors": 13,
+      "factors_per_seed": {
+        "1": 12,
+        "2": 12,
+        "3": 12,
+        "4": 12,
+        "5": 11,
+        "6": 12,
+        "7": 12,
+        "8": 13,
+        "9": 12,
+        "10": 13
+      },
+      "elbo_per_seed": {
+        "1": -2944648.945130245,
+        "2": -2944666.135014323,
+        "3": -2944966.208901805,
+        "4": -2944548.290545125,
+        "5": -2964107.4363850956,
+        "6": -2944649.005633124,
+        "7": -2944651.6156617342,
+        "8": -2929798.178537506,
+        "9": -2944655.9484214913,
+        "10": -2929813.767965362
+      },
+      "iterations_per_seed": {
+        "1": 635,
+        "2": 404,
+        "3": 412,
+        "4": 525,
+        "5": 385,
+        "6": 478,
+        "7": 440,
+        "8": 559,
+        "9": 449,
+        "10": 410
+      },
+      "all_converged": true,
+      "r2_total": {
+        "mRNA": 45.151639013670085,
+        "methylation": 45.50741471644469,
+        "miRNA": 31.75078338723214
+      },
+      "optimiser_rounds": 1,
+      "winsorised_samples": [],
+      "n_reproducible": 9,
+      "n_partially_reproducible": 3,
+      "leverage_fail_final": 0
+    }
+  },
+  "union_vs_complete_shared_samples": 339
+}

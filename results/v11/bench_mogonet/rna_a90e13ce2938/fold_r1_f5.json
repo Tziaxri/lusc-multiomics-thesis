@@ -1,0 +1,90 @@
+{
+ "repeat": 1,
+ "outer_fold": 5,
+ "n_train": 264,
+ "n_test": 65,
+ "edge_scores": {
+  "2": 0.7774895952315308,
+  "5": 0.7951879422847165,
+  "10": 0.7813196003518584
+ },
+ "edges_per_node": 5,
+ "seed_ensemble": {
+  "balanced_accuracy": 0.7814645308924485,
+  "accuracy": 0.8,
+  "f1_macro": 0.7684297067689778,
+  "auroc": 0.8381006864988558
+ },
+ "per_seed": [
+  {
+   "seed": 1,
+   "batch": {
+    "balanced_accuracy": 0.7814645308924485,
+    "accuracy": 0.8,
+    "f1_macro": 0.7684297067689778,
+    "auroc": 0.837528604118993
+   },
+   "single": {
+    "balanced_accuracy": 0.7814645308924485,
+    "accuracy": 0.8,
+    "f1_macro": 0.7684297067689778,
+    "auroc": 0.8455377574370708
+   },
+   "max_abs_prob_diff_batch_vs_single": 0.1115918755531311,
+   "final_train_loss": {
+    "view0": 1.6771500668255612e-05
+   }
+  },
+  {
+   "seed": 2,
+   "batch": {
+    "balanced_accuracy": 0.7660183066361557,
+    "accuracy": 0.8,
+    "f1_macro": 0.7619047619047619,
+    "auroc": 0.8375286041189931
+   },
+   "single": {
+    "balanced_accuracy": 0.7660183066361557,
+    "accuracy": 0.8,
+    "f1_macro": 0.7619047619047619,
+    "auroc": 0.8501144164759725
+   },
+   "max_abs_prob_diff_batch_vs_single": 0.4855140447616577,
+   "final_train_loss": {
+    "view0": 2.6830106435227208e-05
+   }
+  },
+  {
+   "seed": 3,
+   "batch": {
+    "balanced_accuracy": 0.8077803203661327,
+    "accuracy": 0.8153846153846154,
+    "f1_macro": 0.788961038961039,
+    "auroc": 0.8518306636155606
+   },
+   "single": {
+    "balanced_accuracy": 0.8077803203661327,
+    "accuracy": 0.8153846153846154,
+    "f1_macro": 0.788961038961039,
+    "auroc": 0.8461098398169336
+   },
+   "max_abs_prob_diff_batch_vs_single": 0.49689406156539917,
+   "final_train_loss": {
+    "view0": 7.5464544352144e-05
+   }
+  }
+ ],
+ "seed_ensemble_single": {
+  "balanced_accuracy": 0.7814645308924485,
+  "accuracy": 0.8,
+  "f1_macro": 0.7684297067689778,
+  "auroc": 0.8438215102974828
+ },
+ "max_abs_prob_diff_batch_vs_single": 0.3103448152542114,
+ "pred_changed_batch_vs_single": 0,
+ "run_hash": "a90e13ce2938",
+ "n_features": {
+  "rna": 2000
+ },
+ "seconds": 103.5
+}

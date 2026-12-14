@@ -1,0 +1,16 @@
+{
+  "enrichment_rows": 784,
+  "zero_target_rows": 52,
+  "nonempty_rows": 732,
+  "minimum_reported_q": 0.504409789871651,
+  "minimum_q_nonempty": 0.47095403850261075,
+  "max_pathway_table_error": 8.659739592076221e-15,
+  "n_weights": 494,
+  "max_sum_error": 1.0999999999761201e-07,
+  "example": [
+    0.19713838,
+    0.54801,
+    0.25485164
+  ],
+  "mixed_below_80_percent": 446
+}

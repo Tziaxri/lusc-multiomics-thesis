@@ -1,0 +1,502 @@
+patient	has_rna	has_methylation	has_mirna	n_layers	complete_case	has_survival	integration_cohort	age	sex	stage_detail	stage	T	N	M	smoking	pack_years	histology	tss	radiation	residual_tumour	pancan_rnaseq_k16	pancan_methyl_lusc	pancan_mirna_lusc	pancan_cna_k8	os_time	os_event
+TCGA-18-3406	1	0	0	1	0	1	0	67.0	Male	Stage IA	I	T1	N0	M0	Current	200.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	18	NO	R0	squamous-like c4	cluster 1	cluster 1	Squamous	371.0	1.0
+TCGA-18-3407	1	0	0	1	0	1	0	72.0	Male	Stage IB	I	T2	N0	M0	Former	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	18	NO	R0	squamous-like c4	cluster 2	cluster 2	High	136.0	1.0
+TCGA-18-3408	1	0	0	1	0	1	0	77.0	Female	Stage IB	I	T2	N0	M0	Current	30.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	18	NO	R0	squamous-like c4	cluster 3	cluster 2	Squamous	2304.0	1.0
+TCGA-18-3409	1	0	0	1	0	1	0	74.0	Male	Stage IA	I	T1	N0	M0	Former	20.0	Lung Basaloid Squamous Cell Carcinoma	18	NO	R0	squamous-like c4	cluster 1		COAD-READ	3747.0	0.0
+TCGA-18-3410	1	0	0	1	0	1	0	81.0	Male	Stage IIB	II	T3	N0	M0	Former		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	18	NO	R0	squamous-like c4	cluster 4	cluster 3	Squamous	146.0	1.0
+TCGA-18-3411	1	0	0	1	0	1	0	63.0	Female	Stage IIIA	III	T2	N2	M0	Former	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	18	YES	R0	squamous-like c4	cluster 3	cluster 2	High	3576.0	0.0
+TCGA-18-3412	1	0	0	1	0	1	0	52.0	Male	Stage IB	I	T2	N0	M0	Current	25.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	18	NO	R0	squamous-like c4	cluster 2	cluster 1	Squamous	345.0	1.0
+TCGA-18-3414	1	0	0	1	0	1	0	73.0	Male	Stage IV	IV	T4	N1	M1	Current	25.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	18	NO	R0	squamous-like c4	cluster 4	cluster 2	Squamous	716.0	1.0
+TCGA-18-3415	1	0	0	1	0	1	0	77.0	Male	Stage IB	I	T2	N0	M0	Former	30.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	18	NO	R0	squamous-like c4	cluster 3	cluster 2	Squamous	2803.0	1.0
+TCGA-18-3416	1	0	0	1	0	1	0	83.0	Male	Stage IIB	II	T2	N1	M0	Former	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	18	NO	R0	squamous-like c4	cluster 2	cluster 2	High	973.0	1.0
+TCGA-18-3417	1	1	0	2	0	1	0	65.0	Male	Stage IV	IV	T2	N1	M1	Former	25.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	18	NO	R0	squamous-like c4	cluster 1	cluster 2	High	1097.0	1.0
+TCGA-18-3419	1	0	0	1	0	1	0	73.0	Male	Stage IIB	II	T2	N1	M0	Current	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	18		R0	squamous-like c4	cluster 2	cluster 1	Squamous	2811.0	0.0
+TCGA-18-3421	1	0	0	1	0	1	0	65.0	Male	Stage IB	I	T2	N0	M0	Current	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	18	NO	R0	squamous-like c4	cluster 2	cluster 4	High	2645.0	0.0
+TCGA-18-4083	1	0	0	1	0	1	0	63.0	Male	Stage IIB	II	T2	N1	M0	Former	45.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	18	NO	R0	squamous-like c4	cluster 2		Squamous	188.0	1.0
+TCGA-18-4086	1	0	0	1	0	1	0	64.0	Male	Stage IB	I	T2	N0	M0	Current	30.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	18		R0	squamous-like c4	cluster 4	cluster 2	Squamous	85.0	1.0
+TCGA-18-4721	1	1	0	2	0	1	0	74.0	Male	Stage IA	I	T1	N0	M0	Current		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	18	NO	R0	squamous-like c4	cluster 3	cluster 2	Squamous	4694.0	0.0
+TCGA-18-5592	1	1	1	3	1	1	1	57.0	Male	Stage IIB	II	T3	N0	M0	Former	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	18	YES	R0	squamous-like c4	cluster 3		Squamous	1519.0	0.0
+TCGA-18-5595	1	1	1	3	1	1	1	50.0	Male	Stage IB	I	T2	N0	M0	Never		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	18		R0	squamous-like c4	cluster 3		Kirc+	827.0	1.0
+TCGA-21-1070	1	0	0	1	0	1	0	60.0	Female	Stage IIIA	III	T3	N0	M0	Current	15.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	21	NO	R0	squamous-like c4	cluster 1		High	3636.0	0.0
+TCGA-21-1071	1	0	0	1	0	1	0	67.0	Male	Stage IB	I	T2	N0	M0	Former	90.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	21	NO	R0	squamous-like c4	cluster 1		Squamous	1426.0	1.0
+TCGA-21-1072	1	0	0	1	0	1	0	75.0	Male	Stage IB	I	T2	N0	M0	Former		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	21	NO	R0	squamous-like c4			Squamous	3016.0	0.0
+TCGA-21-1075	1	0	0	1	0	1	0	57.0	Male	Stage IIB	II	T2	N1	M0	Former	74.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	21	NO	R0	squamous-like c4			Squamous	2134.0	0.0
+TCGA-21-1076	1	0	0	1	0	1	0	54.0	Female	Stage IB	I	T2	N0	M0	Current	35.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	21	NO	R0	squamous-like c4	cluster 1	cluster 2	BRCA-LUAD+	1852.0	0.0
+TCGA-21-1077	1	0	0	1	0	1	0	64.0	Male	Stage IIB	II	T2	N1	M0	Current	56.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	21	NO	R0	squamous-like c4	cluster 1	cluster 2	High	1058.0	1.0
+TCGA-21-1078	1	0	0	1	0	1	0	77.0	Male	Stage IB	I	T2	N0	M0	Current	9.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	21	NO	R0	BLCA nonsquamous-like c1	cluster 4	cluster 1	COAD-READ	474.0	1.0
+TCGA-21-1079	1	0	0	1	0	1	0	71.0	Male	Stage IIIA	III	T3	N0	M0	Former	80.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	21	NO	R0	squamous-like c4			Squamous	965.0	1.0
+TCGA-21-1080	1	0	0	1	0	1	0	66.0	Male	Stage IB	I	T2	N0	M0	Current	100.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	21	NO	R0	squamous-like c4			Squamous	3724.0	0.0
+TCGA-21-1081	1	0	0	1	0	1	0	69.0	Male	Stage IIB	II	T2	N1	M0	Current	45.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	21	YES	R0	squamous-like c4	cluster 4		High	284.0	1.0
+TCGA-21-1082	1	0	0	1	0	1	0	61.0	Male	Stage IB	I	T2	N0	M0			Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	21	NO	R0	squamous-like c4			Squamous	3644.0	0.0
+TCGA-21-1083	1	0	0	1	0	1	0	75.0	Male	Stage IA	I	T1	N0	M0	Former	240.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	21	NO	R0	RNA cluster 12			High	1315.0	1.0
+TCGA-21-5782	1	1	1	3	1	1	1	68.0	Female	Stage IB	I	T2	N0	M0	Current	48.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	21	NO	R0	squamous-like c4	cluster 4	cluster 2	Squamous	962.0	1.0
+TCGA-21-5783	1	1	1	3	1	1	1	76.0	Male	Stage IB	I	T2	N0	M0	Former		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	21	NO	R0	squamous-like c4			Squamous	2680.0	1.0
+TCGA-21-5784	1	1	1	3	1	1	1	80.0	Female	Stage IB	I	T2	N0	M0	Former	14.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	21	NO	R0	squamous-like c4	cluster 1	cluster 2	High	1268.0	0.0
+TCGA-21-5786	1	1	1	3	1	1	1	64.0	Male	Stage IB	I	T2	N0	M0	Former	75.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	21	NO	R0	squamous-like c4	cluster 1	cluster 2	High	1032.0	0.0
+TCGA-21-5787	1	1	1	3	1	1	1	65.0	Male	Stage IIIA	III	T2	N2	M0	Current	100.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	21	YES	R0	LUAD-like c10	cluster 1	cluster 3	High	329.0	1.0
+TCGA-21-A5DI	1	1	1	3	1	1	1	77.0	Male	Stage IA	I	T1	N0	M0	Former		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	21	NO	R0					979.0	0.0
+TCGA-22-0940	1	0	0	1	0	1	0	71.0	Male	Stage IIA	II	T1	N1	M0	Former	25.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22	NO	R0	squamous-like c4			BRCA-LUAD+	669.0	1.0
+TCGA-22-0944	1	0	0	1	0	1	0	61.0	Male	Stage IB	I	T2	N0	M0	Former	38.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22		R0	squamous-like c4	cluster 4	cluster 2	Squamous	223.0	1.0
+TCGA-22-1000	1	0	0	1	0	1	0	76.0	Male	Stage IB	I	T2	N0	M0	Current	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22	NO	R0				Kirc+	454.0	1.0
+TCGA-22-1002	1	0	0	1	0	1	0	69.0	Male	Stage IA	I	T1	N0	M0	Current	85.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22	NO	R0	squamous-like c4	cluster 4		Squamous	131.0	1.0
+TCGA-22-1005	1	0	0	1	0	1	0	63.0	Male	Stage IA	I	T1	N0	M0	Current	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22	NO	R0				Kirc+	1953.0	1.0
+TCGA-22-1011	1	0	0	1	0	1	0	73.0	Male	Stage IB	I	T2	N0	M0	Former	83.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22	NO	R0	squamous-like c4	cluster 1	cluster 2	Squamous	53.0	1.0
+TCGA-22-1012	1	0	0	1	0	1	0	80.0	Female	Stage IB	I	T2	N0	M0	Current	60.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22		R0	squamous-like c4	cluster 4	cluster 2	Squamous	429.0	1.0
+TCGA-22-1016	1	0	0	1	0	1	0	65.0	Male	Stage IB	I	T2	N0	M0	Former	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22	NO	R0	squamous-like c4	cluster 4		High	822.0	1.0
+TCGA-22-1017	1	0	0	1	0	1	0	62.0	Male	Stage IA	I	T1	N0	M0	Current		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22	NO	R0	LUAD-like c10			High	1485.0	1.0
+TCGA-22-4591	1	0	0	1	0	1	0	80.0	Male	Stage IIIA	III	T3	N2	M0	Former		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22	NO	R0	squamous-like c4	cluster 2	cluster 3	High	623.0	1.0
+TCGA-22-4593	1	1	1	3	1	1	1	77.0	Male	Stage IIA	II	T2	N0	M0	Current	30.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22	NO	R0	squamous-like c4	cluster 2	cluster 4	BRCA-LUAD+	1067.0	1.0
+TCGA-22-4594	1	0	0	1	0	1	0	60.0	Female	Stage IIIA	III	T3	N2	M0	Current	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22		R0	LUAD-like c10			High	1470.0	1.0
+TCGA-22-4595	1	0	0	1	0	1	0	57.0	Male	Stage IIIA	III	T3	N2		Former	37.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22		R0	squamous-like c4	cluster 1	cluster 1	High	734.0	1.0
+TCGA-22-4596	1	0	0	1	0	1	0	69.0	Female	Stage IB	I	T1	N0	M0	Current	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22	NO	R0	LUAD-like c10			BRCA-LUAD+	17.0	1.0
+TCGA-22-4599	1	1	0	2	0	1	0	73.0	Female	Stage IB	I	T2	N0	M0	Former	25.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22		R0	squamous-like c4	cluster 1		Squamous	1161.0	1.0
+TCGA-22-4601	1	1	0	2	0	1	0	73.0	Female	Stage IIIA	III	T4	N0	M0	Former	60.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22		R0	squamous-like c4	cluster 3	cluster 3	Squamous	1057.0	1.0
+TCGA-22-4604	1	0	0	1	0	1	0	73.0	Male	Stage IIA	II	T2	N1	M0	Former	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22	NO	R0	squamous-like c4	cluster 3	cluster 2	Squamous	399.0	1.0
+TCGA-22-4605	1	1	1	3	1	1	1	78.0	Female	Stage IB	I	T2	N0	M0	Current	75.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22	YES	R0	squamous-like c4			Squamous	974.0	1.0
+TCGA-22-4607	1	0	0	1	0	1	0	75.0	Male	Stage IB	I	T2	N0	M0	Former	20.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22	NO	R0	squamous-like c4	cluster 1	cluster 2	Squamous	587.0	1.0
+TCGA-22-4609	1	1	1	3	1	1	1	81.0	Male	Stage IA	I	T1	N0	M0	Former	77.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22	NO	R0				Squamous	291.0	1.0
+TCGA-22-4613	1	1	0	2	0	1	0	73.0	Female	Stage IA	I	T1	N0	M0	Former	30.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22	NO	R0	squamous-like c4	cluster 4	cluster 2	Squamous	358.0	1.0
+TCGA-22-5471	1	1	1	3	1	1	1	75.0	Male	Stage IB	I	T2	N0	M0	Current	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22	YES	R2	squamous-like c4	cluster 1	cluster 2	High	1845.0	0.0
+TCGA-22-5472	1	1	1	3	1	1	1	67.0	Male	Stage IB	I	T2	N0	M0	Current	35.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22	NO	R0	squamous-like c4	cluster 1	cluster 2	Kirc+	1975.0	1.0
+TCGA-22-5473	1	1	1	3	1	1	1	78.0	Male			T3	N0	M0	Former	45.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22	NO	R0	squamous-like c4	cluster 3	cluster 2	Squamous	1933.0	1.0
+TCGA-22-5474	1	1	1	3	1	1	1	74.0	Male	Stage IB	I	T2	N0	M0	Current	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22	NO	R0	squamous-like c4	cluster 1	cluster 2	Squamous	445.0	1.0
+TCGA-22-5477	1	1	1	3	1	1	1	65.0	Male	Stage IA	I	T1	N0	M0	Former	100.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22	NO	R0	squamous-like c4	cluster 2	cluster 3	High	1346.0	1.0
+TCGA-22-5478	1	1	1	3	1	1	1	79.0	Male	Stage IB	I	T2	N0	M0	Current		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22	NO	R0	squamous-like c4	cluster 4	cluster 3	BRCA-LUAD+	24.0	1.0
+TCGA-22-5479	1	1	1	3	1	1	1	64.0	Male	Stage IB	I	T2	N0	M0	Current	35.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22	NO	R0	squamous-like c4			Squamous	2625.0	1.0
+TCGA-22-5480	1	1	1	3	1	1	1	66.0	Female	Stage IA	I	T1	N0	M0	Current	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22	NO	R0	squamous-like c4	cluster 1	cluster 2	High	2170.0	1.0
+TCGA-22-5481	1	1	1	3	1	1	1	72.0	Female	Stage IIB	II	T2	N1	M0	Current	75.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22	NO	R0	RNA cluster 12			High	2409.0	1.0
+TCGA-22-5482	1	1	1	3	1	1	1	81.0	Male	Stage IB	I	T2	N0	M0	Current	60.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22	NO	R0	squamous-like c4	cluster 3	cluster 2	Squamous	357.0	1.0
+TCGA-22-5483	1	1	1	3	1	1	1	74.0	Male	Stage IIA	II	T1	N1	M0	Current	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22	NO	R0	RNA cluster 3			Squamous	573.0	1.0
+TCGA-22-5485	1	1	1	3	1	1	1	58.0	Female	Stage IA	I	T1	N0	M0	Former	60.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22	NO	R0	squamous-like c4	cluster 3	cluster 3	High	916.0	1.0
+TCGA-22-5489	1	1	1	3	1	1	1	64.0	Male	Stage IA	I	T1	N0	M0	Current	70.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22	NO	R0	squamous-like c4	cluster 1	cluster 2	High	1912.0	1.0
+TCGA-22-5491	1	1	1	3	1	1	1	74.0	Male	Stage IA	I	T1	N0	M0	Former	57.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22		R0	squamous-like c4	cluster 3	cluster 1	Squamous	1713.0	1.0
+TCGA-22-5492	1	1	1	3	1	1	1	73.0	Female	Stage IIIA	III	T2	N2	M0	Current	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22		R0	squamous-like c4	cluster 4	cluster 2	Squamous	506.0	1.0
+TCGA-22-A5C4	1	1	1	3	1	1	1	70.0	Male	Stage IIA	II	T2	N0	M0	Current	80.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	22	NO	R0					671.0	0.0
+TCGA-33-4532	1	0	0	1	0	1	0	68.0	Male	Stage IB	I	T2	N0	M0	Former	53.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	33	NO	R0	squamous-like c4	cluster 4	cluster 1	High	3924.0	1.0
+TCGA-33-4533	1	0	0	1	0	1	0	76.0	Female	Stage IB	I	T2	N0	M0	Current	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	33	NO	R0	GBM-like c6	cluster 4	cluster 3	Squamous	4068.0	0.0
+TCGA-33-4538	1	0	0	1	0	1	0	66.0	Male	Stage IIIA	III	T2	N2	M0	Former	51.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	33	NO		squamous-like c4	cluster 2	cluster 2	High	2979.0	1.0
+TCGA-33-4547	1	0	0	1	0	1	0	68.0	Male	Stage IB	I	T2	N0	M0	Former	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	33	NO	R0	squamous-like c4	cluster 4	cluster 2	Squamous	2419.0	0.0
+TCGA-33-4566	1	1	0	2	0	1	0	40.0	Male	Stage IB	I	T2	N0	M0	Former	20.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	33		R0	LUAD-like c10	cluster 1	cluster 2	High	5287.0	1.0
+TCGA-33-4582	1	1	0	2	0	1	0	55.0	Male	Stage IA	I	T1	N0	M0	Former	86.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	33	YES	R0	squamous-like c4	cluster 4	cluster 2	High	3149.0	1.0
+TCGA-33-4583	1	1	0	2	0	1	0	73.0	Male	Stage IA	I	T1	N0	M0	Current	46.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	33	NO	R0	squamous-like c4	cluster 3	cluster 2	BRCA-LUAD+	4601.0	1.0
+TCGA-33-4586	1	1	0	2	0	1	0	57.0	Male	Stage IIIA	III	T2	N2	M0	Current	108.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	33	YES		squamous-like c4	cluster 3	cluster 2	High	428.0	1.0
+TCGA-33-4587	1	1	1	3	1	1	1	63.0	Female	Stage IB	I	T2	N0		Current		Lung Small Cell Squamous Cell Carcinoma	33	NO	R0	RNA cluster 12			Squamous	1656.0	1.0
+TCGA-33-4589	1	1	0	2	0	1	0	62.0	Female	Stage IIB	II	T2	N1	M0	Former	45.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	33	NO					Squamous	47.0	1.0
+TCGA-33-6737	1	1	1	3	1	1	1	71.0	Male	Stage IIIA	III	T2	N2	M0	Current	20.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	33	NO		LUAD-like c10	cluster 1	cluster 4	High	601.0	1.0
+TCGA-33-6738	1	1	1	3	1	1	1	80.0	Male	Stage IIIA	III	T1	N2		Current	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	33	NO		squamous-like c4			Squamous	1927.0	0.0
+TCGA-33-A4WN	1	1	1	3	1	1	1	60.0	Male	Stage IB	I	T2	N0		Former	60.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	33		R0					143.0	1.0
+TCGA-33-A5GW	1	1	1	3	1	1	1	67.0	Male	Stage IIA	II	T1	N1		Current	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	33	NO	R0					9.0	1.0
+TCGA-33-AAS8	1	1	1	3	1	1	1	59.0	Female	Stage IA	I	T1	N0		Current	60.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	33	NO	R0					1114.0	1.0
+TCGA-33-AASB	1	1	1	3	1	1	1	66.0	Male	Stage IB	I	T2	N0		Former	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	33	NO	R0					211.0	1.0
+TCGA-33-AASD	1	1	1	3	1	1	1	83.0	Male	Stage IA	I	T1	N0		Former	84.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	33	NO	R0					3376.0	1.0
+TCGA-33-AASI	1	1	1	3	1	1	1	65.0	Female	Stage IIB	II	T2	N1		Current	60.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	33	YES						1344.0	1.0
+TCGA-33-AASJ	1	1	1	3	1	1	1	60.0	Male	Stage IB	I	T2	N0		Current		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	33	NO	R0					3600.0	1.0
+TCGA-33-AASL	1	1	1	3	1	1	1	57.0	Female	Stage IA	I	T1	N0		Former	60.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	33	NO	R0					826.0	1.0
+TCGA-34-2596	1	0	0	1	0	1	0	70.0	Male	Stage IIB	II	T2	N1	M0	Former	60.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	34	NO	R0	squamous-like c4	cluster 3	cluster 2	High	80.0	1.0
+TCGA-34-2600	1	0	0	1	0	1	0	76.0	Female	Stage IA	I	T1	N0	M0	Current	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	34	NO	R0	squamous-like c4	cluster 4	cluster 1	Squamous	1874.0	1.0
+TCGA-34-2608	1	0	0	1	0	1	0	84.0	Male	Stage IB	I	T2	N0	M0	Former	60.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	34	NO	R0	squamous-like c4	cluster 1	cluster 2	Squamous	1000.0	1.0
+TCGA-34-5231	1	1	1	3	1	1	1	72.0	Male	Stage IA	I	T1	N0	M0	Former	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	34	NO		squamous-like c4	cluster 4	cluster 4	Squamous	1984.0	1.0
+TCGA-34-5232	1	1	1	3	1	1	1	75.0	Female	Stage IIA	II	T1	N1	M0			Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	34	NO		squamous-like c4	cluster 1	cluster 4	Squamous	2471.0	0.0
+TCGA-34-5234	1	1	1	3	1	1	1	71.0	Female	Stage IA	I	T1	N0	M0	Current	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	34	NO	R0	squamous-like c4	cluster 1	cluster 2	COAD-READ	2271.0	0.0
+TCGA-34-5236	1	1	1	3	1	1	1	60.0	Male	Stage IIB	II	T3	N0	M0			Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	34	NO		squamous-like c4	cluster 1	cluster 4	Squamous	276.0	1.0
+TCGA-34-5239	1	1	1	3	1	1	1	75.0	Male	Stage IIIA	III	T4	N0	M0			Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	34	NO		squamous-like c4	cluster 2	cluster 4	BRCA-LUAD+	1834.0	0.0
+TCGA-34-5240	1	1	0	2	0	1	0	73.0	Female	Stage IIB	II	T2	N1	M0	Former	56.0	Lung Basaloid Squamous Cell Carcinoma	34	NO		squamous-like c4	cluster 3	cluster 2	High	1541.0	0.0
+TCGA-34-5241	1	1	0	2	0	1	0	79.0	Male	Stage IB	I	T2	N0	M0	Former	25.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	34	NO		squamous-like c4	cluster 4	cluster 4	Squamous	515.0	1.0
+TCGA-34-5927	1	1	1	3	1	1	1	70.0	Female	Stage IA	I	T1	N0	M0			Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	34	NO		squamous-like c4	cluster 4	cluster 3	Squamous	1361.0	0.0
+TCGA-34-5928	1	1	1	3	1	1	1	83.0	Female	Stage IIB	II	T2	N1	M0	Former	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	34	NO		squamous-like c4	cluster 1	cluster 4	High	1196.0	0.0
+TCGA-34-5929	1	1	1	3	1	1	1	78.0	Female	Stage IB	I	T2	N0	M0	Former	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	34	NO		squamous-like c4	cluster 4	cluster 3	Squamous	151.0	1.0
+TCGA-34-7107	1	1	1	3	1	1	1	70.0	Male	Stage II	II	T2	N0	M0	Current		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	34			squamous-like c4			High	34.0	1.0
+TCGA-34-8454	1	1	1	3	1	1	1	62.0	Female	Stage IIIA	III	T3	N1	M0	Current	90.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	34	NO	R0					1180.0	0.0
+TCGA-34-8455	1	1	1	3	1	1	1	67.0	Male	Stage IV	IV	T4	N0	M1	Current	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	34	NO	R0					123.0	1.0
+TCGA-34-8456	1	1	1	3	1	1	1	71.0	Female	Stage IIA	II	T2	N1	M0	Former	20.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	34	NO	R0					804.0	0.0
+TCGA-34-A5IX	1	1	1	3	1	1	1	80.0	Male	Stage IIB	II	T3	N0	M0	Current		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	34	NO						1031.0	0.0
+TCGA-37-3783	1	0	1	2	0	1	0	51.0	Male	Stage IIIA	III	T3	N2	M0			Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	37		R0	squamous-like c4	cluster 1		High	122.0	0.0
+TCGA-37-3789	1	0	0	1	0	1	0	65.0	Male	Stage IB	I	T2	N0		Never		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	37		R0	squamous-like c4	cluster 4	cluster 1	Squamous	13.0	0.0
+TCGA-37-3792	1	0	0	1	0	1	0	69.0	Male	Stage IB	I	T2	N0	M0	Never		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	37		R0	LUAD-like c10			High	12.0	0.0
+TCGA-37-4129	1	0	0	1	0	1	0	52.0	Female	Stage IA	I	T1	N0	M0	Current	30.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	37	NO	R0	GBM-like c6			Squamous	242.0	0.0
+TCGA-37-4130	1	0	0	1	0	1	0	56.0	Male	Stage IA	I	T1	N0	M0	Current	25.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	37		R0	LAML-like c13			High	247.0	0.0
+TCGA-37-4132	1	0	0	1	0	1	0	61.0	Female	Stage IV	IV	T2	N0	M1	Never		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	37	NO	R0	RNA cluster 3			Squamous	227.0	0.0
+TCGA-37-4133	1	0	0	1	0	1	0	63.0	Male	Stage IIIA	III	T4	N0	M0	Current	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	37		R0	squamous-like c4	cluster 2	cluster 3	High	238.0	0.0
+TCGA-37-4135	1	0	0	1	0	1	0	68.0	Male	Stage IB	I	T2	N0	M0	Current	45.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	37		R0	RNA cluster 12	cluster 4	cluster 3	High	207.0	0.0
+TCGA-37-4141	1	0	0	1	0	1	0	65.0	Female	Stage IA	I	T1	N0	M0	Never		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	37		R0	RNA cluster 3	cluster 4	cluster 2	High	12.0	0.0
+TCGA-37-5819	1	1	1	3	1	1	1	64.0	Male	Stage IIIA	III	T2	N2	M0	Current	45.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	37		R0	LUAD-like c10	cluster 4	cluster 3	Squamous	103.0	0.0
+TCGA-37-A5EL	1	1	1	3	1	1	1	53.0	Male	Stage IIB	II	T3	N0	M0			Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	37	YES						1143.0	1.0
+TCGA-37-A5EM	1	1	1	3	1	1	1	49.0	Male	Stage II	II	T2	N0	M0			Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	37	NO						867.0	0.0
+TCGA-37-A5EN	1	1	1	3	1	1	1	59.0	Male	Stage IIIB	III	T4	N2	M0			Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	37	NO						660.0	0.0
+TCGA-39-5011	1	1	0	2	0	1	0	70.0	Female	Stage IA	I	T1	N0	M0	Current	45.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	39	NO	R0	LUAD-like c10			High	4053.0	0.0
+TCGA-39-5016	1	1	0	2	0	1	0	44.0	Male	Stage IIA	II	T2	N1	M0	Current	40.0	Lung Basaloid Squamous Cell Carcinoma	39	NO	R0	squamous-like c4	cluster 3		BRCA-LUAD+	3850.0	0.0
+TCGA-39-5019	1	1	1	3	1	1	1	70.0	Male	Stage IB	I	T2	N0	M0	Former	30.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	39	NO	R0	squamous-like c4	cluster 1	cluster 4	High	3387.0	0.0
+TCGA-39-5021	1	1	0	2	0	1	0	70.0	Male	Stage IB	I	T2	N0	M0	Current	114.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	39	NO	R0	squamous-like c4	cluster 4	cluster 2	High	2086.0	1.0
+TCGA-39-5022	1	1	1	3	1	1	1	76.0	Male	Stage IB	I	T2	N0	M0	Current	35.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	39	NO	R0		cluster 1	cluster 4	Squamous	1679.0	1.0
+TCGA-39-5024	1	1	1	3	1	1	1	65.0	Female	Stage IIIA	III	T2	N2	M0	Current	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	39	NO	R0	squamous-like c4	cluster 1	cluster 4	High	2510.0	0.0
+TCGA-39-5027	1	1	1	3	1	1	1	73.0	Male	Stage IB	I	T2	N0	M0	Current	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	39	NO	R0	squamous-like c4	cluster 4	cluster 4	Squamous	3108.0	0.0
+TCGA-39-5028	1	1	0	2	0	1	0	75.0	Male	Stage IIIA	III	T4	N1	M0	Former	30.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	39	NO	R0	squamous-like c4	cluster 1	cluster 2	Squamous	52.0	1.0
+TCGA-39-5029	1	1	0	2	0	1	0	67.0	Male	Stage IIIA	III	T1	N2	M0	Current	192.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	39	NO	R0	squamous-like c4	cluster 4	cluster 2	High	740.0	1.0
+TCGA-39-5030	1	1	0	2	0	1	0	81.0	Female	Stage IIIA	III	T2	N2	M0	Former	8.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	39	NO	R0	squamous-like c4	cluster 1	cluster 2	Squamous	59.0	1.0
+TCGA-39-5031	1	1	0	2	0	1	0	76.0	Female	Stage IA	I	T1	N0	M0	Current	60.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	39	NO	R0	squamous-like c4	cluster 1	cluster 2	Squamous	1841.0	1.0
+TCGA-39-5034	1	1	0	2	0	1	0	73.0	Female	Stage IIB	II	T3	N0	M0	Current	84.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	39	NO	R0	LUAD-like c10			High	1107.0	1.0
+TCGA-39-5035	1	1	0	2	0	1	0	72.0	Female	Stage IA	I	T1	N0	M0	Current	47.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	39	NO	R0	squamous-like c4	cluster 1	cluster 2	Squamous	2080.0	0.0
+TCGA-39-5036	1	1	0	2	0	1	0	73.0	Male	Stage IB	I	T2	N0	M0	Current	63.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	39	NO	R0	squamous-like c4	cluster 3	cluster 2	Squamous	2165.0	0.0
+TCGA-39-5037	1	1	0	2	0	1	0	65.0	Male	Stage IIA	II	T1	N1	M0	Former	26.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	39	NO	R0	squamous-like c4	cluster 3	cluster 1	Squamous	1690.0	0.0
+TCGA-39-5039	1	1	0	2	0	1	0	76.0	Male	Stage IIA	II	T2	N0	M0	Former	64.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	39	NO	R0	squamous-like c4	cluster 4	cluster 2	High	544.0	1.0
+TCGA-39-5040	1	1	1	3	1	1	1	59.0	Male	Stage IIIA	III	T2	N2	M0	Current	60.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	39	YES	R0				High	519.0	1.0
+TCGA-43-2576	1	0	0	1	0	1	0	62.0	Female	Stage IIIA	III	T2	N2	M0	Current	20.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	43	YES	R0				Squamous	1223.0	0.0
+TCGA-43-2578	1	0	0	1	0	1	0	59.0	Female	Stage IA	I	T1	N0	M0	Current	64.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	43	NO	R0	RNA cluster 3	cluster 1	cluster 3	High	684.0	1.0
+TCGA-43-2581	1	0	0	1	0	1	0	47.0	Female	Stage IIIA	III	T3	N1	M0	Former	30.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	43	NO	R0	LUAD-like c10			High	1176.0	0.0
+TCGA-43-3394	1	0	0	1	0	1	0	52.0	Male	Stage IB	I	T2	N0	M0	Former	15.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	43	NO	R0	squamous-like c4	cluster 1	cluster 2	Squamous	1190.0	1.0
+TCGA-43-3920	1	0	0	1	0	1	0	71.0	Male	Stage IB	I	T2	N0	M0	Current	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	43	NO	R0	squamous-like c4	cluster 4	cluster 2	High	1007.0	0.0
+TCGA-43-5668	1	1	1	3	1	1	1	78.0	Male	Stage IIA	II	T1	N1	M0	Former	20.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	43	NO		RNA cluster 5	cluster 1	cluster 3	High	559.0	1.0
+TCGA-43-5670	1	1	1	3	1	1	1	70.0	Male	Stage IIA	II	T2	N0	M0	Former	30.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	43	NO					High	849.0	0.0
+TCGA-43-6143	1	1	1	3	1	1	1	70.0	Male	Stage IB	I	T2	N0	M0	Current	114.0	Lung Basaloid Squamous Cell Carcinoma	43	NO		RNA cluster 12	cluster 4	cluster 3	Squamous	699.0	0.0
+TCGA-43-6647	1	1	1	3	1	1	1	69.0	Female	Stage IIB	II	T2	N1		Current	36.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	43	NO		squamous-like c4	cluster 1	cluster 4	Squamous	757.0	0.0
+TCGA-43-6770	1	1	1	3	1	1	1	59.0	Female	Stage IB	I	T2	N0		Former	34.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	43	NO		squamous-like c4	cluster 4	cluster 4	High	653.0	0.0
+TCGA-43-6771	1	1	1	3	1	1	1	85.0	Male	Stage IB	I	T2	N0		Former	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	43	NO		squamous-like c4	cluster 1	cluster 1	Squamous	166.0	1.0
+TCGA-43-6773	1	1	1	3	1	1	1	76.0	Male	Stage IIB	II	T2	N1		Former		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	43	NO					Quiet	116.0	1.0
+TCGA-43-7656	1	1	1	3	1	1	1	71.0	Male	Stage IA	I	T1	N0		Current	45.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	43	NO		RNA cluster 12			Squamous	596.0	0.0
+TCGA-43-7657	1	1	1	3	1	1	1	68.0	Female	Stage IA	I	T1	N0		Current	45.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	43	NO					Squamous	236.0	0.0
+TCGA-43-7658	1	1	1	3	1	1	1	75.0	Female	Stage IA	I	T1	N0	M0	Current	12.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	43	NO					High	2378.0	1.0
+TCGA-43-8115	1	1	1	3	1	1	1	72.0	Female	Stage IIA	II	T2	N1		Current	55.83	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	43	NO	R0				Squamous	407.0	0.0
+TCGA-43-8116	1	1	1	3	1	1	1	73.0	Male	Stage IA	I	T1	N0	M0	Former	35.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	43	NO					Squamous	358.0	0.0
+TCGA-43-8118	1	1	1	3	1	1	1	55.0	Female	Stage IA	I	T1	N0	M0	Former	20.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	43	NO						89.0	1.0
+TCGA-43-A474	1	1	1	3	1	1	1	66.0	Male	Stage IIA	II	T2	N0	M0	Current	47.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	43	NO	R0					353.0	0.0
+TCGA-43-A475	1	1	1	3	1	1	1	67.0	Female	Stage IIB	II	T3	N0	M0	Current	100.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	43	YES	R1					296.0	0.0
+TCGA-43-A56U	1	1	1	3	1	1	1	76.0	Female	Stage IA	I	T1	N0		Current	20.5	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	43	NO	R0					432.0	0.0
+TCGA-43-A56V	1	1	1	3	1	1	1	61.0	Male	Stage IIIA	III	T2	N2	M0	Current	48.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	43	NO						366.0	0.0
+TCGA-46-3765	1	0	0	1	0	1	0	59.0	Female	Stage IA	I	T1	N0	M0	Former		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	46	NO	R0	squamous-like c4	cluster 3	cluster 2	Squamous	405.0	0.0
+TCGA-46-3766	1	0	0	1	0	1	0	62.0	Female	Stage IA	I	T1	N0	M0	Current		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	46	NO	R0	squamous-like c4	cluster 4	cluster 4	Squamous	370.0	0.0
+TCGA-46-3767	1	0	0	1	0	1	0	76.0	Male	Stage IA	I	T1	N0	M0	Former		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	46		R0	squamous-like c4	cluster 1	cluster 4	Kirc+	396.0	0.0
+TCGA-46-3768	1	0	0	1	0	1	0	58.0	Male	Stage IIIA	III	T3	N1	M0	Current		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	46	YES	R0	squamous-like c4	cluster 3	cluster 2	Squamous	299.0	1.0
+TCGA-46-3769	1	0	0	1	0	1	0	57.0	Male			T4	N0	M0	Current		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	46	YES	R1	LUAD-like c10	cluster 2	cluster 2	High	135.0	0.0
+TCGA-46-6025	1	1	1	3	1	1	1	71.0	Male	Stage IIB	II	T2	N1	M0	Current		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	46	NO	R0	squamous-like c4	cluster 3	cluster 4	High	324.0	0.0
+TCGA-46-6026	1	1	1	3	1	1	1	81.0	Male	Stage IIB	II	T2	N1	M0	Former		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	46	YES	R2	squamous-like c4	cluster 4	cluster 4	High	423.0	0.0
+TCGA-51-4079	1	0	0	1	0	1	0	73.0	Female	Stage IB	I	T2	N0		Current	25.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	51	NO	R0	squamous-like c4	cluster 3	cluster 2	Squamous	12.0	1.0
+TCGA-51-4080	1	0	0	1	0	1	0	65.0	Male	Stage IIIB	III	T4	N1		Current		Lung Basaloid Squamous Cell Carcinoma	51	NO	R0	squamous-like c4	cluster 3	cluster 1	Squamous	12.0	1.0
+TCGA-51-4081	1	0	0	1	0	1	0	55.0	Male	Stage IIB	II	T2	N1	M0	Former	80.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	51		R0	squamous-like c4	cluster 3	cluster 1	Squamous	911.0	0.0
+TCGA-51-6867	1	1	1	3	1	1	1	72.0	Female	Stage I	I	T1	N0	M0	Current	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	51	NO	R0	squamous-like c4			Squamous	1856.0	1.0
+TCGA-52-7622	1	1	1	3	1	1	1	62.0	Female	Stage IA	I	T1	N0	M0	Current	22.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	52	NO	R0				Squamous	862.0	0.0
+TCGA-52-7809	1	1	1	3	1	1	1	74.0	Male	Stage IB	I	T2	N0	M0	Former	60.0	Lung Basaloid Squamous Cell Carcinoma	52		R0				High	166.0	1.0
+TCGA-52-7810	1	1	1	3	1	1	1	60.0	Female	Stage IIB	II	T3	N0	M0	Former	20.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	52	YES					Squamous	923.0	0.0
+TCGA-52-7811	1	1	1	3	1	1	1	67.0	Male	Stage IB	I	T2	N0	M0	Former	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	52	NO	R0				Squamous	266.0	1.0
+TCGA-52-7812	1	1	1	3	1	1	1	68.0	Male			T2	N2	M0	Current	30.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	52	YES	R0				High	835.0	1.0
+TCGA-56-1622	1	0	0	1	0	1	0	58.0	Male	Stage IB	I	T2	N0	M0	Current	86.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	NO	R0	squamous-like c4	cluster 4	cluster 3	High	881.0	1.0
+TCGA-56-5897	1	1	1	3	1	1	1	74.0	Male	Stage IA	I	T1	N0		Former		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	NO		squamous-like c4	cluster 4	cluster 2	Squamous	378.0	0.0
+TCGA-56-5898	1	1	1	3	1	1	1	69.0	Male	Stage IA	I	T1	N0	M0	Former		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	NO	R0	squamous-like c4	cluster 1	cluster 2	Squamous	555.0	0.0
+TCGA-56-6545	1	1	1	3	1	1	1	77.0	Female	Stage IB	I	T2	N0	M0	Current		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	NO	R0	squamous-like c4	cluster 1	cluster 4	High	666.0	0.0
+TCGA-56-6546	1	1	1	3	1	0	0	67.0	Male	Stage IIA	II	T2	N0		Current		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	NO		RNA cluster 2	cluster 4	cluster 4	High		
+TCGA-56-7221	1	1	1	3	1	1	1	79.0	Male	Stage IB	I	T2	N0	M0	Former	25.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	NO	R0	squamous-like c4			Squamous	608.0	0.0
+TCGA-56-7222	1	1	1	3	1	1	1	60.0	Male	Stage IB	I	T2	N0	M0	Former	23.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	NO		squamous-like c4			Squamous	562.0	1.0
+TCGA-56-7223	1	1	1	3	1	1	1	66.0	Male	Stage IIIA	III	T3	N1		Current		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	NO	R0	RNA cluster 3			BRCA-LUAD+	442.0	1.0
+TCGA-56-7579	1	1	1	3	1	1	1	61.0	Male	Stage IIIA	III	T3	N1	M0	Current	2.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	YES	R0	squamous-like c4			Squamous	951.0	1.0
+TCGA-56-7580	1	1	1	3	1	1	1	84.0	Male	Stage IB	I	T2	N0	M0	Former		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	NO	R0	squamous-like c4			Squamous	925.0	0.0
+TCGA-56-7582	1	1	1	3	1	1	1	83.0	Male	Stage IB	I	T2	N0	M0	Former		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	NO	R0	squamous-like c4			Squamous	601.0	0.0
+TCGA-56-7730	1	1	1	3	1	1	1	73.0	Male	Stage IIA	II	T2	N0	M0	Former		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	YES	R1				Squamous	198.0	1.0
+TCGA-56-7731	1	1	1	3	1	1	1	66.0	Female	Stage IB	I	T2	N0		Current	100.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	NO					Squamous	3.0	1.0
+TCGA-56-7822	1	1	1	3	1	1	1	75.0	Male	Stage IIB	II	T2	N1	M0	Current	60.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56		R0	squamous-like c4			Squamous	532.0	1.0
+TCGA-56-7823	1	1	1	3	1	1	1	58.0	Female	Stage IIA	II	T1	N1	M0	Current	80.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	NO					Squamous	1011.0	0.0
+TCGA-56-8082	1	1	1	3	1	1	1	80.0	Female	Stage IIA	II	T2	N0		Former		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	NO	R0				High	455.0	0.0
+TCGA-56-8083	1	1	1	3	1	1	1	56.0	Male	Stage IB	I	T2	N0		Current	30.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56		R0				Squamous	150.0	0.0
+TCGA-56-8201	1	1	1	3	1	1	1	74.0	Male	Stage IIB	II	T3	N0		Current		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	NO	R0				Squamous	397.0	1.0
+TCGA-56-8304	1	1	1	3	1	1	1	73.0	Female	Stage IA	I	T1	N0		Former	58.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56		R0					106.0	0.0
+TCGA-56-8305	1	1	1	3	1	1	1	72.0	Male	Stage IB	I	T2	N0	M0	Former	100.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56		R0				Squamous	105.0	0.0
+TCGA-56-8307	1	1	1	3	1	1	1	55.0	Female	Stage IIB	II	T3	N0	M0	Former	35.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	NO	R0				Squamous	818.0	0.0
+TCGA-56-8308	1	1	1	3	1	1	1	79.0	Male	Stage IIB	II	T3	N0		Former	63.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	YES	R1				Squamous	517.0	0.0
+TCGA-56-8309	1	1	1	3	1	1	1	66.0	Male	Stage IA	I	T1	N0		Former	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	NO	R0				Squamous	428.0	0.0
+TCGA-56-8503	1	1	1	3	1	1	1	76.0	Female	Stage IIB	II	T3	N0	M0	Former	91.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56		R0					41.0	0.0
+TCGA-56-8504	1	1	1	3	1	1	1	74.0	Male	Stage IB	I	T2	N0		Current		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	NO	R0					510.0	0.0
+TCGA-56-8622	1	1	1	3	1	1	1	68.0	Male	Stage IB	I	T2	N0	M0	Former	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56		R0					55.0	0.0
+TCGA-56-8623	1	1	1	3	1	1	1	71.0	Male	Stage IB	I	T2	N0		Former	45.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	NO	R0					692.0	1.0
+TCGA-56-8624	1	1	1	3	1	1	1	84.0	Male	Stage IIB	II	T3	N0		Former	20.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	NO	R0					420.0	0.0
+TCGA-56-8625	1	1	1	3	1	1	1	66.0	Female	Stage IIIA	III	T3	N1		Former		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	NO						315.0	1.0
+TCGA-56-8626	1	1	1	3	1	1	1	59.0	Male	Stage IA	I	T1	N0		Former	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	NO	R0					302.0	1.0
+TCGA-56-8628	1	1	1	3	1	1	1	78.0	Male	Stage IA	I	T1	N0		Current		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	NO	R0					616.0	0.0
+TCGA-56-8629	1	1	1	3	1	1	1	63.0	Male	Stage IIA	II	T2	N0		Current	66.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	NO	R0					481.0	0.0
+TCGA-56-A49D	1	1	1	3	1	1	1	67.0	Male	Stage IIIA	III	T2	N2		Current	53.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	NO	R0					637.0	0.0
+TCGA-56-A4BW	1	1	1	3	1	1	1	55.0	Male	Stage IIA	II	T2	N1	M0	Current	120.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	NO	R0					585.0	0.0
+TCGA-56-A4BX	1	1	1	3	1	1	1	70.0	Male	Stage IIA	II	T2	N0		Current	83.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	NO	R0					405.0	0.0
+TCGA-56-A4BY	1	1	1	3	1	1	1	66.0	Male	Stage IB	I	T2	N0		Current	65.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	YES						543.0	1.0
+TCGA-56-A4ZJ	1	1	1	3	1	1	1	75.0	Female	Stage IA	I	T1	N0	M0	Current	100.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	NO	R0					640.0	0.0
+TCGA-56-A4ZK	1	1	1	3	1	1	1	76.0	Female	Stage IB	I	T2	N0	M0	Current		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	NO	R1					570.0	0.0
+TCGA-56-A5DR	1	1	1	3	1	1	1	81.0	Male	Stage IA	I	T1	N0		Never		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	NO	R0					4.0	0.0
+TCGA-56-A5DS	1	1	0	2	0	1	0	72.0	Female	Stage IB	I	T2	N0		Former	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56		R0					8.0	0.0
+TCGA-56-A62T	1	1	1	3	1	1	1	78.0	Male	Stage IIA	II	T2	N0		Former	102.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	56	YES	R1					440.0	0.0
+TCGA-58-8386	1	1	1	3	1	1	1	75.0	Male	Stage IV	IV	T3		M1	Former	65.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	58	NO	R0				Squamous	1.0	1.0
+TCGA-58-8387	1	1	1	3	1	1	1	60.0	Male	Stage IIA	II	T2	N0	M0	Current	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	58	NO	R0				Squamous	403.0	1.0
+TCGA-58-8388	1	1	1	3	1	1	1	60.0	Male	Stage IB	I	T2	N0	M0	Former	80.0	Lung Basaloid Squamous Cell Carcinoma	58	NO	R0					412.0	1.0
+TCGA-58-8390	1	1	1	3	1	1	1	70.0	Male	Stage IIA	II	T2	N0	M0	Current	120.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	58	NO	R0					911.0	0.0
+TCGA-58-8391	1	1	1	3	1	1	1	57.0	Female	Stage IIIA	III	T2	N2	M0	Former	30.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	58	YES	R0					2167.0	0.0
+TCGA-58-8392	1	1	1	3	1	1	1	70.0	Male	Stage IB	I	T2	N0	M0	Former	80.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	58	NO	R0					501.0	1.0
+TCGA-58-8393	1	1	1	3	1	1	1	68.0	Female	Stage IB	I	T2	N0	M0	Former	7.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	58	NO	R0					1058.0	0.0
+TCGA-58-A46J	1	1	1	3	1	1	1	64.0	Male	Stage IIB	II	T2	N1	M0	Former		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	58	NO	R0					2589.0	0.0
+TCGA-58-A46K	1	1	1	3	1	1	1	59.0	Male	Stage IIIA	III	T2	N2	M0	Current	10.0	Lung Basaloid Squamous Cell Carcinoma	58	YES	R0					1045.0	1.0
+TCGA-58-A46L	1	1	1	3	1	1	1	73.0	Male	Stage IIIA	III	T2	N2	M0	Former		Lung Basaloid Squamous Cell Carcinoma	58	NO	R0					1723.0	0.0
+TCGA-58-A46M	1	1	1	3	1	1	1	61.0	Male	Stage IIB	II	T2	N1	M0	Former		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	58	NO	R0					1072.0	0.0
+TCGA-58-A46N	1	1	1	3	1	1	1	52.0	Male	Stage IB	I	T2	N0	M0	Former	50.0	Lung Basaloid Squamous Cell Carcinoma	58	NO	R0					910.0	0.0
+TCGA-60-2695	1	0	0	1	0	1	0	74.0	Female	Stage IB	I	T2	N0	M0	Former	64.0	Lung Basaloid Squamous Cell Carcinoma	60	NO	R0	RNA cluster 12			High	642.0	0.0
+TCGA-60-2696	1	0	0	1	0	1	0	76.0	Female	Stage IIA	II	T2	N0	M0	Former	15.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	60	NO		squamous-like c4			Squamous	109.0	1.0
+TCGA-60-2697	1	1	1	3	1	1	1	41.0	Male	Stage IIA	II	T2	N2	M0			Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	60	NO					Kirc+	372.0	1.0
+TCGA-60-2698	1	0	0	1	0	1	0	62.0	Male	Stage IIB	II	T2	N1	M0	Current		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	60	NO		squamous-like c4	cluster 1	cluster 2	High	311.0	1.0
+TCGA-60-2703	1	1	1	3	1	1	1	73.0	Male	Stage IIB	II	T2	N1	M0	Current	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	60	NO	R0	squamous-like c4			Squamous	2945.0	1.0
+TCGA-60-2704	1	1	1	3	1	1	1	73.0	Male	Stage IIB	II	T2	N1	M0	Former	60.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	60	NO	R0	squamous-like c4			High	1154.0	1.0
+TCGA-60-2706	1	0	0	1	0	1	0	58.0	Male	Stage IA	I	T1	N0	M0	Former	51.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	60	NO		LUAD-like c10			Squamous	2820.0	0.0
+TCGA-60-2707	1	0	0	1	0	1	0	70.0	Male	Stage IB	I	T2	N0	M0	Former	49.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	60	NO		squamous-like c4	cluster 4		Squamous	667.0	1.0
+TCGA-60-2708	1	0	0	1	0	1	0	64.0	Female	Stage IIB	II	T2	N1	M0	Current	20.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	60	NO	R0	squamous-like c4	cluster 2	cluster 2	High	2447.0	0.0
+TCGA-60-2709	1	1	1	3	1	1	1	69.0	Male	Stage IB	I	T2	N0		Former	157.5	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	60	NO	R0	squamous-like c4	cluster 1	cluster 4	Squamous	1505.0	0.0
+TCGA-60-2710	1	0	0	1	0	1	0	67.0	Female	Stage IIA	II	T1	N1	M0	Current	63.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	60	NO		squamous-like c4	cluster 3	cluster 2	Squamous	2024.0	0.0
+TCGA-60-2711	1	0	0	1	0	1	0	64.0	Female	Stage IB	I	T2	N0	M0	Current	39.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	60	NO	R0	squamous-like c4	cluster 4	cluster 2	Squamous	1260.0	0.0
+TCGA-60-2712	1	0	0	1	0	1	0	79.0	Female	Stage IIB	II	T2	N1	M0	Former	10.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	60	NO	R0	squamous-like c4	cluster 4	cluster 2	Squamous	274.0	1.0
+TCGA-60-2713	1	0	0	1	0	1	0	64.0	Male	Stage IB	I	T2	N0	M0	Former	110.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	60	NO	R0	squamous-like c4	cluster 4	cluster 2	Squamous	1731.0	0.0
+TCGA-60-2714	1	0	0	1	0	1	0	66.0	Female	Stage IIB	II	T2	N1	M0	Current	90.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	60	NO	R0	LUAD-like c10			High	1531.0	0.0
+TCGA-60-2715	1	0	0	1	0	1	0	51.0	Male	Stage IA	I	T1	N0	M0	Current	25.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	60	YES		squamous-like c4	cluster 4		High	1075.0	1.0
+TCGA-60-2716	1	0	0	1	0	1	0	39.0	Male	Stage IIB	II	T2	N1	M0	Never		Lung Papillary Squamous Cell Caricnoma	60	NO	R0	squamous-like c4			Quiet	1475.0	0.0
+TCGA-60-2719	1	0	0	1	0	1	0	83.0	Female	Stage IB	I	T1	N0	M0	Former	7.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	60	NO	R0	squamous-like c4	cluster 4	cluster 3	Squamous	1297.0	0.0
+TCGA-60-2720	1	0	0	1	0	1	0	60.0	Female	Stage IB	I	T2	N0	M0	Current	110.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	60		R0	squamous-like c4	cluster 4	cluster 2	Squamous	97.0	0.0
+TCGA-60-2721	1	0	0	1	0	1	0	73.0	Male	Stage IB	I	T2	N0	M0	Current	93.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	60	NO	R0	squamous-like c4	cluster 4	cluster 1	Squamous	983.0	0.0
+TCGA-60-2722	1	0	0	1	0	1	0	66.0	Male	Stage IIB	II	T2	N1	M0	Current	90.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	60	NO	R0	squamous-like c4	cluster 3	cluster 1	BRCA-LUAD+	908.0	0.0
+TCGA-60-2723	1	0	0	1	0	1	0	74.0	Female	Stage IB	I	T2	N0	M0	Current	58.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	60	NO	R0	squamous-like c4	cluster 1	cluster 2	High	1092.0	0.0
+TCGA-60-2724	1	0	0	1	0	1	0	47.0	Male	Stage IIIA	III	T3	N1	M0	Current	60.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	60	NO	R0	squamous-like c4	cluster 4	cluster 2	Squamous	717.0	0.0
+TCGA-60-2725	1	0	0	1	0	1	0	74.0	Male	Stage IB	I	T2	N0	M0	Former	56.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	60	NO	R0	squamous-like c4	cluster 4	cluster 2	Kirc+	816.0	0.0
+TCGA-60-2726	1	0	0	1	0	1	0	56.0	Male	Stage IIA	II	T2	N1	M0	Current	42.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	60	NO	R0	squamous-like c4	cluster 4		High	358.0	1.0
+TCGA-63-5128	1	1	0	2	0	0	0		Male	Stage IB	I	T2	N0	M0	Current		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	63	NO	R0	squamous-like c4	cluster 3	cluster 1	Squamous		
+TCGA-63-5131	1	1	0	2	0	0	0		Male	Stage IIB	II	T2	N1	M0	Current	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	63	NO	R0	squamous-like c4	cluster 4	cluster 2	Squamous		
+TCGA-63-6202	1	1	1	3	1	1	1		Male	Stage IIA	II	T2	N0	M0	Current	35.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	63	NO	R0	LUAD-like c10	cluster 1	cluster 4	High	1602.0	0.0
+TCGA-63-7020	1	1	1	3	1	1	1		Male	Stage IA	I	T1	N0	M0	Current	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	63	NO	R0	squamous-like c4			High	2133.0	0.0
+TCGA-63-7021	1	1	1	3	1	1	1		Male	Stage IA	I	T1	N0	M0	Current	21.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	63	NO	R0	squamous-like c4			Squamous	2142.0	0.0
+TCGA-63-7022	1	1	1	3	1	1	1		Female	Stage IA	I	T1	N0	M0	Current	30.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	63	NO	R0	squamous-like c4			High	2073.0	0.0
+TCGA-63-7023	1	1	0	2	0	1	0		Male	Stage IIA	II	T1	N1	M0	Current	55.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	63	YES	R0	squamous-like c4			Squamous	1682.0	0.0
+TCGA-63-A5M9	1	1	1	3	1	1	1		Female	Stage IIB	II	T2	N1	M0	Current	25.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	63							0.0	0.0
+TCGA-63-A5MB	1	1	1	3	1	1	1	62.0	Male	Stage IB	I	T2	N0	M0	Former	25.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	63	NO	R0					3123.0	0.0
+TCGA-63-A5MG	1	1	1	3	1	1	1	68.0	Male	Stage IB	I	T2	N0	M0	Former		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	63	NO	R0					2148.0	0.0
+TCGA-63-A5MH	1	1	1	3	1	1	1	68.0	Male	Stage IA	I	T1	N0	M0	Former	35.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	63	NO	R0					2026.0	0.0
+TCGA-63-A5MI	1	1	1	3	1	1	1	65.0	Male	Stage IIIA	III	T2	N2	M0	Current	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	63	NO	R0					1784.0	0.0
+TCGA-63-A5MJ	1	1	1	3	1	1	1	54.0	Male	Stage IIB	II	T2	N1	M0	Former		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	63	NO	R0					1824.0	0.0
+TCGA-63-A5ML	1	1	1	3	1	1	1	68.0	Male	Stage IB	I	T2	N0	M0	Current	60.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	63	NO	R0					1386.0	0.0
+TCGA-63-A5MM	1	1	1	3	1	1	1	69.0	Female	Stage IIB	II	T2	N1	M0	Former	30.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	63	NO	R0					456.0	1.0
+TCGA-63-A5MN	1	1	1	3	1	1	1	78.0	Female	Stage IIB	II	T3	N0	M0	Never		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	63	YES	R1					345.0	1.0
+TCGA-63-A5MP	1	1	1	3	1	1	1	56.0	Male	Stage IIB	II	T2	N1	M0	Current	41.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	63	YES	R0					769.0	0.0
+TCGA-63-A5MR	1	1	1	3	1	1	1	70.0	Female	Stage IB	I	T2	N0	M0	Current	120.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	63	NO	R0					2716.0	0.0
+TCGA-63-A5MS	1	1	1	3	1	1	1	78.0	Male	Stage IB	I	T2	N0	M0	Former	6.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	63	NO	R0					2381.0	0.0
+TCGA-63-A5MT	1	1	1	3	1	1	1	74.0	Male	Stage IIB	II	T3	N0	M0	Current	100.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	63	NO	R0					498.0	0.0
+TCGA-63-A5MU	1	1	1	3	1	0	0	48.0	Male	Stage IIB	II	T2	N1	M0	Current	15.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	63	NO	R0						
+TCGA-63-A5MV	1	1	1	3	1	1	1	69.0	Male	Stage IIA	II	T2	N0	M0	Current	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	63	NO	R0					1100.0	0.0
+TCGA-63-A5MW	1	1	1	3	1	1	1	76.0	Male	Stage IB	I	T2	N0	M0	Current	60.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	63	NO	R0					1639.0	0.0
+TCGA-63-A5MY	1	1	1	3	1	1	1	63.0	Male	Stage IA	I	T1	N0	M0	Current	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	63	NO	R0					1052.0	0.0
+TCGA-66-2727	1	0	0	1	0	1	0	55.0	Female	Stage IB	I	T2	N0	M0	Current	56.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66		R0	squamous-like c4	cluster 3	cluster 2	Squamous	516.0	1.0
+TCGA-66-2734	1	0	0	1	0	1	0	62.0	Female	Stage IB	I	T2	N0	M0	Current	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66	NO	R0	squamous-like c4	cluster 4	cluster 2	Squamous	1311.0	0.0
+TCGA-66-2737	1	0	0	1	0	1	0	72.0	Male	Stage IIB	II	T2	N1	M0	Former	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66		R0	squamous-like c4			High	61.0	0.0
+TCGA-66-2742	1	0	0	1	0	1	0	70.0	Male	Stage IV	IV	T2	N1	M1	Former	44.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66	NO	R0	squamous-like c4	cluster 4	cluster 2	High	641.0	0.0
+TCGA-66-2744	1	0	0	1	0	1	0	71.0	Male	Stage IIB	II	T2	N1	M0	Current	63.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66		R0	squamous-like c4	cluster 1	cluster 4	Kirc+	30.0	0.0
+TCGA-66-2753	1	0	0	1	0	1	0	69.0	Male	Stage IB	I	T2	N0	M0	Current	162.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66		R0	squamous-like c4			Squamous	31.0	0.0
+TCGA-66-2754	1	0	0	1	0	1	0	67.0	Male	Stage IIIA	III	T2	N2	M0	Current	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66		R0	LUAD-like c10	cluster 4	cluster 3	Squamous	61.0	0.0
+TCGA-66-2755	1	0	0	1	0	1	0	63.0	Male	Stage IB	I	T2	N0	M0	Former	20.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66		R0	squamous-like c4	cluster 4	cluster 2	Squamous	28.0	0.0
+TCGA-66-2756	1	0	0	1	0	1	0	68.0	Male	Stage IIIB	III	T4	N0	M0	Current		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66		R0	LUAD-like c10	cluster 4		High	30.0	0.0
+TCGA-66-2757	1	0	0	1	0	1	0	65.0	Female	Stage IA	I	T1	N0	M0	Current	72.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66	YES	R0	RNA cluster 12	cluster 4		High	1338.0	1.0
+TCGA-66-2758	1	0	0	1	0	1	0	71.0	Male	Stage IB	I	T2	N0	M0	Current	56.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66	NO	R0	squamous-like c4	cluster 3	cluster 3	High	639.0	0.0
+TCGA-66-2759	1	0	0	1	0	1	0	66.0	Male	Stage IIIA	III	T2	N2	M0	Former	16.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66	YES	R0	squamous-like c4	cluster 2	cluster 2	Squamous	762.0	0.0
+TCGA-66-2763	1	0	0	1	0	1	0	63.0	Female	Stage IB	I	T2	N0	M0	Current	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66		R0	squamous-like c4	cluster 2	cluster 1	Squamous	30.0	0.0
+TCGA-66-2765	1	0	0	1	0	1	0	64.0	Male	Stage IB	I	T2	N0	M0	Current	108.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66		R0	squamous-like c4	cluster 4	cluster 2	Squamous	61.0	0.0
+TCGA-66-2766	1	0	0	1	0	1	0	54.0	Male	Stage IIIA	III	T2	N2	M0	Current	80.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66		R0	squamous-like c4	cluster 2	cluster 2	High	31.0	0.0
+TCGA-66-2767	1	0	0	1	0	1	0	62.0	Male	Stage IIIB	III	T2	N3	M0	Current	43.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66		R0	squamous-like c4	cluster 2	cluster 2	Squamous	61.0	0.0
+TCGA-66-2768	1	0	0	1	0	1	0	57.0	Male	Stage IIB	II	T2	N1	M0	Former		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66		R0	squamous-like c4	cluster 1	cluster 1	Squamous	61.0	0.0
+TCGA-66-2769	1	0	0	1	0	1	0	75.0	Male	Stage IIIB	III	T4	N0	M0	Former	33.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66		R1	squamous-like c4			Squamous	215.0	1.0
+TCGA-66-2770	1	0	0	1	0	1	0	79.0	Male	Stage IB	I	T2	N0	M0	Former	25.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66		R0	squamous-like c4	cluster 1	cluster 2	Squamous	700.0	0.0
+TCGA-66-2771	1	0	0	1	0	1	0	60.0	Male	Stage IIB	II	T2	N1	M0	Current	70.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66	NO	R0	squamous-like c4	cluster 4	cluster 2	Squamous	578.0	0.0
+TCGA-66-2773	1	0	0	1	0	1	0	69.0	Male	Stage IB	I	T2	N0	M0	Former	58.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66		R0	squamous-like c4	cluster 3		Squamous	92.0	1.0
+TCGA-66-2777	1	0	0	1	0	1	0	71.0	Male	Stage IB	I	T2	N0	M0	Current	12.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66		R0	squamous-like c4	cluster 4	cluster 2	BRCA-LUAD+	61.0	0.0
+TCGA-66-2778	1	0	0	1	0	1	0	68.0	Female	Stage IIIB	III	T2	N3	M0	Current	37.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66	YES	R2	squamous-like c4	cluster 4		Squamous	578.0	0.0
+TCGA-66-2780	1	0	0	1	0	1	0	65.0	Male	Stage IB	I	T2	N0	M0	Former	28.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66		R0	squamous-like c4	cluster 4	cluster 2	Squamous	366.0	1.0
+TCGA-66-2781	1	0	0	1	0	1	0	67.0	Male	Stage IB	I	T2	N0	M0	Current	80.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66		R0	squamous-like c4	cluster 4	cluster 2	Squamous	121.0	0.0
+TCGA-66-2782	1	0	0	1	0	1	0	71.0	Male	Stage IIB	II	T3	N0	M0	Current	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66	NO	R0	squamous-like c4	cluster 4	cluster 2	Squamous	365.0	1.0
+TCGA-66-2783	1	0	0	1	0	1	0	67.0	Male	Stage IIIB	III	T2	N3	M0	Current	65.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66	YES	R2	squamous-like c4	cluster 3	cluster 2	Squamous	759.0	0.0
+TCGA-66-2785	1	0	0	1	0	1	0	65.0	Male	Stage IB	I	T2	N0	M0	Current	70.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66		R0	BRCA basal-like c8	cluster 4	cluster 2	High	60.0	0.0
+TCGA-66-2786	1	0	0	1	0	1	0	68.0	Female	Stage IA	I	T1	N0	M0	Current	74.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66	NO	R0	squamous-like c4	cluster 4	cluster 2	Squamous	790.0	0.0
+TCGA-66-2787	1	0	0	1	0	1	0	57.0	Male	Stage IA	I	T1	N0	M0	Current	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66	NO	R0	squamous-like c4	cluster 3	cluster 2	Squamous	1217.0	0.0
+TCGA-66-2788	1	0	0	1	0	1	0	56.0	Male	Stage IB	I	T2	N0	M0	Current	80.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66	NO	R0	squamous-like c4	cluster 4	cluster 2	High	699.0	0.0
+TCGA-66-2789	1	0	0	1	0	1	0	73.0	Male	Stage IIIB	III	T1	N3	M0	Current	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66		R0	squamous-like c4	cluster 4	cluster 2	Squamous	123.0	1.0
+TCGA-66-2790	1	0	0	1	0	1	0	72.0	Male	Stage IIB	II	T2	N1	M0	Current	57.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66	NO	R0	squamous-like c4			Squamous	699.0	0.0
+TCGA-66-2791	1	0	0	1	0	1	0	66.0	Male	Stage IIIB	III	T2	N3	M0	Current	25.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66		R1	squamous-like c4	cluster 3	cluster 2	Squamous	153.0	1.0
+TCGA-66-2792	1	0	0	1	0	1	0	58.0	Male	Stage IIB	II	T2	N1	M0	Current	10.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66	NO	R0	squamous-like c4	cluster 3	cluster 2	Squamous	913.0	0.0
+TCGA-66-2793	1	0	0	1	0	1	0	68.0	Male	Stage IIIB	III	T4	N1	M0	Current	112.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66		R0	squamous-like c4	cluster 1	cluster 3	High	306.0	1.0
+TCGA-66-2794	1	0	0	1	0	1	0	64.0	Male	Stage IIIB	III	T4	N2	M0	Current	100.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66	YES	R0	squamous-like c4	cluster 2	cluster 2	Squamous	1645.0	0.0
+TCGA-66-2795	1	0	0	1	0	1	0	68.0	Male	Stage IIIB	III	T4	N1	M0	Current	86.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66		R0	squamous-like c4	cluster 3	cluster 4	Squamous	122.0	0.0
+TCGA-66-2800	1	0	0	1	0	1	0	70.0	Male	Stage IIIB	III	T4	N0	M0	Current	75.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	66	NO	R0	squamous-like c4	cluster 3	cluster 2	Squamous	1492.0	0.0
+TCGA-68-7755	1	1	1	3	1	1	1	60.0	Female	Stage IIA	II	T1	N1	M0	Current	78.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	68	NO					Squamous	83.0	0.0
+TCGA-68-7756	1	1	1	3	1	1	1	84.0	Male	Stage IIIA	III	T4	N1		Former	20.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	68	YES					Squamous	202.0	0.0
+TCGA-68-7757	1	1	1	3	1	1	1	74.0	Male	Stage IA	I	T1	N0		Current	25.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	68	NO					Squamous	211.0	0.0
+TCGA-68-8250	1	1	1	3	1	1	1	66.0	Male	Stage IA	I	T1	N0		Current	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	68	NO					High	244.0	0.0
+TCGA-68-8251	1	1	1	3	1	1	1	78.0	Male	Stage IB	I	T2	N0	M0	Former	52.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	68	NO					Squamous	406.0	0.0
+TCGA-68-A59I	1	1	1	3	1	1	1	73.0	Female	Stage IIIA	III	T3	N1	M0	Current	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	68	YES						492.0	0.0
+TCGA-68-A59J	1	1	1	3	1	1	1	74.0	Female	Stage IB	I	T2	N0		Current	45.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	68	NO	R0					448.0	0.0
+TCGA-6A-AB49	1	1	1	3	1	0	0	73.0	Female	Stage IB	I	T2	N0		Former	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	6A	NO							
+TCGA-70-6722	1	1	1	3	1	1	1	47.0	Male	Stage IIIA	III	T3	N1	M0	Never		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	70	YES		squamous-like c4	cluster 1	cluster 4	Squamous	367.0	0.0
+TCGA-70-6723	1	1	1	3	1	1	1	65.0	Male	Stage IIA	II	T3	N0	M0	Never		Lung Papillary Squamous Cell Caricnoma	70	YES		squamous-like c4	cluster 2	cluster 3	Squamous	375.0	0.0
+TCGA-77-6842	1	1	1	3	1	1	1	79.0	Male	Stage IIB	II	T2	N1	M0	Current	22.5	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	NO	R0	squamous-like c4			High	899.0	1.0
+TCGA-77-6843	1	1	1	3	1	1	1	74.0	Male	Stage IIA	II	T1	N1	M0	Former	30.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	NO	R0	squamous-like c4			Squamous	2224.0	1.0
+TCGA-77-6844	1	1	1	3	1	1	1	74.0	Male	Stage IIIA	III	T3	N1	M0	Current	45.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	YES	R0	squamous-like c4			Squamous	2284.0	1.0
+TCGA-77-6845	1	1	1	3	1	1	1	69.0	Male	Stage IIB	II	T3	N0	M0	Current	51.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	NO	R0	squamous-like c4			Squamous	708.0	1.0
+TCGA-77-7138	1	1	1	3	1	1	1	67.0	Male	Stage IB	I	T2	N0	M0	Former	20.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	NO	R0	squamous-like c4			High	340.0	1.0
+TCGA-77-7139	1	1	1	3	1	1	1	56.0	Male	Stage IIB	II	T2	N1	M0	Current	2.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77		R0	squamous-like c4			Squamous	4261.0	0.0
+TCGA-77-7140	1	1	1	3	1	1	1	69.0	Female	Stage IIB	II	T2	N1	M0	Never		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	NO	R0	squamous-like c4			High	632.0	1.0
+TCGA-77-7141	1	1	1	3	1	1	1	64.0	Male	Stage IB	I	T2	N0	M0	Current	70.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77		R0	squamous-like c4			Squamous	15.0	0.0
+TCGA-77-7142	1	1	1	3	1	1	1	59.0	Female	Stage IB	I	T2	N0	M0	Current	52.5	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77		R0	squamous-like c4			Squamous	2227.0	0.0
+TCGA-77-7335	1	1	1	3	1	1	1	62.0	Female	Stage IIIB	III	T4	N2	M0	Former	52.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	NO	R0	squamous-like c4			Kirc+	2133.0	1.0
+TCGA-77-7337	1	1	1	3	1	1	1	65.0	Male	Stage IIB	II	T2	N1	M0	Current	79.5	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	NO	R0	squamous-like c4			High	3253.0	1.0
+TCGA-77-7338	1	1	1	3	1	1	1	64.0	Male	Stage IB	I	T2	N0	M0	Former	41.25	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	NO	R1	squamous-like c4			Squamous	5.0	1.0
+TCGA-77-7463	1	1	1	3	1	1	1	75.0	Male	Stage IB	I	T2	N0	M0	Current	42.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	NO	R0	squamous-like c4			Squamous	1423.0	1.0
+TCGA-77-7465	1	1	1	3	1	1	1	58.0	Male	Stage IIA	II	T2	N1	M0	Former	120.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77		R0	squamous-like c4			High	990.0	0.0
+TCGA-77-8007	1	1	1	3	1	1	1	68.0	Male	Stage IIB	II	T2	N1	M0	Former	100.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77		R0	LUAD-like c10			High	198.0	1.0
+TCGA-77-8008	1	1	1	3	1	1	1	68.0	Male	Stage IB	I	T2	N0	M0	Current	61.5	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	NO	R0	squamous-like c4			Squamous	2639.0	1.0
+TCGA-77-8009	1	1	1	3	1	1	1	68.0	Male	Stage IIB	II	T2	N1	M0	Current	97.5	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	NO	R0	squamous-like c4			Squamous	1695.0	1.0
+TCGA-77-8128	1	1	1	3	1	1	1	60.0	Male	Stage IIIA	III	T2	N2	M0	Former	113.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	NO	R0				High	1150.0	1.0
+TCGA-77-8130	1	1	1	3	1	1	1	69.0	Male	Stage IIB	II	T2	N1	M0	Current	32.25	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	NO	R0				High	4765.0	0.0
+TCGA-77-8131	1	1	1	3	1	1	1	72.0	Male	Stage IB	I	T2		M0	Current	69.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77		R0				Squamous	383.0	1.0
+TCGA-77-8133	1	1	1	3	1	1	1	74.0	Male	Stage IIA	II	T1	N1	M0	Former	22.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	NO	R0				Squamous	1640.0	1.0
+TCGA-77-8136	1	1	1	3	1	1	1	74.0	Female	Stage IIB	II	T2	N1	M0	Former	135.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	NO	R0				Squamous	1189.0	1.0
+TCGA-77-8138	1	1	1	3	1	1	1	74.0	Male	Stage IB	I	T2	N0	M0	Current	54.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	NO	R0				Squamous	539.0	1.0
+TCGA-77-8139	1	1	1	3	1	1	1	72.0	Male	Stage IIB	II	T3	N0	M0	Former	52.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	NO	R0				BRCA-LUAD+	3166.0	0.0
+TCGA-77-8140	1	1	1	3	1	1	1	66.0	Female	Stage IIB	II	T2	N1	M0	Current	78.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	NO	R0				Squamous	351.0	1.0
+TCGA-77-8143	1	1	1	3	1	1	1	76.0	Male	Stage IIIA	III	T2	N2	M0	Current	30.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	YES	R0				Squamous	803.0	1.0
+TCGA-77-8144	1	1	1	3	1	1	1	70.0	Male	Stage IB	I	T2	N0	M0	Former	59.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	NO	R0				Squamous	833.0	0.0
+TCGA-77-8145	1	1	1	3	1	1	1	73.0	Male	Stage IIIB	III	T4	N1	M0	Former	57.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	YES	R1				Squamous	212.0	1.0
+TCGA-77-8146	1	1	1	3	1	1	1	72.0	Male	Stage IA	I	T1	N0	M0	Former	75.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	NO	R0					3189.0	0.0
+TCGA-77-8148	1	1	1	3	1	1	1	68.0	Male	Stage IIIA	III	T3	N1	M0	Current	60.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	NO	R0				High	2023.0	0.0
+TCGA-77-8150	1	1	1	3	1	1	1	64.0	Male	Stage IIIA	III	T3	N1	M0	Former	46.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	NO	R0				High	1655.0	1.0
+TCGA-77-8153	1	1	1	3	1	1	1	77.0	Female	Stage IB	I	T2	N0	M0	Former	25.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	NO	R0					1992.0	0.0
+TCGA-77-8154	1	1	1	3	1	1	1	67.0	Male	Stage IA	I	T1	N0	M0	Current	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	NO	R0				Squamous	1841.0	0.0
+TCGA-77-8156	1	1	1	3	1	1	1	60.0	Male	Stage IB	I	T2	N0	M0	Former	57.5	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	NO	R0				High	1106.0	0.0
+TCGA-77-A5FZ	1	1	1	3	1	1	1	64.0	Male	Stage IIIB	III	T4	N0	M0	Current	141.0	Lung Papillary Squamous Cell Caricnoma	77	NO	R0					3838.0	1.0
+TCGA-77-A5G1	1	1	1	3	1	1	1	75.0	Male	Stage IIIA	III	T3	N1	M0	Current	53.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	NO	R0					4026.0	0.0
+TCGA-77-A5G3	1	1	1	3	1	1	1	63.0	Male	Stage IIB	II	T2	N1	M0	Current	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	NO	R0					4570.0	0.0
+TCGA-77-A5G6	1	1	1	3	1	1	1	66.0	Male	Stage IIIA	III	T2	N2	M0	Former	74.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	NO	R0					678.0	1.0
+TCGA-77-A5G7	1	1	1	3	1	1	1	63.0	Male	Stage IA	I	T1	N0	M0	Former	69.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	NO	R0					180.0	1.0
+TCGA-77-A5G8	1	1	1	3	1	1	1	70.0	Male	Stage IIB	II	T3	N0	M0	Current	90.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77		R0					1884.0	0.0
+TCGA-77-A5GA	1	1	1	3	1	1	1	76.0	Male	Stage IB	I	T2	N0	M0	Former	99.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	NO	R0					1280.0	0.0
+TCGA-77-A5GB	1	1	1	3	1	1	1	90.0	Male	Stage IB	I	T2		M0	Former	52.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	NO	R0					937.0	1.0
+TCGA-77-A5GF	1	1	1	3	1	1	1	70.0	Male	Stage IIA	II	T2	N1	M0	Current	60.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	NO	R0					840.0	1.0
+TCGA-77-A5GH	1	1	1	3	1	1	1	81.0	Male	Stage IB	I	T2	N0	M0	Former	11.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	77	NO	R0					1182.0	0.0
+TCGA-79-5596	1	1	1	3	1	0	0		Male	Stage IIIA	III	T3	N1	M0	Current	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	79	NO	R0	squamous-like c4			Squamous		
+TCGA-85-6175	1	1	1	3	1	1	1	63.0	Female	Stage IIB	II	T3	N0	M0	Never		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0	squamous-like c4	cluster 1	cluster 4	High	294.0	1.0
+TCGA-85-6560	1	1	1	3	1	1	1	59.0	Male	Stage IIA	II	T1	N1	M0	Current	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0	RNA cluster 2	cluster 1	cluster 4	High	1259.0	0.0
+TCGA-85-6561	1	1	1	3	1	1	1	66.0	Male	Stage IB	I	T2		M0	Current	35.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	YES	R0	squamous-like c4	cluster 1		Squamous	1224.0	0.0
+TCGA-85-6798	1	1	1	3	1	1	1	57.0	Male	Stage IIIA	III	T3	N1	M0	Former	35.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0	squamous-like c4			Squamous	195.0	1.0
+TCGA-85-7696	1	1	1	3	1	1	1	64.0	Male	Stage IA	I	T1	N0	M0	Current	30.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0				Squamous	1111.0	0.0
+TCGA-85-7697	1	1	1	3	1	1	1	49.0	Male	Stage IIB	II	T3	N0	M0	Former	30.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0				Squamous	1063.0	0.0
+TCGA-85-7698	1	1	1	3	1	1	1	48.0	Male	Stage IA	I	T1	N0	M0	Former	44.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0				Squamous	952.0	0.0
+TCGA-85-7699	1	1	1	3	1	1	1	73.0	Male	Stage IIIA	III	T4	N0	M0	Former	74.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0				Squamous	1001.0	1.0
+TCGA-85-7710	1	1	1	3	1	1	1	59.0	Female	Stage IA	I	T1	N0	M0	Former	45.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO		squamous-like c4			Squamous	42.0	0.0
+TCGA-85-7843	1	1	1	3	1	1	1	50.0	Male	Stage IIA	II	T2	N1	M0	Former	35.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85		R0				Squamous	35.0	0.0
+TCGA-85-7844	1	1	1	3	1	1	1	71.0	Male	Stage IB	I	T2	N0	M0	Former	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0	squamous-like c4			Squamous	911.0	0.0
+TCGA-85-7950	1	1	1	3	1	1	1	46.0	Male	Stage IB	I	T2	N0	M0	Former	27.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO		squamous-like c4			Squamous	576.0	0.0
+TCGA-85-8048	1	1	1	3	1	1	1	62.0	Male	Stage IA	I	T1	N0	M0	Former	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0				High	765.0	0.0
+TCGA-85-8049	1	1	1	3	1	1	1	57.0	Male	Stage IB	I	T2	N0	M0	Never		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0				Squamous	579.0	0.0
+TCGA-85-8052	1	1	1	3	1	1	1	53.0	Male	Stage IIB	II	T3	N0	M0	Former	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0				Squamous	734.0	0.0
+TCGA-85-8070	1	1	1	3	1	1	1	71.0	Male	Stage IB	I	T2	N0	M0	Former	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0				Squamous	960.0	0.0
+TCGA-85-8071	1	1	1	3	1	1	1	52.0	Male	Stage IIA	II	T1	N1	M0	Former	30.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0				Squamous	815.0	0.0
+TCGA-85-8072	1	1	1	3	1	1	1	60.0	Male	Stage IA	I	T1	N0	M0	Former	15.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0				Squamous	932.0	0.0
+TCGA-85-8276	1	1	1	3	1	1	1	62.0	Male	Stage IIA	II	T1	N1	M0	Former	20.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0				Squamous	1050.0	0.0
+TCGA-85-8277	1	1	0	2	0	1	0	70.0	Male	Stage IIIA	III	T3	N1	M0	Never		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0				Squamous	307.0	1.0
+TCGA-85-8287	1	1	1	3	1	1	1	72.0	Male	Stage IA	I	T1	N0	M0	Former	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0				Squamous	23.0	1.0
+TCGA-85-8288	1	1	1	3	1	1	1	70.0	Male	Stage IIA	II	T1	N1	M0	Former	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0				Squamous	402.0	1.0
+TCGA-85-8350	1	1	1	3	1	1	1	61.0	Male	Stage IA	I	T1	N0	M0	Former	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0				Kirc+	683.0	0.0
+TCGA-85-8351	1	1	1	3	1	1	1	72.0	Male	Stage IIA	II	T2	N1	M0	Former	60.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0				High	510.0	0.0
+TCGA-85-8352	1	1	1	3	1	1	1	67.0	Male	Stage IIIA	III	T3	N1	M0	Former	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0					161.0	1.0
+TCGA-85-8353	1	1	1	3	1	1	1	72.0	Male	Stage IIIA	III	T3	N1	M0	Former	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0				High	94.0	1.0
+TCGA-85-8354	1	1	1	3	1	1	1	53.0	Male	Stage IB	I	T2	N0	M0	Former	30.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0					995.0	0.0
+TCGA-85-8355	1	1	1	3	1	1	1	63.0	Male	Stage IA	I	T1	N0	M0	Never		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0				Squamous	61.0	0.0
+TCGA-85-8479	1	1	1	3	1	1	1	66.0	Male	Stage IA	I	T1	N0	M0	Current	90.0	Lung Papillary Squamous Cell Caricnoma	85		R0					468.0	0.0
+TCGA-85-8481	1	1	1	3	1	1	1	70.0	Male	Stage IIB	II	T3	N0	M0	Current	80.0	Lung Papillary Squamous Cell Caricnoma	85	NO	R0					236.0	1.0
+TCGA-85-8580	1	1	1	3	1	1	1	52.0	Female	Stage IB	I	T2	N0	M0	Current	38.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0					1113.0	0.0
+TCGA-85-8582	1	1	1	3	1	1	1	49.0	Male	Stage IA	I	T1	N0	M0	Former	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0					1160.0	0.0
+TCGA-85-8584	1	1	1	3	1	1	1	71.0	Male	Stage IIA	II	T2	N1	M0	Former	50.0	Lung Papillary Squamous Cell Caricnoma	85		R0					383.0	1.0
+TCGA-85-8664	1	1	1	3	1	1	1	73.0	Male	Stage IIB	II	T2	N1	M0	Former	60.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0					550.0	1.0
+TCGA-85-8666	1	1	1	3	1	1	1	65.0	Male	Stage IB	I	T2	N0	M0	Former	55.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0					687.0	1.0
+TCGA-85-A4CL	1	1	1	3	1	1	1	65.0	Male	Stage IA	I	T1	N0	M0	Former	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0					921.0	1.0
+TCGA-85-A4CN	1	1	1	3	1	1	1	56.0	Female	Stage IIB	II	T2	N1	M0	Current		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	YES	R0					1038.0	0.0
+TCGA-85-A4JB	1	1	1	3	1	1	1	74.0	Male	Stage IIB	II	T3	N0	M0	Former	25.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0					942.0	0.0
+TCGA-85-A4JC	1	1	1	3	1	1	1	84.0	Male	Stage IIA	II	T2	N0	M0	Former	25.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0					604.0	1.0
+TCGA-85-A4PA	1	1	1	3	1	1	1	61.0	Male	Stage IB	I	T2	N0	M0	Current	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0					741.0	0.0
+TCGA-85-A4QQ	1	1	1	3	1	1	1	68.0	Male	Stage IB	I	T2	N0	M0	Former	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0					927.0	1.0
+TCGA-85-A4QR	1	1	1	3	1	1	1	67.0	Male	Stage IB	I	T2	N0	M0	Current	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0					600.0	0.0
+TCGA-85-A50M	1	1	1	3	1	1	1	47.0	Male	Stage IIA	II	T2	N0	M0	Current	15.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0					826.0	1.0
+TCGA-85-A50Z	1	1	1	3	1	1	1	57.0	Male	Stage IIA	II	T2	N0	M0	Former	45.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0					493.0	0.0
+TCGA-85-A510	1	1	1	3	1	1	1	74.0	Female	Stage IIB	II	T2	N1	M0	Former	45.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0					482.0	0.0
+TCGA-85-A511	1	1	1	3	1	1	1	62.0	Male	Stage IIB	II	T2	N1	M0	Former	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0					455.0	1.0
+TCGA-85-A512	1	1	1	3	1	1	1	46.0	Male	Stage IIA	II	T1	N1	M0	Former	25.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0					465.0	0.0
+TCGA-85-A513	1	1	1	3	1	1	1	60.0	Female	Stage IA	I	T1		M0	Never		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0					910.0	0.0
+TCGA-85-A53L	1	1	1	3	1	1	1	63.0	Male	Stage IIA	II	T2	N0	M0	Current	30.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0					377.0	0.0
+TCGA-85-A5B5	1	1	1	3	1	1	1	58.0	Male	Stage IA	I	T1	N0	M0	Current	15.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	85	NO	R0					111.0	0.0
+TCGA-90-6837	1	1	1	3	1	1	1	64.0	Male	Stage IIB	II	T3	N0		Current	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	90	NO	R0	squamous-like c4			Quiet	758.0	0.0
+TCGA-90-7766	1	1	1	3	1	1	1	66.0	Female	Stage IA	I	T1	N0		Former	30.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	90	NO	R0				Squamous	289.0	0.0
+TCGA-90-7767	1	1	1	3	1	1	1	56.0	Male	Stage IIB	II	T2	N1		Former	25.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	90		R0				High	89.0	0.0
+TCGA-90-7769	1	1	1	3	1	1	1	55.0	Male	Stage IIB	II	T2	N1		Former	36.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	90	NO	R0				High	358.0	0.0
+TCGA-90-7964	1	1	1	3	1	1	1	70.0	Male	Stage IB	I	T2	N0		Current	180.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	90	NO	R0	squamous-like c4			Squamous	428.0	0.0
+TCGA-90-A4ED	1	1	1	3	1	1	1	69.0	Male	Stage IB	I	T2	N0		Former	30.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	90	NO						615.0	0.0
+TCGA-90-A4EE	1	1	1	3	1	1	1	53.0	Male	Stage IIA	II	T2	N1		Former	68.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	90	NO						688.0	0.0
+TCGA-90-A59Q	1	1	1	3	1	1	1	61.0	Female	Stage IIA	II	T2	N1		Former	80.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	90	YES	R0					322.0	1.0
+TCGA-92-7340	1	1	1	3	1	1	1	45.0	Female	Stage IIA	II	T2	N1		Current	15.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	92	NO	R1	squamous-like c4			Kirc+	82.0	0.0
+TCGA-92-7341	1	1	1	3	1	1	1	71.0	Male	Stage IB	I	T2	N0		Former	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	92	NO	R0	squamous-like c4			High	106.0	0.0
+TCGA-92-8063	1	1	1	3	1	1	1	52.0	Male	Stage IIIA	III	T2	N2		Former	74.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	92	YES					BRCA-LUAD+	122.0	0.0
+TCGA-92-8064	1	1	1	3	1	1	1	58.0	Male			T2	N0		Current	30.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	92	NO					Squamous	160.0	0.0
+TCGA-92-8065	1	1	1	3	1	1	1	74.0	Female	Stage IIB	II	T3	N0		Former	14.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	92	NO					Squamous	70.0	0.0
+TCGA-94-7033	1	1	1	3	1	1	1	73.0	Male	Stage IB	I	T2	N0		Current	30.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	94	NO	R0	squamous-like c4			High	640.0	0.0
+TCGA-94-7557	1	1	1	3	1	1	1	73.0	Male	Stage IB	I	T2	N0	M0	Former		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	94	NO		squamous-like c4			Squamous	5.0	1.0
+TCGA-94-7943	1	1	1	3	1	1	1	80.0	Male	Stage IA	I	T1			Former	30.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	94	NO	R0	squamous-like c4			Squamous	559.0	0.0
+TCGA-94-8035	1	1	1	3	1	1	1	64.0	Male	Stage IIB	II	T3	N0		Former	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	94	NO	R0				Squamous	122.0	0.0
+TCGA-94-8490	1	1	1	3	1	1	1	70.0	Male	Stage IIB	II	T3	N0	M0	Former		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	94	NO	R0					153.0	0.0
+TCGA-94-8491	1	1	1	3	1	1	1	73.0	Male	Stage IIA	II	T2	N1	M0	Former	56.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	94	NO						810.0	0.0
+TCGA-94-A4VJ	1	1	1	3	1	1	1	71.0	Female	Stage IA	I	T1	N0	M0	Current	37.5	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	94	NO						430.0	0.0
+TCGA-94-A5I4	1	1	1	3	1	1	1	61.0	Male	Stage IIA	II	T2	N1		Current	80.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	94	NO						491.0	0.0
+TCGA-94-A5I6	1	1	1	3	1	1	1	62.0	Male	Stage IIB	II	T3	N0	M0	Current	80.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	94	NO						538.0	0.0
+TCGA-96-7544	1	1	1	3	1	1	1	83.0	Male	Stage IIB	II	T2	N1		Former	65.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	96	NO		squamous-like c4			Squamous	2160.0	1.0
+TCGA-96-7545	1	1	1	3	1	1	1	73.0	Male	Stage IA	I	T1	N0		Current	116.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	96	NO		squamous-like c4			Squamous	1736.0	1.0
+TCGA-96-8169	1	1	1	3	1	1	1	67.0	Female	Stage IA	I	T1	N0	M0	Current	35.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	96	NO					Squamous	557.0	0.0
+TCGA-96-8170	1	1	1	3	1	1	1	75.0	Female	Stage IIA	II	T1	N1	M0	Current	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	96	NO					Squamous	531.0	0.0
+TCGA-96-A4JK	1	1	1	3	1	1	1	65.0	Male	Stage IIA	II	T2	N1	M0	Former	110.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	96	NO	R0					589.0	0.0
+TCGA-96-A4JL	1	1	1	3	1	1	1	78.0	Female	Stage IIA	II	T2	N1	M0	Never		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	96	NO	R0					842.0	0.0
+TCGA-98-7454	1	1	1	3	1	1	1	73.0	Male	Stage IB	I	T2	N0	M0	Former	60.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	98	NO	R0	LUAD-like c10			Squamous	652.0	0.0
+TCGA-98-8020	1	1	1	3	1	1	1	56.0	Female	Stage IIIA	III	T2	N2	M0	Never		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	98	NO	R0				Squamous	84.0	1.0
+TCGA-98-8021	1	1	1	3	1	1	1	75.0	Female	Stage IA	I	T1	N0	M0	Current	60.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	98	NO	R0				Squamous	937.0	0.0
+TCGA-98-8022	1	1	1	3	1	1	1	61.0	Male	Stage IA	I	T1	N0	M0	Current	117.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	98	NO	R0				High	933.0	1.0
+TCGA-98-8023	1	1	1	3	1	1	1	70.0	Male	Stage IIIA	III	T3	N1	M0	Former	75.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	98	NO	R0				High	649.0	0.0
+TCGA-98-A538	1	1	1	3	1	1	1	67.0	Male	Stage IIB	II	T3	N0	M0	Current	35.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	98	NO	R0					826.0	0.0
+TCGA-98-A539	1	1	1	3	1	1	1	63.0	Male	Stage IIB	II	T3	N0	M0	Former	75.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	98	NO	R0					173.0	0.0
+TCGA-98-A53A	1	1	1	3	1	1	1	70.0	Male	Stage IB	I	T2	N0	M0	Former	80.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	98	NO	R0					552.0	1.0
+TCGA-98-A53B	1	1	1	3	1	1	1	69.0	Male	Stage IB	I	T2	N0	M0	Former	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	98	NO	R0					61.0	1.0
+TCGA-98-A53C	1	1	1	3	1	1	1	77.0	Female	Stage IA	I	T1	N0	M0	Current	112.5	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	98	NO	R0					822.0	0.0
+TCGA-98-A53D	1	1	1	3	1	1	1	68.0	Male	Stage IIB	II	T3	N0	M0	Current	90.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	98	NO	R0					645.0	1.0
+TCGA-98-A53H	1	1	1	3	1	1	1	76.0	Female	Stage IA	I	T1	N0	M0	Former	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	98	NO	R0					618.0	0.0
+TCGA-98-A53I	1	1	1	3	1	1	1	64.0	Male	Stage IIA	II	T2	N1	M0	Current	70.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	98	NO	R0					565.0	0.0
+TCGA-98-A53J	1	1	1	3	1	1	1	77.0	Male	Stage IB	I	T2	N0	M0	Former	100.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	98	NO	R0					630.0	0.0
+TCGA-J1-A4AH	1	1	1	3	1	1	1	70.0	Male	Stage IIA	II	T2	N0		Current	100.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	J1	NO	R0					581.0	0.0
+TCGA-L3-A4E7	1	1	1	3	1	1	1	71.0	Male	Stage IB	I	T2	N0	M0	Former	25.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	L3	NO	R0					392.0	0.0
+TCGA-L3-A524	1	1	1	3	1	1	1	45.0	Female	Stage IIB	II	T3	N0	M0	Former	25.6	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	L3	NO	R0					490.0	1.0
+TCGA-LA-A446	1	1	1	3	1	1	1	68.0	Male	Stage IA	I	T1	N0		Former	26.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	LA	NO	R0					401.0	0.0
+TCGA-LA-A7SW	1	1	1	3	1	1	1	71.0	Male	Stage IIIA	III	T3	N1		Current	37.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	LA	NO	R0					408.0	1.0
+TCGA-MF-A522	1	1	1	3	1	1	1	54.0	Male	Stage IB	I	T2	N0		Current	45.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	MF	NO						360.0	1.0
+TCGA-NC-A5HD	1	1	1	3	1	1	1	79.0	Male	Stage IIB	II	T3	N0	M0	Current	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	NC	NO	R0					2.0	1.0
+TCGA-NC-A5HE	1	1	1	3	1	1	1	60.0	Male	Stage IIB	II	T2	N1	M0	Current	30.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	NC	YES	R0					2336.0	0.0
+TCGA-NC-A5HF	1	1	1	3	1	1	1	74.0	Male	Stage IIIB	III	T4	N0		Former		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	NC	NO	R0					138.0	1.0
+TCGA-NC-A5HG	1	1	1	3	1	1	1	59.0	Male	Stage IIIA	III	T2	N2	M0	Current	80.0	Lung Basaloid Squamous Cell Carcinoma	NC	YES	R0					1963.0	0.0
+TCGA-NC-A5HH	1	1	1	3	1	1	1	53.0	Male	Stage IA	I	T1	N0	M0	Former	60.0	Lung Basaloid Squamous Cell Carcinoma	NC	NO	R0					37.0	0.0
+TCGA-NC-A5HI	1	1	1	3	1	1	1	68.0	Female	Stage IB	I	T2	N0	M0	Former	60.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	NC	NO	R0					1743.0	0.0
+TCGA-NC-A5HJ	1	1	1	3	1	1	1	59.0	Male	Stage IIB	II	T3	N0	M0	Current	78.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	NC	NO	R0					418.0	1.0
+TCGA-NC-A5HK	1	1	1	3	1	1	1	58.0	Female	Stage IIB	II	T3	N0	M0	Current	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	NC	NO	R0					128.0	0.0
+TCGA-NC-A5HL	1	1	1	3	1	1	1	73.0	Male	Stage IIA	II	T2	N0	M0	Current	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	NC	NO	R0					88.0	1.0
+TCGA-NC-A5HM	1	1	1	3	1	1	1	76.0	Male	Stage IB	I	T2	N0	M0	Former	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	NC	NO	R0					1212.0	0.0
+TCGA-NC-A5HN	1	1	1	3	1	1	1	77.0	Male	Stage IIA	II	T2	N1	M0	Current	100.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	NC	NO	R0					1499.0	0.0
+TCGA-NC-A5HO	1	1	1	3	1	1	1	70.0	Female	Stage IIIA	III	T3	N1	M0	Current	30.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	NC	NO						1336.0	0.0
+TCGA-NC-A5HP	1	1	1	3	1	1	1	69.0	Male	Stage IV	IV	T2	N0	M1	Former	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	NC	NO	R0					770.0	1.0
+TCGA-NC-A5HQ	1	1	1	3	1	1	1	70.0	Male	Stage IIIA	III	T3	N2	M0	Former		Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	NC	YES	R0					448.0	1.0
+TCGA-NC-A5HR	1	1	1	3	1	1	1	75.0	Female	Stage IIA	II	T2	N1	M0	Current	35.0	Lung Basaloid Squamous Cell Carcinoma	NC	NO	R0					1244.0	0.0
+TCGA-NC-A5HT	1	1	1	3	1	1	1	69.0	Male	Stage IIIA	III	T3	N1	M0	Current	50.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	NC	NO	R0					804.0	0.0
+TCGA-NK-A5CR	1	1	1	3	1	1	1	77.0	Male	Stage IB	I	T2	N0		Former	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	NK	NO						2542.0	0.0
+TCGA-NK-A5CT	1	1	1	3	1	1	1	70.0	Male	Stage IA	I	T1	N0	M0		80.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	NK	NO						1997.0	0.0
+TCGA-NK-A5CX	1	1	1	3	1	1	1	73.0	Male	Stage IIA	II	T2	N0		Current	40.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	NK	NO						111.0	0.0
+TCGA-NK-A5D1	1	1	1	3	1	1	1	57.0	Male	Stage IIA	II	T2	N1	M0		90.0	Lung Basaloid Squamous Cell Carcinoma	NK							511.0	0.0
+TCGA-NK-A7XE	1	1	1	3	1	1	1	66.0	Male	Stage IIIB	III	T4	N2	M0	Former	80.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	NK	NO						13.0	0.0
+TCGA-O2-A52N	1	1	1	3	1	1	1	78.0	Male	Stage I	I	T2	N0		Current	4.125	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	O2	NO						1006.0	1.0
+TCGA-O2-A52Q	1	1	1	3	1	1	1	44.0	Female	Stage III	III	T3	N1		Former	1.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	O2	NO						113.0	1.0
+TCGA-O2-A52S	1	1	1	3	1	1	1	57.0	Female	Stage III	III	T4	N2		Current	3.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	O2	YES						387.0	1.0
+TCGA-O2-A52V	1	1	1	3	1	1	1	75.0	Female	Stage II	II	T3	N0		Current	1.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	O2	YES						1335.0	1.0
+TCGA-O2-A52W	1	1	1	3	1	1	1	63.0	Male	Stage I	I	T2	N0		Current	2.5	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	O2	NO						261.0	1.0
+TCGA-O2-A5IB	1	1	1	3	1	1	1	71.0	Female	Stage III	III	T3	N1		Current	2.5	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	O2	NO						340.0	1.0
+TCGA-XC-AA0X	1	1	1	3	1	1	1	77.0	Female	Stage IA	I	T1	N0	M0	Former	30.0	Lung Squamous Cell Carcinoma- Not Otherwise Specified (NOS)	XC	NO	R0					6.0	1.0

@@ -1,0 +1,25 @@
+cluster	n_terms	n_up	n_down	median_NES	rep_term	rep_NES	keywords	top_leading_edge
+4	227	6	221	-1.87114433815796	myeloid leukocyte activation	-2.68832455984866	immune, activation, leukocyte, differentiation	HLA-E, SPN, CD81, HLA-DRB1, TLR4, CD55
+9	225	32	193	-1.67326266035675	keratinization	2.58070840066095	development, muscle, differentiation, morphogenesis	EDNRB, ADRA1A, EDN1, ENG, TGFBR2, ACVRL1
+5	198	52	146	-1.5969896933104	cell cycle checkpoint signaling	3.10049434041073	signal, transduction, receptor, protein	TLR4, EDN1, PRKCE, CHEK2, FBP1, PLK1
+7	192	154	38	1.89061568097741	dna templated dna replication	3.33937929436577	dna, rrna, rna, mrna	NCBP2, CAD, PABPC1, SNRPB, SNRPE, TYMS
+2	147	98	49	1.90436510731823	mitotic sister chromatid segregation	3.27927679036716	organization, assembly, complex, actin	PLK1, CDC20, SKA1, NEK2, MYOC, TTK
+10	147	37	110	-1.63195856151746	metaphase chromosome alignment	3.19212306415385	transport, localization, ion, protein	ATP1A2, PLA2G1B, PRKCE, CAV1, CASQ2, ATP1B2
+20	91	25	66	-1.64934231431745	regulation of cell killing	-2.37763501946202	production, interleukin, endothelial, migration	TLR4, AGER, CD36, LILRA5, APOH, MFSD2A
+18	39	39	0	2.58740643477242	chromosome separation	3.16803461788486	cycle, transition, phase, mitotic	PLK1, CCNB1, CDCA8, CDC20, BIRC5, SKA1
+3	23	0	23	-1.86622854185806	hemostasis	-2.3079818490547	membrane, repolarization, cardiac, muscle	CASQ2, SCN4B, ANK2, CACNA1D, KCNE1, KCNH6
+8	21	7	14	-1.6147573910183	cell killing	-2.38160615553342	compound, acid, amide, catabolic	GGTLC1, SLC1A1, ALDH2, ALOX5, CTSH, DPEP2
+16	20	0	20	-1.7808577662672	positive regulation of cell adhesion	-1.95935178772544	adhesion, substrate, leukocyte, dependent	SPN, EPB41L5, IHH, MYOC, TEK, AGER
+22	17	0	17	-1.74983076912256	negative regulation of endothelial cell proliferation	-2.15968457355116	proliferation, muscle, smooth, epithelial	MEF2C, ACVRL1, IHH, TLR4, APOH, ATOH8
+6	8	0	8	-1.84417940935731	acylglycerol homeostasis	-1.94553954086679	homeostasis, ion, calcium, acylglycerol	APOA1, ATP1A2, CAV1, CETP, FGFR4, FXYD1
+23	6	0	6	-1.74208157479502	superoxide metabolic process	-1.76541865107528	hydrogen, oxygen, peroxide, reactive	CYBB, CAT, DUOX1, GPX3, HBA1, HBA2
+11	4	4	0	1.85940483650855	atp synthesis coupled electron transport	2.01694783954983	electron, transport, atp, chain	CCNB1, CDK1, CYC1, DGUOK, MTCH2, NDUFB4
+12	4	3	1	1.69312904642953	binding of sperm to zona pellucida	1.96050844529523	recognition, sperm, binding, egg	ADAM32, ALDOA, CCT2, CCT3, CCT4, CCT5
+13	4	0	4	-1.58353766936148	disruption of anatomical structure in another organism	-1.68603458906052	interaction, symbiont, anatomical, another	AZU1, DEFA1B, ELANE, TUSC2, AGTR1, CAMP
+14	3	0	3	-2.03535061147704	blood vessel endothelial cell migration	-2.05569254574482	endothelial, migration, blood, cilium	ACVRL1, ANGPT4, CDH5, CLEC14A, EMP2, MMRN1
+15	3	0	3	-1.73062802917767	catechol containing compound metabolic process	-1.97336675466239	compound, containing, catechol, dopamine	ALDH2, MAOB, NPR1, SLC1A1, SULT1A1, DDC
+19	3	0	3	-1.99177806834411	cholesterol storage	-2.04127859725236	storage, cholesterol, nutrient	CD36, LPL, MSR1, PPARG, ABCG1, CES1
+24	3	0	3	-1.85165568999807	triglyceride catabolic process	-1.87780727951892	catabolic, lipid, neutral, oxidation	PLIN5, ABHD5, APOC1, APOC2, FABP4, GPIHBP1
+17	2	0	2	-1.77464863092661	regulation of cell communication by electrical coupling	-1.89834741156499	communication, coupling, electrical	CALM1, CASQ2, CAV1, GJA5, GJD3, HRC
+1	2	0	2	-1.83117292029778	actin filament based movement	-1.86557462759732	actin, based, contraction, filament	ADRB2, ATP1A2, CACNA1D, CASQ2, CAV1, EMP2
+21	2	0	2	-1.71496913699979	endothelial cell apoptotic process	-1.93419149163978	apoptotic, endothelial, leukocyte	ANGPT1, BMPR2, BTK, CD160, CD40LG, CD74

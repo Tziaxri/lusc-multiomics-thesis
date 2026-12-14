@@ -1,0 +1,22 @@
+{
+ "os_n": 478,
+ "os_events": 206,
+ "pfi_n": 463,
+ "pfi_events": 133,
+ "os_zph_score_min": 0.0624475618557128,
+ "os_zph_global_min": 0.335609743259079,
+ "os_nonlin_p_min": 0.345324334776049,
+ "os_max_dfbetas": 0.397251904734202,
+ "pfi_zph_stage_min": 0.0293010492326245,
+ "pfi_zph_stage_max": 0.0453128176777056,
+ "pfi_stagestrat_zph_global_min": 0.174379995644284,
+ "pfi_F7_hr_stagestrat": 0.757975469709271,
+ "pfi_F7_fdr_stagestrat": 0.0291840502151865,
+ "pfi_F12_hr_early": 1.03086212852161,
+ "pfi_F12_hr_late": 0.707574545744438,
+ "clin_os_n": 424,
+ "clin_os_events": 186,
+ "clin_os_zph_pack20": 0.0095374011538955,
+ "nrf2_term_zph_min": 0.225033918628244,
+ "nrf2_models_stage_term_zph_min_PFI": 0.0434163205270728
+}

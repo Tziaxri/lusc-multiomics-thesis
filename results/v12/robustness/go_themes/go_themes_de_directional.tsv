@@ -1,0 +1,38 @@
+cluster	n_terms	n_up	n_down	median_NES	rep_term	rep_NES	keywords	top_leading_edge	direction
+U1	212	212	0	1.97917997381615	dna templated dna replication	3.33937929436577	dna, rrna, rna, mrna	NCBP2, SNRPB, SNRPE, DKC1, CAD, POLQ	up
+U3	97	97	0	2.50078288134707	mitotic sister chromatid segregation	3.27927679036716	cycle, mitotic, transition, spindle	PLK1, SKA1, CDCA8, CDC20, CCNB1, BIRC5	up
+U2	49	49	0	2.02416492287178	chromosome organization	3.18091209847788	organization, microtubule, nuclear, assembly	PLK1, SKA1, CDC20, CDK1, NEK2, SKA3	up
+U4	37	37	0	1.76332474475136	keratinization	2.58070840066095	development, embryonic, differentiation, somatic	HDAC1, HDAC2, KRT17, ABCA12, CDH3, FERMT1	up
+U5	29	29	0	1.954110558227	chromosome localization	3.04367836580501	localization, protein, nucleus, establishment	NUP155, CDK1, NUP107, NUP85, RAE1, NCBP2	up
+U7	13	13	0	1.72803212302978	signal transduction in response to dna damage	2.31147267388471	class, mediator, p53, apoptotic	MIF, ATAD5, CHEK2, BCL2L12, BRCA2, KDM1A	up
+U8	7	7	0	1.7485746020456	response to ionizing radiation	2.29565126355893	radiation, ionizing, gamma, ray	RAD51, BLM, CHEK2, BRCA2, ECT2, KDM1A	up
+U6	5	5	0	1.67532620444212	binding of sperm to zona pellucida	1.96050844529523	reproductive, sperm, binding, egg	ZP3, TRIP13, TTK, ADAM32, ALDOA, ASPM	up
+U11	4	4	0	1.71325387437187	regulation of neurotransmitter receptor activity	2.11662743154529	transferase, binding, dna, neurotransmitter	CDC20, MAD2L1, UBE2C, UBE2S, ADRM1, BLM	up
+U12	2	2	0	1.75090363321716	regulation of cell division	1.80423713845802	division	BIRC5, CDC6, CDCA8, ECT2, KIF14, KIF23	up
+U9	1	1	0	1.76125379400134	regulation of microtubule based process	1.76125379400134	based, microtubule	AURKA, AURKB, CCNF, FKBP4, KIF18A, PLK1	up
+U10	1	1	0	1.63362882496669	intermediate filament based process	1.63362882496669	based, filament, intermediate	DSP, FAM83H, KRT14, KRT15, KRT16, KRT17	up
+D2	227	0	227	-1.7729364999099	endothelium development	-2.41139453272235	development, muscle, production, differentiation	EDNRB, EDN1, TGFBR2, ADRA1A, ENG, TLR4	down
+D8	207	0	207	-1.86890271598375	myeloid leukocyte activation	-2.68832455984866	immune, activation, leukocyte, differentiation	HLA-E, SPN, CD81, HLA-DRB1, CD55, TLR4	down
+D1	154	0	154	-1.71532603461109	cellular defense response	-2.45367335403711	signal, transduction, receptor, protein	TLR4, EDN1, PRKCE, AGER, CX3CR1, LRRK2	down
+D10	113	0	113	-1.69782647983967	phagocytosis	-2.5716491447964	transport, ion, transmembrane, calcium	ATP1A2, PLA2G1B, PRKCE, CAV1, CASQ2, ATP1B2	down
+D5	49	0	49	-1.72916227285334	axoneme assembly	-2.39573477536518	organization, actin, assembly, filament	MYOC, DLC1, LIMCH1, ARHGAP6, ARHGEF15, LMOD3	down
+D6	45	0	45	-1.6933521915597	leukotriene biosynthetic process	-2.22999891599306	lipid, acid, catabolic, fatty	MFSD2A, PLIN5, GPIHBP1, ACADL, LDLR, PLA2G1B	down
+D3	29	0	29	-1.69294866216047	hemostasis	-2.3079818490547	membrane, synaptic, repolarization, cardiac	CASQ2, ATP1A2, GRIA1, SCN4B, ANK2, CACNA1D	down
+D15	22	0	22	-1.7808577662672	positive regulation of cell adhesion	-1.95935178772544	adhesion, substrate, leukocyte, assembly	EPB41L5, MYOC, SPN, IHH, TEK, FERMT2	down
+D9	17	0	17	-1.74983076912256	negative regulation of endothelial cell proliferation	-2.15968457355116	proliferation, muscle, smooth, epithelial	MEF2C, ACVRL1, IHH, TLR4, APOH, ATOH8	down
+D13	11	0	11	-1.74237708871497	respiratory burst	-1.78042824066032	activation, compound, amine, burst	ALDH2, APOH, CIITA, CTSH, DDC, F10	down
+D17	10	0	10	-1.54947936744231	cyclic nucleotide metabolic process	-1.81238572389069	factor, phosphorylation, transcription, adenylate	CASS4, LILRA5, NEDD9, AGER, ANGPT1, ANGPT4	down
+D4	9	0	9	-2.03535061147704	negative regulation of endothelial cell migration	-2.19431081864385	endothelial, migration, blood, vessel	ANGPT4, ACVRL1, MMRN1, MMRN2, RHOJ, ANGPT1	down
+D14	8	0	8	-1.74208157479502	superoxide metabolic process	-1.76541865107528	oxygen, reactive, species, superoxide	PRKCE, CYBB, FPR2, GNAI2, PRKCD, TYROBP	down
+D24	6	0	6	-1.66359351955494	endothelial cell apoptotic process	-1.93419149163978	apoptotic, endothelial, leukocyte	CD74, DOCK8, FCER1G, GAS6, IL7R, PTCRA	down
+D7	4	0	4	-2.29210931973936	cell killing	-2.38160615553342	killing	ARRB2, CADM1, CD5L, CX3CR1, HLA-E, AGER	down
+D20	4	0	4	-1.96303252020193	cholesterol storage	-2.04127859725236	storage, cholesterol, lipid, nutrient	CD36, LPL, MSR1, PPARG, EHD1, TREM2	down
+D22	4	0	4	-1.58353766936148	disruption of anatomical structure in another organism	-1.68603458906052	interaction, symbiont, anatomical, another	AZU1, DEFA1B, ELANE, TUSC2, AGTR1, CAMP	down
+D18	3	0	3	-1.73062802917767	catechol containing compound metabolic process	-1.97336675466239	compound, containing, catechol, dopamine	ALDH2, MAOB, NPR1, SLC1A1, SULT1A1, DDC	down
+D23	3	0	3	-1.82544901495158	positive regulation of nitric oxide biosynthetic process	-1.9618394819525	nitric, oxide, nitrogen, reactive	CD36, DDAH1, EDN1, HBB, ITGB2, JAK2	down
+D12	2	0	2	-1.72723740626011	primary alcohol metabolic process	-1.82859682347163	alcohol, primary	ADH1A, ADH1B, ALDH2, ALDH3B1, CYP17A1, EDNRB	down
+D19	2	0	2	-1.77464863092661	regulation of cell communication by electrical coupling	-1.89834741156499	communication, coupling, electrical	CALM1, CASQ2, CAV1, GJA5, GJD3, HRC	down
+D21	2	0	2	-1.41000517674819	amide biosynthetic process	-1.44258094771653	amide	ABCA8, ASAH1, GGTLC1, PDK4, SLC1A1, ST6GALNAC3	down
+D11	1	0	1	-1.66433885962026	cilium movement	-1.66433885962026	cilium, movement	AQP4, CATSPER1, CCDC159, CCDC65, DNALI1, EFCAB2	down
+D16	1	0	1	-1.75829097980454	cell recognition	-1.75829097980454	recognition	C2, C4BPB, CADM1, CFP, CNTN6, COLEC12	down
+D25	1	0	1	-1.81582116246444	regulation of plasma lipoprotein particle levels	-1.81582116246444	levels, lipoprotein, particle, plasma	AGTR1, APOA1, APOH, CD36, CETP, EHD1	down

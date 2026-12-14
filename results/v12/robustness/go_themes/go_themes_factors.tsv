@@ -1,0 +1,163 @@
+cluster	ranking	median_NES	frac_sig	rep_term	n_terms
+T1	Factor1	1.20081014180883	0.204968944099379	mitochondrial gene expression	322
+T1	Factor13			mitochondrial gene expression	322
+T1	Factor2	0.651424149194432	0.161490683229814	mitochondrial gene expression	322
+T1	Factor3	0.709080376321407	0.18944099378882	mitochondrial gene expression	322
+T1	Factor4			mitochondrial gene expression	322
+T1	Factor5	-0.802471498205674	0.198757763975155	mitochondrial gene expression	322
+T1	Factor6			mitochondrial gene expression	322
+T1	Factor8	-0.679888588105923	0.0900621118012422	mitochondrial gene expression	322
+T1	Factor9	-1.38571228771524	0.257763975155279	mitochondrial gene expression	322
+T10	Factor1	-1.67389879543224	0.19047619047619	negative regulation of cell activation	21
+T10	Factor13	0.96515167344174	0	negative regulation of cell activation	21
+T10	Factor2	-1.44730787755757	0.0952380952380952	negative regulation of cell activation	21
+T10	Factor3	1.48554804565618	0.142857142857143	negative regulation of cell activation	21
+T10	Factor4	1.70695045266899	0.0476190476190476	negative regulation of cell activation	21
+T10	Factor5	1.5882972231967	0.19047619047619	negative regulation of cell activation	21
+T10	Factor6	1.17492195016391	0	negative regulation of cell activation	21
+T10	Factor8	2.06959975053514	0.761904761904762	negative regulation of cell activation	21
+T10	Factor9	1.20000123310181	0.142857142857143	negative regulation of cell activation	21
+T11	Factor1	1.81529813206183	0.293333333333333	positive regulation of chromosome segregation	75
+T11	Factor13			positive regulation of chromosome segregation	75
+T11	Factor2	1.37903764826158	0.0133333333333333	positive regulation of chromosome segregation	75
+T11	Factor3	-1.72542563634076	0.346666666666667	positive regulation of chromosome segregation	75
+T11	Factor4			positive regulation of chromosome segregation	75
+T11	Factor5	-1.75662356121223	0.253333333333333	positive regulation of chromosome segregation	75
+T11	Factor6			positive regulation of chromosome segregation	75
+T11	Factor8	-0.760965798921053	0	positive regulation of chromosome segregation	75
+T11	Factor9	-1.82892589462205	0.4	positive regulation of chromosome segregation	75
+T12	Factor1	-2.02640464952256	0.586206896551724	leukocyte cell cell adhesion	29
+T12	Factor13	0.732584394660557	0	leukocyte cell cell adhesion	29
+T12	Factor2	-1.70397935223152	0.206896551724138	leukocyte cell cell adhesion	29
+T12	Factor3	1.25608994308792	0	leukocyte cell cell adhesion	29
+T12	Factor4	1.73501083634591	0.0689655172413793	leukocyte cell cell adhesion	29
+T12	Factor5	1.77976849250062	0.241379310344828	leukocyte cell cell adhesion	29
+T12	Factor6	1.04225658820354	0	leukocyte cell cell adhesion	29
+T12	Factor8	1.98909910206056	0.482758620689655	leukocyte cell cell adhesion	29
+T12	Factor9	-1.58654504272257	0.517241379310345	leukocyte cell cell adhesion	29
+T13	Factor1	-1.76129133675307	0.352941176470588	negative regulation of ferroptosis	17
+T13	Factor13	0.720004323085195	0	negative regulation of ferroptosis	17
+T13	Factor2	-2.02041851418567	0.588235294117647	negative regulation of ferroptosis	17
+T13	Factor3	1.15551099273552	0.117647058823529	negative regulation of ferroptosis	17
+T13	Factor4	1.58138777060058	0	negative regulation of ferroptosis	17
+T13	Factor5	1.43871661652587	0	negative regulation of ferroptosis	17
+T13	Factor6	-0.833922312144299	0.117647058823529	negative regulation of ferroptosis	17
+T13	Factor8	1.12429941672878	0	negative regulation of ferroptosis	17
+T13	Factor9	-2.17573444683978	0.705882352941177	negative regulation of ferroptosis	17
+T14	Factor1	-1.68070616493543	0.25	regulation of leukocyte proliferation	24
+T14	Factor13	0.91075157410012	0	regulation of leukocyte proliferation	24
+T14	Factor2	-1.34088552501365	0.166666666666667	regulation of leukocyte proliferation	24
+T14	Factor3	1.25410552805312	0.166666666666667	regulation of leukocyte proliferation	24
+T14	Factor4	1.65303251110826	0.208333333333333	regulation of leukocyte proliferation	24
+T14	Factor5	1.64208602343695	0.125	regulation of leukocyte proliferation	24
+T14	Factor6	1.1072659136522	0	regulation of leukocyte proliferation	24
+T14	Factor8	2.1910550070333	0.666666666666667	regulation of leukocyte proliferation	24
+T14	Factor9	1.00881476170691	0.166666666666667	regulation of leukocyte proliferation	24
+T15	Factor1	-2.77088931121739	1	positive regulation of cell killing	3
+T15	Factor13	1.12994247334846	0	positive regulation of cell killing	3
+T15	Factor2	-2.56124928591574	1	positive regulation of cell killing	3
+T15	Factor3	2.19561331027091	1	positive regulation of cell killing	3
+T15	Factor4	2.20830063957345	1	positive regulation of cell killing	3
+T15	Factor5	1.68813805515591	0	positive regulation of cell killing	3
+T15	Factor6	0.900680238273007	0	positive regulation of cell killing	3
+T15	Factor8	0.883989728528522	0	positive regulation of cell killing	3
+T15	Factor9	-3.21782704855217	1	positive regulation of cell killing	3
+T16	Factor1	-1.97656030083825	0	negative regulation of locomotion	1
+T16	Factor13	0.907447125268328	0	negative regulation of locomotion	1
+T16	Factor2	-1.39620298896151	0	negative regulation of locomotion	1
+T16	Factor3	1.26294128986417	0	negative regulation of locomotion	1
+T16	Factor4	1.69433768327819	0	negative regulation of locomotion	1
+T16	Factor5	1.67441279677398	0	negative regulation of locomotion	1
+T16	Factor6	1.44844321046285	0	negative regulation of locomotion	1
+T16	Factor8	2.30188898707094	1	negative regulation of locomotion	1
+T16	Factor9	1.25067145316591	0	negative regulation of locomotion	1
+T17	Factor1	-1.60117815080759	0.1	regulation of viral genome replication	10
+T17	Factor13			regulation of viral genome replication	10
+T17	Factor2	-1.22655122935946	0.1	regulation of viral genome replication	10
+T17	Factor3	-0.992200630854066	0	regulation of viral genome replication	10
+T17	Factor4	1.2442330215487	0	regulation of viral genome replication	10
+T17	Factor5	1.25268413995414	0	regulation of viral genome replication	10
+T17	Factor6			regulation of viral genome replication	10
+T17	Factor8	0.757826309160048	0	regulation of viral genome replication	10
+T17	Factor9	-2.44952135887124	0.7	regulation of viral genome replication	10
+T18	Factor1	-1.25509903560756	0	regulation of hydrolase activity	1
+T18	Factor13	0.523753525759834	0	regulation of hydrolase activity	1
+T18	Factor2	-1.55973010134978	0	regulation of hydrolase activity	1
+T18	Factor3	-1.41908797814053	0	regulation of hydrolase activity	1
+T18	Factor4	1.38864930800629	0	regulation of hydrolase activity	1
+T18	Factor5	2.08905092062439	1	regulation of hydrolase activity	1
+T18	Factor6	0.858993500840902	0	regulation of hydrolase activity	1
+T18	Factor8	1.60012109281045	0	regulation of hydrolase activity	1
+T18	Factor9	-0.978995250960202	0	regulation of hydrolase activity	1
+T2	Factor1	1.0145877898583	0.0909090909090909	hormone metabolic process	11
+T2	Factor13	1.18230235440608	0	hormone metabolic process	11
+T2	Factor2	-0.980033548398883	0	hormone metabolic process	11
+T2	Factor3	0.72567888656321	0	hormone metabolic process	11
+T2	Factor4	1.30319769807892	0.0909090909090909	hormone metabolic process	11
+T2	Factor5	2.12942911027549	0.636363636363636	hormone metabolic process	11
+T2	Factor6	0.783091183860059	0.0909090909090909	hormone metabolic process	11
+T2	Factor8	1.34235890528296	0.181818181818182	hormone metabolic process	11
+T2	Factor9	1.47973172033068	0.0909090909090909	hormone metabolic process	11
+T3	Factor1	-2.20194570300164	0.6996699669967	adaptive immune response	303
+T3	Factor13			adaptive immune response	303
+T3	Factor2	-2.12177536727158	0.65016501650165	adaptive immune response	303
+T3	Factor3	1.7421897909169	0.207920792079208	adaptive immune response	303
+T3	Factor4	1.90868934619278	0.283828382838284	adaptive immune response	303
+T3	Factor5	1.42976275796253	0.0792079207920792	adaptive immune response	303
+T3	Factor6	0.810049832147867	0.0066006600660066	adaptive immune response	303
+T3	Factor8	1.12849310324483	0.066006600660066	adaptive immune response	303
+T3	Factor9	-2.54144970946582	0.884488448844884	adaptive immune response	303
+T4	Factor1	-1.81235450885197	0.380645161290323	response to chemokine	155
+T4	Factor13	0.788359611828248	0.0129032258064516	response to chemokine	155
+T4	Factor2	-1.6076798864562	0.354838709677419	response to chemokine	155
+T4	Factor3	1.3088683030805	0.12258064516129	response to chemokine	155
+T4	Factor4	1.60773234044496	0.032258064516129	response to chemokine	155
+T4	Factor5	1.62521972993152	0.258064516129032	response to chemokine	155
+T4	Factor6			response to chemokine	155
+T4	Factor8	1.47900378570497	0.303225806451613	response to chemokine	155
+T4	Factor9	-1.59820187116747	0.47741935483871	response to chemokine	155
+T5	Factor1	-1.11004770270731	0.25	lysosomal lumen acidification	12
+T5	Factor13	1.15622494984864	0	lysosomal lumen acidification	12
+T5	Factor2	-1.65745187427113	0.166666666666667	lysosomal lumen acidification	12
+T5	Factor3	1.35941976179718	0.0833333333333333	lysosomal lumen acidification	12
+T5	Factor4	1.44269673251637	0	lysosomal lumen acidification	12
+T5	Factor5	1.12878821732327	0	lysosomal lumen acidification	12
+T5	Factor6	-0.183783800252477	0.416666666666667	lysosomal lumen acidification	12
+T5	Factor8	1.16901451253362	0	lysosomal lumen acidification	12
+T5	Factor9	-1.10127912984658	0.25	lysosomal lumen acidification	12
+T6	Factor1	0.900763020592094	0.157303370786517	ribosomal large subunit biogenesis	89
+T6	Factor13			ribosomal large subunit biogenesis	89
+T6	Factor2	0.91124739159551	0.123595505617978	ribosomal large subunit biogenesis	89
+T6	Factor3	0.688173383469255	0.179775280898876	ribosomal large subunit biogenesis	89
+T6	Factor4			ribosomal large subunit biogenesis	89
+T6	Factor5	-0.64376802984937	0.202247191011236	ribosomal large subunit biogenesis	89
+T6	Factor6			ribosomal large subunit biogenesis	89
+T6	Factor8	-0.638004314768774	0.202247191011236	ribosomal large subunit biogenesis	89
+T6	Factor9	-0.975525824143322	0.157303370786517	ribosomal large subunit biogenesis	89
+T7	Factor1	-1.39616905056752	0.0588235294117647	smooth muscle cell migration	17
+T7	Factor13	0.561602532225233	0.0588235294117647	smooth muscle cell migration	17
+T7	Factor2	-1.15622410830109	0	smooth muscle cell migration	17
+T7	Factor3	0.759715389359699	0	smooth muscle cell migration	17
+T7	Factor4	1.50093260842759	0	smooth muscle cell migration	17
+T7	Factor5	1.64341246693524	0.235294117647059	smooth muscle cell migration	17
+T7	Factor6	1.1737982138649	0	smooth muscle cell migration	17
+T7	Factor8	2.26368307802337	0.823529411764706	smooth muscle cell migration	17
+T7	Factor9	1.25939731022698	0	smooth muscle cell migration	17
+T8	Factor1	-1.127323618329	0.051948051948052	negative regulation of syncytium formation by plasma membrane fusion	231
+T8	Factor13	0.802692837131743	0.0173160173160173	negative regulation of syncytium formation by plasma membrane fusion	231
+T8	Factor2	-0.888210208536119	0.0216450216450216	negative regulation of syncytium formation by plasma membrane fusion	231
+T8	Factor3	0.514662572854221	0.0865800865800866	negative regulation of syncytium formation by plasma membrane fusion	231
+T8	Factor4			negative regulation of syncytium formation by plasma membrane fusion	231
+T8	Factor5	1.28660698050657	0.112554112554113	negative regulation of syncytium formation by plasma membrane fusion	231
+T8	Factor6	1.59377020247128	0.0606060606060606	negative regulation of syncytium formation by plasma membrane fusion	231
+T8	Factor8	2.13161077294585	0.714285714285714	negative regulation of syncytium formation by plasma membrane fusion	231
+T8	Factor9	1.62314692017492	0.268398268398268	negative regulation of syncytium formation by plasma membrane fusion	231
+T9	Factor1	-0.128211231877039	0.196969696969697	protein localization to mitochondrion	66
+T9	Factor13			protein localization to mitochondrion	66
+T9	Factor2	-0.712986357246859	0.166666666666667	protein localization to mitochondrion	66
+T9	Factor3	1.22331720851013	0.272727272727273	protein localization to mitochondrion	66
+T9	Factor4			protein localization to mitochondrion	66
+T9	Factor5	0.702293291932684	0.0757575757575758	protein localization to mitochondrion	66
+T9	Factor6	0.578322210513047	0.287878787878788	protein localization to mitochondrion	66
+T9	Factor8	-0.00215961972092801	0.0454545454545455	protein localization to mitochondrion	66
+T9	Factor9	-1.13061931967061	0.181818181818182	protein localization to mitochondrion	66

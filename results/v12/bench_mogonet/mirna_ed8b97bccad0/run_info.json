@@ -1,0 +1,61 @@
+{
+ "task": "mirna",
+ "description": "NRF2-pathway alteration (binary) from mirna",
+ "config": {
+  "name": "full_gpu",
+  "hidden": [
+   400,
+   400,
+   200
+  ],
+  "epochs_pretrain": 500,
+  "epochs": 2500,
+  "edge_grid": [
+   2,
+   5,
+   10
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "importance_repeats": [],
+  "importance_max_features": null,
+  "dropout": 0.5,
+  "lr_e_pretrain": 0.001,
+  "lr_e": 0.0005,
+  "lr_c": 0.001,
+  "sample_weight": "balanced",
+  "n_features": {
+   "rna": 2000,
+   "meth": 2000,
+   "mirna": 300
+  },
+  "repeats": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "_n_class": 2
+ },
+ "device": "cuda",
+ "gpu": "NVIDIA GeForce RTX 4060 Ti",
+ "torch": "2.6.0+cu124",
+ "cuda": "12.4",
+ "python": "3.11.18",
+ "platform": "Linux-6.8.0-151-generic-x86_64-with-glibc2.39",
+ "n_samples": 329,
+ "class_counts": [
+  234,
+  95
+ ],
+ "started": "2026-12-03 13:26:38",
+ "code_md5": "a90035e82019947a9185dfe0cecda4a3",
+ "run_hash": "ed8b97bccad0",
+ "numpy": "2.4.6",
+ "pandas": "3.1.2",
+ "finished": "2026-12-03 13:54:27"
+}

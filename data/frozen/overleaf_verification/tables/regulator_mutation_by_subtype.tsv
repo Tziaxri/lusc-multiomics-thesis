@@ -1,0 +1,5 @@
+subtype	n	carriers
+basal	120	3
+classical	193	107
+primitive	49	13
+secretory	114	7

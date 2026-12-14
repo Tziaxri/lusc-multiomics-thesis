@@ -1,0 +1,34 @@
+{
+  "historical_commit": "a2ca82ca442653adea17dafdebc3ba612cf061f6",
+  "repository_commit": "4066a3f0c6b353ed9129e8c8505a2e72b70b3f32",
+  "historical": {
+    "outputs/node02/tumour_scores.tsv": "66327577aa05c92050b06e8cc8144d1d71720d32",
+    "outputs/node02/purity_estimates.tsv": "dae45d30385336be0251f11af0a1ccc98735fe35",
+    "outputs/node00/clinical_harmonised.tsv": "2136005ea0b089e771534704588beff8440779a0",
+    "outputs/node03/mofa_Z_union.tsv": "f37adbf53ad01a97578dd583a8619cfd3d99ac64",
+    "outputs/node03/factor_orientation.tsv": "166846b438ff3d508ee649a1104ce43ad876e81c",
+    "outputs/node03/factor_survival_cox.tsv": "17066bb1fed565376b2c0003f3a4044192d5bc7a",
+    "outputs/node04/barycentric_total_k3.tsv": "6eec11634abd6cb0735cd28c909b2e53d9a0f95b",
+    "outputs/node04/archetype_selection.tsv": "2a6e0294ced69b8ab5248adb7bb19e6294d4afd8",
+    "outputs/node06/mprs_cv_folds.tsv": "1ae3578c42fa473f99652d9a9ac003aefb493d27",
+    "outputs/node06/consensus_labels.tsv": "17834e81ea9f269a3a2eb9e5deb3a247be22bda2"
+  },
+  "repository": {
+    "data/raw/exp": "1782045aee547ade2ccc65b7ecf53b7fa473ed00",
+    "thesis_v3_analysis/data/cbioportal/genes_and_lists.json": "1daecc615bd4f888eb8be3c6dc8a6c9abfef65e6",
+    "thesis_v3_analysis/data/cbioportal/mutations_panel.json": "795d1d3c2395ad3865b8097425a97edaa0b4681c"
+  },
+  "cptac_sha256": {
+    "proteomics_umich.parquet": "24710e8f4d63e105935de612984416a2b1ca63c2ab72ee8b720eaf96f0da24a4",
+    "somatic_mutation_washu.parquet": "5108122d2d4ad8e3f3795cfa65282859dcc859fad0240c9b7697d6d92ad26586"
+  },
+  "pathway_commit": "9f3c6479753a5308e6d1a715d12c91f1b4010ef2",
+  "pathway_outputs": {
+    "pathway_subtype_contrasts.tsv": "07d0b61ad6f8521fede25f5493b0fc0587d4d662",
+    "pathway_receptor_check.tsv": "13dac4ebbcaf6aa8e95dd8943227a2a5402636ee",
+    "pathway_mirna_target_enrichment.tsv": "82d1dbe33221544c0893f6fe7cefa60765e4e0c6",
+    "pathway_survival_cox.tsv": "ec94c419c1fedd86f46a397f2d08e5f37223ea45"
+  },
+  "cptac_roster_url": "https://cptac-pancancer-data.s3.us-west-2.amazonaws.com/data_freeze_v1.2_reorganized/LSCC/LSCC_survival.txt",
+  "cptac_roster_field": "case_id (all 108 rows, without outcome selection)"
+}

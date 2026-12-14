@@ -1,0 +1,27 @@
+# Python environment used for the code-v7 run of 14 Dec 2026 (versions as installed; conda-forge + pip).
+# R: see renv.lock (R 4.5.3, Bioconductor 3.22: limma 3.66.0, fgsea 1.36.2, msigdbr 26.1.0, survival 3.8-12, progeny 1.32.0)
+# and config/r_s46_go_themes_packages.tsv (simplifyEnrichment 2.4.1, stage s46 only).
+# MOGONET retraining (RUN_BENCHMARK=1) needs a separate environment: the cached v11 predictions were produced with PyTorch 2.6.0
+# (CUDA 12.4), scikit-learn 1.9, pandas and pyyaml on an RTX 4060 Ti (README v6.3).
+name: lusc-thesis-v7
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.18
+  - numpy=2.4.6
+  - pandas=2.3.3
+  - scipy=1.17.1
+  - scikit-learn=1.9.1
+  - statsmodels=0.15.0
+  - matplotlib=3.11.2
+  - seaborn=0.13.2
+  - lifelines=0.30.3
+  - pyarrow=26.0.1
+  - h5py=3.16.0
+  - openpyxl=3.1.5
+  - requests=2.34.2
+  - pyyaml=6.0.3
+  - pytest=9.2.0
+  - pip
+  - pip:
+      - mofapy2==0.7.5

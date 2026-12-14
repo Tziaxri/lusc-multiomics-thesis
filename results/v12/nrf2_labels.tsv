@@ -1,0 +1,495 @@
+patient	profiled	NFE2L2_mut	NFE2L2_prot	NFE2L2_cna	NFE2L2_alt	KEAP1_mut	KEAP1_prot	KEAP1_cna	KEAP1_alt	CUL3_mut	CUL3_prot	CUL3_cna	CUL3_alt	nrf2_altered	three_view	old_altered
+TCGA-18-3406	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-18-3407	True				0.0	Missense_Mutation	V155F		1.0				0.0	1.0	False	1.0
+TCGA-18-3408	True	In_Frame_Del	A69_D77del		1.0				0.0				0.0	1.0	False	1.0
+TCGA-18-3409	False														False	
+TCGA-18-3410	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-18-3411	True	Missense_Mutation	R34G		1.0				0.0				0.0	1.0	False	1.0
+TCGA-18-3412	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-18-3414	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-18-3415	True	Missense_Mutation	G31A		1.0				0.0				0.0	1.0	False	1.0
+TCGA-18-3416	True			AMP	1.0				0.0			DEL	1.0	1.0	False	1.0
+TCGA-18-3417	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-18-3419	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-18-3421	True			AMP	1.0				0.0				0.0	1.0	False	1.0
+TCGA-18-4083	True				0.0				0.0			DEL	1.0	1.0	False	1.0
+TCGA-18-4086	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-18-4721	True	Missense_Mutation	R34Q	AMP	1.0				0.0	Nonsense_Mutation	E238*		1.0	1.0	False	1.0
+TCGA-18-5592	True	Missense_Mutation	D77G		1.0				0.0	Splice_Site	X460_splice		1.0	1.0	True	1.0
+TCGA-18-5595	False														True	
+TCGA-21-1070	False														False	
+TCGA-21-1071	True	Missense_Mutation	T80K		1.0				0.0				0.0	1.0	False	1.0
+TCGA-21-1072	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-21-1075	True	Missense_Mutation	D29H		1.0				0.0				0.0	1.0	False	1.0
+TCGA-21-1076	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-21-1077	False														False	
+TCGA-21-1078	False														False	
+TCGA-21-1079	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-21-1080	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-21-1081	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-21-1082	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-21-1083	False														False	
+TCGA-21-5782	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-21-5783	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-21-5784	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-21-5786	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-21-5787	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-21-A5DI	False														True	
+TCGA-22-0940	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-22-0944	True			AMP	1.0				0.0				0.0	1.0	False	1.0
+TCGA-22-1000	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-22-1002	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-22-1005	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-22-1011	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-22-1012	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-22-1016	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-22-4591	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-22-4593	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-22-4594	True	Missense_Mutation	L370V		1.0	Frame_Shift_Del	P318Rfs*10		1.0				0.0	1.0	False	1.0
+TCGA-22-4595	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-22-4596	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-22-4599	True				0.0	Missense_Mutation	V155F		1.0				0.0	1.0	False	1.0
+TCGA-22-4601	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-22-4604	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-22-4605	True	Missense_Mutation	D29H		1.0				0.0				0.0	1.0	True	1.0
+TCGA-22-4607	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-22-4609	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-22-4613	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-22-5471	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-22-5472	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-22-5473	True	Missense_Mutation	Q26P		1.0				0.0				0.0	1.0	True	1.0
+TCGA-22-5474	True	Missense_Mutation	E79Q		1.0				0.0				0.0	1.0	True	1.0
+TCGA-22-5477	True	Missense_Mutation	R34Q		1.0				0.0				0.0	1.0	True	1.0
+TCGA-22-5478	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-22-5479	True	Missense_Mutation	R34P		1.0				0.0				0.0	1.0	True	1.0
+TCGA-22-5480	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-22-5481	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-22-5482	True	In_Frame_Del	F37del		1.0				0.0				0.0	1.0	True	1.0
+TCGA-22-5483	True	Missense_Mutation	G31A		1.0				0.0				0.0	1.0	True	1.0
+TCGA-22-5485	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-22-5489	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-22-5491	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-22-5492	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-22-A5C4	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-33-4532	True				0.0	Frame_Shift_Ins	N469Kfs*11		1.0				0.0	1.0	False	1.0
+TCGA-33-4533	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-33-4547	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-33-4566	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-33-4582	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-33-4583	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-33-4586	True	Missense_Mutation	D29Y		1.0				0.0	Frame_Shift_Del	V643Ffs*11		1.0	1.0	False	1.0
+TCGA-33-4587	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-33-4589	True	Missense_Mutation	D29N		1.0				0.0				0.0	1.0	False	1.0
+TCGA-33-6737	False														True	
+TCGA-33-6738	True				0.0	Missense_Mutation	R362Q		1.0				0.0	1.0	True	1.0
+TCGA-33-A4WN	True	Missense_Mutation	Q26R		1.0				0.0				0.0	1.0	True	1.0
+TCGA-33-A5GW	True	Missense_Mutation	R34P		1.0				0.0				0.0	1.0	True	1.0
+TCGA-33-AAS8	True	Missense_Mutation	D29N		1.0				0.0				0.0	1.0	True	1.0
+TCGA-33-AASB	True				0.0	Missense_Mutation	R320L		1.0				0.0	1.0	True	1.0
+TCGA-33-AASD	True				0.0	Missense_Mutation	R272L		1.0				0.0	1.0	True	1.0
+TCGA-33-AASI	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-33-AASJ	True				0.0	Missense_Mutation	G186S		1.0				0.0	1.0	True	1.0
+TCGA-33-AASL	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-34-2596	True	Missense_Mutation	D29G		1.0				0.0				0.0	1.0	False	1.0
+TCGA-34-2600	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-34-2608	True	Missense_Mutation	D27H;W24C		1.0				0.0				0.0	1.0	False	1.0
+TCGA-34-5231	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-34-5232	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-34-5234	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-34-5236	True	Missense_Mutation	R34P		1.0				0.0				0.0	1.0	True	1.0
+TCGA-34-5239	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-34-5240	True	Missense_Mutation	D29H		1.0				0.0			DEL	1.0	1.0	False	1.0
+TCGA-34-5241	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-34-5927	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-34-5928	True				0.0				0.0	Missense_Mutation	S53R		1.0	1.0	True	1.0
+TCGA-34-5929	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-34-7107	True			AMP	1.0				0.0				0.0	1.0	True	1.0
+TCGA-34-8454	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-34-8455	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-34-8456	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-34-A5IX	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-37-3783	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-37-3789	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-37-3792	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-37-4129	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-37-4130	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-37-4132	True				0.0	Missense_Mutation	R71L		1.0				0.0	1.0	False	1.0
+TCGA-37-4133	True				0.0	Missense_Mutation	S243C		1.0				0.0	1.0	False	1.0
+TCGA-37-4135	True	Missense_Mutation	Q26L		1.0				0.0				0.0	1.0	False	1.0
+TCGA-37-4141	True				0.0				0.0	Missense_Mutation	K731M		1.0	1.0	False	1.0
+TCGA-37-5819	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-37-A5EL	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-37-A5EM	False														True	
+TCGA-37-A5EN	True				0.0	Missense_Mutation	D235Y		1.0				0.0	1.0	True	1.0
+TCGA-39-5011	True				0.0	Missense_Mutation	G333C		1.0				0.0	1.0	False	1.0
+TCGA-39-5016	True				0.0				0.0	Missense_Mutation	V677F		1.0	1.0	False	1.0
+TCGA-39-5019	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-39-5021	True				0.0				0.0	Missense_Mutation;Splice_Site	E243K;X677_splice		1.0	1.0	False	1.0
+TCGA-39-5022	True	Missense_Mutation	E79Q		1.0				0.0				0.0	1.0	True	1.0
+TCGA-39-5024	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-39-5027	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-39-5028	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-39-5029	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-39-5030	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-39-5031	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-39-5034	True				0.0	Missense_Mutation	R554Q		1.0	Missense_Mutation	R756L		1.0	1.0	False	1.0
+TCGA-39-5035	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-39-5036	True				0.0	Missense_Mutation	G423V		1.0				0.0	1.0	False	1.0
+TCGA-39-5037	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-39-5039	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-39-5040	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-43-2576	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-43-2578	True				0.0	Missense_Mutation	V167F		1.0				0.0	1.0	False	1.0
+TCGA-43-2581	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-43-3394	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-43-3920	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-43-5668	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-43-5670	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-43-6143	True				0.0	Missense_Mutation	I506V		1.0			DEL	1.0	1.0	True	1.0
+TCGA-43-6647	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-43-6770	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-43-6771	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-43-6773	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-43-7656	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-43-7657	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-43-7658	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-43-8115	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-43-8116	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-43-8118	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-43-A474	True				0.0				0.0	Missense_Mutation	R699I		1.0	1.0	True	1.0
+TCGA-43-A475	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-43-A56U	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-43-A56V	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-46-3765	True	Missense_Mutation	L30F	AMP	1.0				0.0				0.0	1.0	False	1.0
+TCGA-46-3766	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-46-3767	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-46-3768	True	Missense_Mutation	D29H		1.0				0.0				0.0	1.0	False	1.0
+TCGA-46-3769	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-46-6025	True				0.0	Nonsense_Mutation	Q75*		1.0				0.0	1.0	True	1.0
+TCGA-46-6026	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-51-4079	True	Missense_Mutation	G81V		1.0				0.0				0.0	1.0	False	1.0
+TCGA-51-4080	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-51-4081	True	Missense_Mutation	L30F		1.0	Missense_Mutation	V418L		1.0				0.0	1.0	False	1.0
+TCGA-51-6867	False														True	
+TCGA-52-7622	True	Missense_Mutation	T80A		1.0				0.0				0.0	1.0	True	1.0
+TCGA-52-7809	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-52-7810	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-52-7811	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-52-7812	True	Missense_Mutation	D29G;R34L		1.0				0.0				0.0	1.0	True	1.0
+TCGA-56-1622	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-56-5897	True	Missense_Mutation	E79Q		1.0				0.0				0.0	1.0	True	1.0
+TCGA-56-5898	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-56-6545	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-56-6546	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-56-7221	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-56-7222	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-56-7223	True				0.0				0.0	Missense_Mutation;Splice_Site	G76V;X460_splice		1.0	1.0	True	1.0
+TCGA-56-7579	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-56-7580	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-56-7582	True	Missense_Mutation	W24C		1.0				0.0				0.0	1.0	True	1.0
+TCGA-56-7730	True				0.0	In_Frame_Del;Missense_Mutation	C171F;D589_T590del		1.0				0.0	1.0	True	1.0
+TCGA-56-7731	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-56-7822	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-56-7823	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-56-8082	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-56-8083	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-56-8201	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-56-8304	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-56-8305	True	In_Frame_Del	R42_Q61del		1.0				0.0				0.0	1.0	True	1.0
+TCGA-56-8307	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-56-8308	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-56-8309	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-56-8503	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-56-8504	True				0.0	Missense_Mutation	R234W		1.0				0.0	1.0	True	1.0
+TCGA-56-8622	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-56-8623	False														True	
+TCGA-56-8624	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-56-8625	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-56-8626	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-56-8628	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-56-8629	True	Missense_Mutation	D29N		1.0				0.0				0.0	1.0	True	1.0
+TCGA-56-A49D	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-56-A4BW	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-56-A4BX	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-56-A4BY	True	Missense_Mutation	T80K		1.0				0.0				0.0	1.0	True	1.0
+TCGA-56-A4ZJ	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-56-A4ZK	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-56-A5DR	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-56-A5DS	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-56-A62T	True				0.0	Missense_Mutation	E493V		1.0				0.0	1.0	True	1.0
+TCGA-58-8386	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-58-8387	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-58-8388	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-58-8390	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-58-8391	True			AMP	1.0				0.0				0.0	1.0	True	1.0
+TCGA-58-8392	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-58-8393	True	In_Frame_Del	G31del		1.0				0.0				0.0	1.0	True	1.0
+TCGA-58-A46J	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-58-A46K	True	Missense_Mutation	D29N		1.0			DEL	1.0				0.0	1.0	True	1.0
+TCGA-58-A46L	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-58-A46M	True				0.0	In_Frame_Del	N482_R483delinsS		1.0				0.0	1.0	True	1.0
+TCGA-58-A46N	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-60-2695	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-60-2698	True				0.0				0.0	Missense_Mutation	L321F		1.0	1.0	False	1.0
+TCGA-60-2703	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-60-2704	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-60-2706	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-60-2707	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-60-2708	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-60-2709	True	Missense_Mutation	G81S		1.0				0.0				0.0	1.0	True	1.0
+TCGA-60-2711	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-60-2712	False														False	
+TCGA-60-2713	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-60-2715	False														False	
+TCGA-60-2716	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-60-2719	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-60-2720	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-60-2721	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-60-2722	True				0.0	Missense_Mutation	G480W		1.0				0.0	1.0	False	1.0
+TCGA-60-2723	True				0.0	Missense_Mutation	L231V		1.0				0.0	1.0	False	1.0
+TCGA-60-2724	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-60-2725	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-60-2726	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-63-5128	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-63-5131	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-63-6202	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-63-7020	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-63-7021	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-63-7022	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-63-7023	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-63-A5M9	True				0.0	Missense_Mutation	H274R		1.0				0.0	1.0	True	1.0
+TCGA-63-A5MB	True	Missense_Mutation	G31V		1.0				0.0				0.0	1.0	True	1.0
+TCGA-63-A5MG	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-63-A5MH	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-63-A5MI	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-63-A5MJ	True	Missense_Mutation	D29Y		1.0				0.0				0.0	1.0	True	1.0
+TCGA-63-A5ML	True	Missense_Mutation	R34G		1.0				0.0				0.0	1.0	True	1.0
+TCGA-63-A5MM	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-63-A5MN	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-63-A5MP	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-63-A5MR	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-63-A5MS	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-63-A5MT	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-63-A5MU	True				0.0				0.0			DEL	1.0	1.0	True	1.0
+TCGA-63-A5MV	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-63-A5MW	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-63-A5MY	True	Missense_Mutation	M235I		1.0				0.0				0.0	1.0	True	1.0
+TCGA-66-2727	True			AMP	1.0				0.0				0.0	1.0	False	1.0
+TCGA-66-2734	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-66-2737	False														False	
+TCGA-66-2742	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-66-2744	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-66-2753	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-66-2754	True				0.0	Missense_Mutation	W544C		1.0				0.0	1.0	False	1.0
+TCGA-66-2755	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-66-2756	True				0.0	Missense_Mutation	V369L		1.0				0.0	1.0	False	1.0
+TCGA-66-2757	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-66-2758	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-66-2759	True			AMP	1.0				0.0				0.0	1.0	False	1.0
+TCGA-66-2763	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-66-2765	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-66-2766	True	Missense_Mutation	G31A		1.0				0.0			DEL	1.0	1.0	False	1.0
+TCGA-66-2767	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-66-2768	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-66-2769	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-66-2770	True	Missense_Mutation	E79Q		1.0				0.0				0.0	1.0	False	1.0
+TCGA-66-2771	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-66-2773	True				0.0	Missense_Mutation	R320Q;R470C		1.0				0.0	1.0	False	1.0
+TCGA-66-2777	True				0.0	Missense_Mutation	S224Y		1.0				0.0	1.0	False	1.0
+TCGA-66-2778	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-66-2780	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-66-2781	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-66-2782	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-66-2783	True	Missense_Mutation	D29N		1.0				0.0				0.0	1.0	False	1.0
+TCGA-66-2785	True				0.0				0.0	Missense_Mutation	R751T		1.0	1.0	False	1.0
+TCGA-66-2786	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-66-2787	True	Missense_Mutation	G81S		1.0				0.0				0.0	1.0	False	1.0
+TCGA-66-2788	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-66-2789	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-66-2790	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-66-2791	True			AMP	1.0				0.0				0.0	1.0	False	1.0
+TCGA-66-2792	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-66-2793	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-66-2794	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-66-2795	True	Missense_Mutation	R34Q		1.0				0.0				0.0	1.0	False	1.0
+TCGA-66-2800	True				0.0				0.0	Splice_Site	X180_splice		1.0	1.0	False	1.0
+TCGA-68-7755	True	Missense_Mutation	R34P		1.0				0.0				0.0	1.0	True	1.0
+TCGA-68-7756	True	Missense_Mutation	L30F		1.0				0.0				0.0	1.0	True	1.0
+TCGA-68-7757	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-68-8250	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-68-8251	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-68-A59I	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-68-A59J	True	Missense_Mutation	G31A		1.0				0.0				0.0	1.0	True	1.0
+TCGA-6A-AB49	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-70-6722	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-70-6723	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-77-6842	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-77-6843	True	Missense_Mutation	R34G		1.0				0.0				0.0	1.0	True	1.0
+TCGA-77-6844	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-77-6845	True				0.0	Missense_Mutation	T314K		1.0				0.0	1.0	True	1.0
+TCGA-77-7138	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-77-7139	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-77-7140	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-77-7141	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-77-7142	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-77-7335	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-77-7337	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-77-7338	True			AMP	1.0	Missense_Mutation	S103Y		1.0				0.0	1.0	True	1.0
+TCGA-77-7463	True				0.0				0.0	Splice_Site	X495_splice		1.0	1.0	True	1.0
+TCGA-77-7465	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-77-8007	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-77-8008	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-77-8009	True				0.0	Missense_Mutation	V271L		1.0				0.0	1.0	True	1.0
+TCGA-77-8128	True				0.0				0.0			DEL	1.0	1.0	True	1.0
+TCGA-77-8130	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-77-8131	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-77-8133	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-77-8136	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-77-8138	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-77-8139	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-77-8140	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-77-8143	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-77-8144	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-77-8145	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-77-8146	False														True	
+TCGA-77-8148	True				0.0				0.0			DEL	1.0	1.0	True	1.0
+TCGA-77-8150	True			AMP	1.0				0.0	Missense_Mutation	G175R		1.0	1.0	True	1.0
+TCGA-77-8153	True				0.0	Missense_Mutation	Q163K		1.0				0.0	1.0	True	1.0
+TCGA-77-8154	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-77-8156	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-77-A5FZ	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-77-A5G1	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-77-A5G3	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-77-A5G6	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-77-A5G7	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-77-A5G8	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-77-A5GA	False														True	
+TCGA-77-A5GB	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-77-A5GF	True	Missense_Mutation	L30F		1.0				0.0				0.0	1.0	True	1.0
+TCGA-77-A5GH	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-79-5596	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-6175	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-6560	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-6561	True				0.0	Missense_Mutation	H274Q		1.0	Missense_Mutation	N49D		1.0	1.0	True	1.0
+TCGA-85-6798	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-7696	True	Missense_Mutation	E79Q		1.0				0.0				0.0	1.0	True	1.0
+TCGA-85-7697	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-7698	True			AMP	1.0	Missense_Mutation	P612L		1.0				0.0	1.0	True	1.0
+TCGA-85-7699	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-7710	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-7843	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-7844	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-7950	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-8048	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-8049	True	Missense_Mutation	R34G		1.0				0.0				0.0	1.0	True	1.0
+TCGA-85-8052	True	Missense_Mutation	E79Q		1.0				0.0				0.0	1.0	True	1.0
+TCGA-85-8070	True				0.0	Missense_Mutation	R135H		1.0				0.0	1.0	True	1.0
+TCGA-85-8071	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-8072	True			AMP	1.0				0.0				0.0	1.0	True	1.0
+TCGA-85-8276	True	Missense_Mutation	H107R		1.0				0.0				0.0	1.0	True	1.0
+TCGA-85-8277	True				0.0				0.0				0.0	0.0	False	0.0
+TCGA-85-8287	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-8288	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-8350	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-8351	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-8352	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-8353	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-8354	True	Missense_Mutation	F289L		1.0	Missense_Mutation	E117K		1.0				0.0	1.0	True	1.0
+TCGA-85-8355	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-8479	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-8481	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-8580	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-8582	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-8584	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-8664	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-8666	True				0.0				0.0	Missense_Mutation	E424K		1.0	1.0	True	1.0
+TCGA-85-A4CL	True	Missense_Mutation	G31A		1.0				0.0				0.0	1.0	True	1.0
+TCGA-85-A4CN	True				0.0				0.0	Splice_Site	X677_splice		1.0	1.0	True	1.0
+TCGA-85-A4JB	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-A4JC	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-A4PA	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-A4QQ	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-A4QR	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-A50M	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-A50Z	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-A510	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-A511	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-A512	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-A513	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-A53L	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-85-A5B5	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-90-6837	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-90-7766	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-90-7767	True	Missense_Mutation	S270L		1.0				0.0				0.0	1.0	True	1.0
+TCGA-90-7769	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-90-7964	True				0.0	Missense_Mutation	H59R		1.0				0.0	1.0	True	1.0
+TCGA-90-A4ED	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-90-A4EE	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-90-A59Q	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-92-7340	True				0.0	Missense_Mutation	E307K		1.0				0.0	1.0	True	1.0
+TCGA-92-7341	True	Missense_Mutation	D29H		1.0				0.0				0.0	1.0	True	1.0
+TCGA-92-8063	True				0.0	Missense_Mutation	W591L		1.0				0.0	1.0	True	1.0
+TCGA-92-8064	True	Missense_Mutation	E79D;E79G		1.0				0.0				0.0	1.0	True	1.0
+TCGA-92-8065	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-94-7033	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-94-7557	True				0.0	Missense_Mutation	S338L		1.0				0.0	1.0	True	1.0
+TCGA-94-7943	True	Missense_Mutation	R34G		1.0				0.0				0.0	1.0	True	1.0
+TCGA-94-8035	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-94-8490	True				0.0	Missense_Mutation	L115Q		1.0				0.0	1.0	True	1.0
+TCGA-94-8491	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-94-A4VJ	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-94-A5I4	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-94-A5I6	True	Missense_Mutation	E79Q		1.0				0.0				0.0	1.0	True	1.0
+TCGA-96-7544	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-96-7545	True	Missense_Mutation	R34Q		1.0				0.0				0.0	1.0	True	1.0
+TCGA-96-8169	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-96-8170	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-96-A4JL	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-98-7454	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-98-8020	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-98-8021	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-98-8022	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-98-8023	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-98-A538	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-98-A539	True				0.0	Missense_Mutation	R320Q		1.0				0.0	1.0	True	1.0
+TCGA-98-A53A	True			AMP	1.0				0.0	Frame_Shift_Del	K610Nfs*44		1.0	1.0	True	1.0
+TCGA-98-A53B	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-98-A53C	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-98-A53D	False														True	
+TCGA-98-A53H	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-98-A53I	True	Missense_Mutation	R34P		1.0				0.0				0.0	1.0	True	1.0
+TCGA-98-A53J	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-J1-A4AH	True	Missense_Mutation	E79K		1.0				0.0				0.0	1.0	True	1.0
+TCGA-L3-A4E7	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-L3-A524	True	Missense_Mutation	D77Y		1.0				0.0				0.0	1.0	True	1.0
+TCGA-LA-A446	True	Missense_Mutation	R34Q	AMP	1.0				0.0				0.0	1.0	True	1.0
+TCGA-LA-A7SW	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-MF-A522	True				0.0	Missense_Mutation	F220L		1.0				0.0	1.0	True	1.0
+TCGA-NC-A5HD	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-NC-A5HE	True			AMP	1.0				0.0				0.0	1.0	True	1.0
+TCGA-NC-A5HF	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-NC-A5HG	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-NC-A5HH	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-NC-A5HI	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-NC-A5HJ	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-NC-A5HK	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-NC-A5HL	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-NC-A5HM	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-NC-A5HN	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-NC-A5HO	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-NC-A5HP	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-NC-A5HQ	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-NC-A5HR	True	Missense_Mutation	R34G		1.0				0.0				0.0	1.0	True	1.0
+TCGA-NC-A5HT	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-NK-A5CR	True	In_Frame_Del	D38_K44del		1.0				0.0				0.0	1.0	True	1.0
+TCGA-NK-A5CT	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-NK-A5CX	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-NK-A5D1	False														True	
+TCGA-NK-A7XE	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-O2-A52N	True			AMP	1.0				0.0				0.0	1.0	True	1.0
+TCGA-O2-A52Q	True				0.0	Missense_Mutation	R554Q		1.0				0.0	1.0	True	1.0
+TCGA-O2-A52S	True				0.0				0.0	Missense_Mutation;Splice_Site	K742N;X460_splice		1.0	1.0	True	1.0
+TCGA-O2-A52V	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-O2-A52W	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-O2-A5IB	True				0.0				0.0				0.0	0.0	True	0.0
+TCGA-XC-AA0X	True				0.0	Missense_Mutation	R135H		1.0				0.0	1.0	True	1.0

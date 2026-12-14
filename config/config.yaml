@@ -1,0 +1,28 @@
+# Code v7: parameters used by the thesis v11.5 pipeline. Documentation only - each value is set in the script named
+# in the comment (no stage reads this file). Local data paths: config/local_paths.env (see local_paths.example.env).
+project: {name: lusc-multiomics-thesis, code_version: v7, thesis_version: v11.5}
+cohort:
+  neoadjuvant_exclusion: true            # s00_cohort.py; 501 union tumours -> 494 eligible
+mofa2_frozen_fit:                        # msc_thesis@a2ca82ca pipeline/node03a_mofa_fit.py (not re-run)
+  initial_factors: 15
+  drop_factor_threshold: 0.01
+  seeds: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  convergence: slow
+  maxiter: 5000
+  spikeslab_weights: true
+  ard_weights: true
+  scale_views: true                      # features centred, not scaled
+  features: {mRNA: "top 4000 by MAD of log2(RSEM+1)", methylation: "all 3371 gene/enhancer/promoter CpGs", miRNA: "324 expressed precursors"}
+  stability_abs_r: 0.85
+  leverage_max: 0.90
+benchmark:                               # s26_nrf2_benchmark_prepare.py, enet_nrf2.py, mogonet_full.yaml
+  outer_cv: {folds: 5, repeats: 5, random_state: "20261203 + repeat"}
+  inner_cv: {folds: 3, random_state: "1000 * repeat + fold"}
+  elastic_net: {l1_ratio: [0.2, 0.5, 1.0], C: "9-point log grid 1e-3..10", random_state: 20261203}
+robustness_seeds:
+  s40_batch_audit: 2026                  # numpy Generator for permutation p-values
+  s41_aalen_johansen: 20261214           # tie jitter
+  s46_binary_cut: 2026
+statistics:
+  fdr: BH
+  fdr_alpha: 0.05

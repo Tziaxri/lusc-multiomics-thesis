@@ -1,0 +1,11 @@
+design	seed	file	elbo	iterations	factors	seconds	converged	round
+union	1	/home/user/msc_thesis/workflow_state/03_tmp/union_r1_seed1.hdf5	-3726673.9098037137	647	12		True	1
+union	2	/home/user/msc_thesis/workflow_state/03_tmp/union_r1_seed2.hdf5	-3726425.850783958	620	12		True	1
+union	3	/home/user/msc_thesis/workflow_state/03_tmp/union_r1_seed3.hdf5	-3726438.0584118846	553	12		True	1
+union	4	/home/user/msc_thesis/workflow_state/03_tmp/union_r1_seed4.hdf5	-3702699.392696265	624	13		True	1
+union	5	/home/user/msc_thesis/workflow_state/03_tmp/union_r1_seed5.hdf5	-3726441.5979867666	520	12		True	1
+union	6	/home/user/msc_thesis/workflow_state/03_tmp/union_r1_seed6.hdf5	-3703357.666878774	427	13		True	1
+union	7	/home/user/msc_thesis/workflow_state/03_tmp/union_r1_seed7.hdf5	-3727107.8712923005	643	12		True	1
+union	8	/home/user/msc_thesis/workflow_state/03_tmp/union_r1_seed8.hdf5	-3726436.497274977	548	12		True	1
+union	9	/home/user/msc_thesis/workflow_state/03_tmp/union_r1_seed9.hdf5	-3726477.0232358123	572	12		True	1
+union	10	/home/user/msc_thesis/workflow_state/03_tmp/union_r1_seed10.hdf5	-3726660.0593414227	651	12		True	1

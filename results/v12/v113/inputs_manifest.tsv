@@ -1,0 +1,23 @@
+quantity	value
+eligible tumours	494
+subtype classical	199
+subtype basal	123
+subtype secretory	120
+subtype primitive	52
+NRF2 profiled	476
+NRF2 altered	145
+RNA pairs	51
+CpG pairs	40
+CpG normals	42
+CpG eligible tumours	368
+microRNA pairs	45
+microRNA normals	45
+microRNA eligible tumours	340
+SOX2 amplified (GISTIC 2) / CNA-profiled	190/479
+TP63 amplified (GISTIC 2) / CNA-profiled	151/479
+PIK3CA amplified (GISTIC 2) / CNA-profiled	180/479
+CDKN2A deep deletion / CNA-profiled	127/479
+PTEN deep deletion / CNA-profiled	47/479
+TP53 mutated / sequenced	389/476
+CDKN2A mutated / sequenced	71/476
+PTEN mutated / sequenced	50/476

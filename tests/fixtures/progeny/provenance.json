@@ -1,0 +1,32 @@
+{
+  "upstream_repository": "https://github.com/saezlab/progeny",
+  "upstream_commit": "cad6be0514c3248b9465e48f1cfd2f6a4c3dfb6f",
+  "upstream_description_version": "1.17.3",
+  "fixture_creation_commit": "845c074cbd077f57b3d785129b7602bc711d88d7",
+  "same_git_blobs_at_both_commits": {
+    "data/model_human_full.rda": "d2dae97a0698a97bb1f7244edcfc6462ab389733",
+    "inst/extdata/human_input.csv": "3e0b487a882a23fd6680a7db6780c7499c1dc6b2",
+    "inst/extdata/human_def_expected.csv": "595bd886d5d651d527543546c09bf319fd49e632"
+  },
+  "full_model_rda_sha256": "3094f1fa1bb5395c1074280402c0e30ef47ba9ec36f4829ca3e539d019255ee5",
+  "fixture_parameters": {
+    "top": 10,
+    "scale": true,
+    "organism": "Human",
+    "perm": 1
+  },
+  "cohort_parameters": {
+    "top": 100,
+    "scale": true,
+    "organism": "Human",
+    "perm": 1
+  },
+  "files_sha256": {
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "README.md": "ca93ddde970cb9be0fd57dbb1de408e5ecae71c879a9e20ce36b590e7c89a52b",
+    "human_def_expected.csv": "e785780ba127a10d108ea350b5a50d4418cb5981e4b255e7f759ac0b71976784",
+    "human_input.csv": "4a45854be07d55c7374e95de05413d1e2f7b26aa7493c51c64e6d0fecd601f63",
+    "human_top101_long.tsv": "22de41d83b5e7336666d24de7a15ae32ed99861069f5d8f12cc5d058c9f11c41"
+  },
+  "subset_note": "human_top101_long.tsv retains all rows tied at or above the 101st smallest p-value per pathway, preserving upstream row order. It is a test-only subset, sufficient for top=10 and top=100, not a replacement full model."
+}

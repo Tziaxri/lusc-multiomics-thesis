@@ -1,0 +1,41 @@
+# Full configuration for the GPU run. Architecture and training schedule follow the MOGONET reference
+# code (three GCN layers 400-400-200, 500 pre-training + 2500 joint epochs, Adam 1e-3 / 5e-4 / 1e-3).
+# Edges per node are tuned by inner 3-fold CV over {2, 5, 10}; three seeds per outer fold.
+# Class weights are inverse-frequency ('balanced'); set sample_weight: official to mimic the reference code.
+name: full_gpu
+hidden:
+- 400
+- 400
+- 200
+epochs_pretrain: 500
+epochs: 2500
+edge_grid:
+- 2
+- 5
+- 10
+seeds:
+- 1
+- 2
+- 3
+importance_repeats:
+- 1
+- 2
+- 3
+- 4
+- 5
+importance_max_features: null
+dropout: 0.5
+lr_e_pretrain: 0.001
+lr_e: 0.0005
+lr_c: 0.001
+sample_weight: balanced
+n_features:
+  rna: 2000
+  meth: 2000
+  mirna: 300
+repeats:
+- 1
+- 2
+- 3
+- 4
+- 5

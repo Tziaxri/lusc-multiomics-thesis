@@ -1,0 +1,101 @@
+{
+ "repeat": 4,
+ "outer_fold": 3,
+ "n_train": 263,
+ "n_test": 66,
+ "edge_scores": {
+  "2": 0.7352654036525005,
+  "5": 0.6944882954560375,
+  "10": 0.7450420785904658
+ },
+ "edges_per_node": 10,
+ "seed_ensemble": {
+  "balanced_accuracy": 0.8572228443449048,
+  "accuracy": 0.8636363636363636,
+  "f1_macro": 0.840793352988475,
+  "auroc": 0.9059350503919372
+ },
+ "per_seed": [
+  {
+   "seed": 1,
+   "batch": {
+    "balanced_accuracy": 0.8572228443449048,
+    "accuracy": 0.8636363636363636,
+    "f1_macro": 0.840793352988475,
+    "auroc": 0.9092945128779396
+   },
+   "single": {
+    "balanced_accuracy": 0.8729003359462486,
+    "accuracy": 0.8636363636363636,
+    "f1_macro": 0.8447870394564934,
+    "auroc": 0.9148936170212765
+   },
+   "max_abs_prob_diff_batch_vs_single": 0.9831777811050415,
+   "final_train_loss": {
+    "view0": 0.00014424050459638238,
+    "view1": 0.02202976867556572,
+    "view2": 0.002864965470507741,
+    "vcdn": 0.01759697124361992
+   }
+  },
+  {
+   "seed": 2,
+   "batch": {
+    "balanced_accuracy": 0.7133258678611423,
+    "accuracy": 0.6363636363636364,
+    "f1_macro": 0.6309412861136998,
+    "auroc": 0.8561030235162373
+   },
+   "single": {
+    "balanced_accuracy": 0.6763717805151175,
+    "accuracy": 0.6060606060606061,
+    "f1_macro": 0.6001863932898416,
+    "auroc": 0.7973124300111981
+   },
+   "max_abs_prob_diff_batch_vs_single": 0.9991399645805359,
+   "final_train_loss": {
+    "view0": 0.003099908819422126,
+    "view1": 0.01968456245958805,
+    "view2": 0.002940082224085927,
+    "vcdn": 0.25027865171432495
+   }
+  },
+  {
+   "seed": 3,
+   "batch": {
+    "balanced_accuracy": 0.8678611422172452,
+    "accuracy": 0.8787878787878788,
+    "f1_macro": 0.8565217391304347,
+    "auroc": 0.8678611422172452
+   },
+   "single": {
+    "balanced_accuracy": 0.7889137737961927,
+    "accuracy": 0.8333333333333334,
+    "f1_macro": 0.7934566145092461,
+    "auroc": 0.8297872340425532
+   },
+   "max_abs_prob_diff_batch_vs_single": 0.9991294741630554,
+   "final_train_loss": {
+    "view0": 0.00044192231143824756,
+    "view1": 0.022852448746562004,
+    "view2": 0.0011076658265665174,
+    "vcdn": 0.050186652690172195
+   }
+  }
+ ],
+ "seed_ensemble_single": {
+  "balanced_accuracy": 0.8152295632698767,
+  "accuracy": 0.8484848484848485,
+  "f1_macro": 0.8152295632698767,
+  "auroc": 0.8835386338185891
+ },
+ "max_abs_prob_diff_batch_vs_single": 0.8288030028343201,
+ "pred_changed_batch_vs_single": 9,
+ "run_hash": "904318b2665a",
+ "n_features": {
+  "rna": 2000,
+  "meth": 2000,
+  "mirna": 300
+ },
+ "seconds": 297.9
+}
