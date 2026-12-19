@@ -49,6 +49,10 @@ if [ "$mode" != report ]; then
     echo "Choose a fresh OUT. Use report to render existing analysis tables." >&2
     exit 2
   fi
+  export LUNG PKG REF STUDY_DATA ORGDB FIT_HDF5 COMPLETE_SCORES
+  audit_options=()
+  if [ "$mode" = analysis ]; then audit_options+=(--analysis); fi
+  "$PY" "$A/inputs.py" "${audit_options[@]}"
   mkdir -p "$OUT" "$T" "$M" "$W/ov/data/verification"
   log "1. Source identifiers and frozen archive agreement"
   "$PY" "$S/s00a_cohort_manifest.py" "$LUNG" "$B/cohort_manifest.tsv"
