@@ -116,7 +116,8 @@ def methylation(beta, ann, dmp, clinical, out):
     corr = factor_correlations(tumours(m), clinical)
     corr["context"] = island
     corr["gene"] = ann.UCSC_RefGene_Name.fillna("").str.split(";").str[0]
-    corr.to_csv(out / "mofa_cpg_correlations.tsv.gz", sep="\t", index_label="cpg")
+    corr.to_csv(out / "mofa_cpg_correlations.tsv.gz", sep="\t", index_label="cpg",
+                compression={"method": "gzip", "mtime": 0})
     print("Selected island gains", len(gi), "open-sea losses", len(lo), "mean over", len(beta))
     print("Tumours above largest adjacent score", (joined.island_hyper >
           scores[scores.tissue == "Normal"].island_hyper.max()).sum())

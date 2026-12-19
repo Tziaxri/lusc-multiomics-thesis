@@ -34,6 +34,9 @@ def compare(records, config=CONFIG):
                 f"Expectation failed for {row['key']}")
         require(rec["source"] == row["source"] and rec["field"] == row["field"],
                 f"Wrong source for {row['key']}")
+        selector = {k: rec[k] for k in ("where", "operation", "multiplier", "matched_rows", "places")}
+        require("selector" in row and json.loads(row["selector"]) == selector,
+                f"Unreviewed source selection for {row['key']}")
 
 
 def crosscheck(base, records):
@@ -80,6 +83,9 @@ def verify(base):
     regenerated = tables.render(base)
     index = json.loads((base / "tables/table_index.json").read_text())
     require(set(index) == set(regenerated.files), "Table inventory")
+    expected_tables = json.loads(CONFIG.with_name("v116_table_digests.json").read_text())
+    require({k: r["sha256"] for k, r in index.items()} == expected_tables,
+            "At least one displayed table changed relative to the reviewed results")
     for key, body in regenerated.files.items():
         path = base / "tables" / (key+".tex")
         require(path.read_text() == body, f"Table {key} has changed")

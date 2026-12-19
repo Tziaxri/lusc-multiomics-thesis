@@ -1,268 +1,268 @@
-key	expected	tolerance	printed	source	field
-DSSboth	0.06276349980904	1e-8	0.063	endpoints/cox_models.tsv	q_secondary_26
-DSSevents	84	0	84	endpoints/cox_models.tsv	events
-DSShi	0.9037875125717	1e-8	0.90	endpoints/cox_models.tsv	hi
-DSShr	0.7173737111308	1e-8	0.72	endpoints/cox_models.tsv	HR
-DSSlo	0.5694093293647	1e-8	0.57	endpoints/cox_models.tsv	lo
-DSSn	428	0	428	endpoints/cox_models.tsv	n
-DSSq	0.06276349980904	1e-8	0.063	endpoints/cox_models.tsv	fdr_factors
-GOBPminus	916	0	916	gsea/families.tsv	negative
-GOBPn	3886	0	3886	gsea/families.tsv	eligible
-GOBPplus	451	0	451	gsea/families.tsv	positive
-GOBPsig	1367	0	1367	gsea/families.tsv	significant
-KEGGminus	37	0	37	gsea/families.tsv	negative
-KEGGn	174	0	174	gsea/families.tsv	eligible
-KEGGplus	23	0	23	gsea/families.tsv	positive
-KEGGsig	60	0	60	gsea/families.tsv	significant
-PFIboth	0.06276349980904	1e-8	0.063	endpoints/cox_models.tsv	q_secondary_26
-PFIevents	141	0	141	endpoints/cox_models.tsv	events
-PFIhi	0.9168989372598	1e-8	0.92	endpoints/cox_models.tsv	hi
-PFIhr	0.7709039541551	1e-8	0.77	endpoints/cox_models.tsv	HR
-PFIlo	0.6481553008536	1e-8	0.65	endpoints/cox_models.tsv	lo
-PFIn	479	0	479	endpoints/cox_models.tsv	n
-PFIq	0.04261080830542	1e-8	0.043	endpoints/cox_models.tsv	fdr_factors
-absolute	322	0	322	cohort/characteristics.tsv	absolute
-adj1	0.007582296545216	1e-8	0.008	latent/mofa_nrf2_sensitivities.tsv	difference_sd
-adj1hi	0.1594206718916	1e-8	0.159	latent/mofa_nrf2_sensitivities.tsv	hi
-adj1lo	-0.1442560788012	1e-8	-0.144	latent/mofa_nrf2_sensitivities.tsv	lo
-adj2	-0.5784631239583	1e-8	-0.578	latent/mofa_nrf2_sensitivities.tsv	difference_sd
-adj2hi	-0.3485363989166	1e-8	-0.349	latent/mofa_nrf2_sensitivities.tsv	hi
-adj2lo	-0.8083898489999	1e-8	-0.808	latent/mofa_nrf2_sensitivities.tsv	lo
-adj5	-0.2488736941082	1e-8	-0.249	latent/mofa_nrf2_sensitivities.tsv	difference_sd
-adj5hi	-0.07953834588401	1e-8	-0.080	latent/mofa_nrf2_sensitivities.tsv	hi
-adj5lo	-0.4182090423323	1e-8	-0.418	latent/mofa_nrf2_sensitivities.tsv	lo
-adj6	-0.5584430907926	1e-8	-0.558	latent/mofa_nrf2_sensitivities.tsv	difference_sd
-adj6hi	-0.3283865286536	1e-8	-0.328	latent/mofa_nrf2_sensitivities.tsv	hi
-adj6lo	-0.7884996529316	1e-8	-0.788	latent/mofa_nrf2_sensitivities.tsv	lo
-age	68	0	68	cohort/characteristics.tsv	age_median
-allpairs	39666	0	39666	omics/mirna_target_all.tsv	gene
-allpairsgenes	9011	0	9011	omics/mirna_target_all.tsv	gene
-allpairsmir	117	0	117	omics/mirna_target_all.tsv	mirna
-basal	123	0	123	cohort/characteristics.tsv	basal
-batchhits	29	0	29	batch/axis_tests.tsv	q
-batchsize	65	0	65	batch/axis_tests.tsv	q
-bodies	1395	0	1395	omics/cis_summary.tsv	pairs
-bodyrho	0.08855540482056	1e-8	0.089	omics/cis_summary.tsv	median
-both_missing	15	0	15	cohort/flow.tsv	n
-candidates	642	0	642	omics/mirna_target_pairs.tsv	gene
-candidatesgenes	358	0	358	omics/mirna_target_pairs.tsv	gene
-candidatesmir	58	0	58	omics/mirna_target_pairs.tsv	mirna
-carriers0	72	0	72	cohort/nfe2l2_positions.tsv	patients
-carriers1	67	0	67	cohort/nfe2l2_positions.tsv	patients
-carriers2	63	0	63	cohort/nfe2l2_positions.tsv	patients
-carriers3	40	0	40	cohort/nfe2l2_positions.tsv	patients
-cisfamily	2883	0	2883	omics/cis_summary.tsv	family
-ciswide	3128	0	3128	omics/cis_summary.tsv	family
-classauc	0.7685668862139	1e-8	0.769	nrf2_target_score_stats.tsv	AUROC
-classical	199	0	199	cohort/characteristics.tsv	classical
-classneg	74	0	74	nrf2_target_score_stats.tsv	n_reference
-classpos	119	0	119	nrf2_target_score_stats.tsv	n_altered
-cna	479	0	479	cohort/flow.tsv	n
-cna_only	3	0	3	cohort/flow.tsv	n
-comparisons	22230	0	22230	benchmark/summary.tsv	pairs
-cpgq	4318	0	4318	omics/dmp_summary.tsv	q05
-cpgtested	4564	0	4564	omics/dmp_summary.tsv	tested
-diff	0.00899264813282	1e-8	0.009	benchmark/contrasts.tsv	difference
-diffhi	0.03435866382259	1e-8	0.034	benchmark/contrasts.tsv	hi
-difflo	-0.01637336755695	1e-8	-0.016	benchmark/contrasts.tsv	lo
-diffn	25	0	25	benchmark/contrasts.tsv	n
-diffp	0.4714460106783	1e-8	0.471	benchmark/contrasts.tsv	p
-diffwins	19	0	19	benchmark/contrasts.tsv	wins
-dna	476	0	476	cohort/flow.tsv	n
-dna_missing	18	0	18	cohort/flow.tsv	n
-dna_neg	331	0	331	cohort/dna_patterns.tsv	n
-dna_pos	145	0	145	cohort/flow.tsv	altered
-eligible	494	0	494	cohort/flow.tsv	n
-enap	0.8348252616791	1e-8	0.835	benchmark/summary.tsv	AP
-enauc	0.9221315546034	1e-8	0.922	benchmark/summary.tsv	AUROC
-enbrier	0.1173519706558	1e-8	0.117	benchmark/summary.tsv	Brier
-enpooled	0.9183085919928	1e-8	0.918	benchmark/summary.tsv	pooled_auc
-enrepeatap	0.8348712579413	1e-8	0.835	benchmark/summary.tsv	AP
-enrepeatauc	0.9223126734505	1e-8	0.922	benchmark/summary.tsv	AUROC
-extreme	1061	0	1061	benchmark/summary.tsv	extreme
-featuresM	3371	0	3371	latent/mofa_variance.tsv	n_features
-featuresR	4000	0	4000	latent/mofa_variance.tsv	n_features
-featuresU	324	0	324	latent/mofa_variance.tsv	n_features
-flipped	30	0	30	benchmark/summary.tsv	people_changed
-flips	36	0	36	benchmark/summary.tsv	changed
-follow	36.13963039014	1e-8	36.1	endpoints/endpoint_summary.tsv	reverse_km_months
-gains	2658	0	2658	omics/dmp_summary.tsv	gained
-gcnbackground	2227	0	2227	bench_biomarkers/biomarker_overlap.tsv	universe_size
-gcnfold	3.259024390244	1e-8	3.26	bench_biomarkers/biomarker_overlap.tsv	fold
-gcnoverlap	6	0	6	bench_biomarkers/biomarker_overlap.tsv	overlap
-gcntop	100	0	100	bench_biomarkers/biomarker_overlap.tsv	n_top
-highclass	40	0	40	nrf2_target_score_stats.tsv	high_reference
-highref	44	0	44	nrf2_target_score_stats.tsv	high_reference
-hits200b	57	0	57	omics/mirna_target_control.tsv	anticorrelated_targets
-hits429	64	0	64	omics/mirna_target_control.tsv	anticorrelated_targets
-hrdna	1.032129187134	1e-8	1.03	endpoints/dna_models.tsv	HR
-hrdnahi	1.40414172616	1e-8	1.40	endpoints/dna_models.tsv	hi
-hrdnalo	0.7586774462193	1e-8	0.76	endpoints/dna_models.tsv	lo
-islandgains	1624	0	1624	omics/methylation_context.tsv	n_dmp
-islandhi	4.497058463494	1e-8	4.50	omics/methylation_context.tsv	hi
-islandlo	3.491991768024	1e-8	3.49	omics/methylation_context.tsv	lo
-islandor	3.962788303057	1e-8	3.96	omics/methylation_context.tsv	OR
-islands	2165	0	2165	omics/methylation_context.tsv	n_tested
-k	13	0	13	latent/mofa_variance.tsv	active_factors
-labelled_incomplete	147	0	147	cohort/flow.tsv	n
-labelled_incomplete_pos	50	0	50	cohort/flow.tsv	altered
-losses	1061	0	1061	omics/dmp_summary.tsv	lost
-male	367	0	367	cohort/characteristics.tsv	male
-mc3	476	0	476	cohort/flow.tsv	n
-medianOS	55.16221765914	1e-8	55.2	endpoints/endpoint_summary.tsv	median_months
-methylation	368	0	368	cohort/flow.tsv	n
-mgap	0.7401808598109	1e-8	0.740	benchmark/summary.tsv	AP
-mgauc	0.8416471103754	1e-8	0.842	benchmark/summary.tsv	AUROC
-mgbrier	0.1465984401606	1e-8	0.147	benchmark/summary.tsv	Brier
-minos	0.2033844131982	1e-8	0.203	endpoints/cox_models.tsv	fdr_factors
-mirdown	41	0	41	de_s18/summary.tsv	down
-mirna	340	0	340	cohort/flow.tsv	n
-mirprior	5.070168923046	1e-8	5.07	de_s18/summary.tsv	df_prior
-mirq	304	0	304	de_s18/summary.tsv	q05
-mirtested	416	0	416	de_s18/summary.tsv	genes
-mirup	92	0	92	de_s18/summary.tsv	up
-mut0	75	0	75	cohort/nfe2l2_positions.tsv	records
-mut1	70	0	70	cohort/nfe2l2_positions.tsv	records
-mut2	66	0	66	cohort/nfe2l2_positions.tsv	records
-mut3	41	0	41	cohort/nfe2l2_positions.tsv	records
-neoadjuvant	7	0	7	cohort/flow.tsv	n
-netbackground	2227	0	2227	bench_biomarkers/biomarker_overlap.tsv	universe_size
-netfold	4.345365853659	1e-8	4.35	bench_biomarkers/biomarker_overlap.tsv	fold
-netoverlap	8	0	8	bench_biomarkers/biomarker_overlap.tsv	overlap
-nettop	100	0	100	bench_biomarkers/biomarker_overlap.tsv	n_top
-onlyrna	125	0	125	cohort/overlap.tsv	eligible
-or200b	1.701676849084	1e-8	1.70	omics/mirna_target_control.tsv	OR
-or429	2.095508274232	1e-8	2.10	omics/mirna_target_control.tsv	OR
-os	487	0	487	cohort/flow.tsv	n
-os_clinical	424	0	424	cohort/flow.tsv	n
-os_clinical_events	186	0	186	cohort/flow.tsv	events
-os_dna	469	0	469	cohort/flow.tsv	n
-os_dna_adjusted	460	0	460	cohort/flow.tsv	n
-os_dna_adjusted_events	196	0	196	cohort/flow.tsv	events
-os_dna_events	198	0	198	cohort/flow.tsv	events
-os_events	208	0	208	cohort/flow.tsv	events
-os_factors	478	0	478	cohort/flow.tsv	n
-os_factors_events	206	0	206	cohort/flow.tsv	events
-other200b	16974	0	16974	omics/mirna_target_control.tsv	n_other
-other429	17058	0	17058	omics/mirna_target_control.tsv	n_other
-otherhits200b	1127	0	1127	omics/mirna_target_control.tsv	anticorrelated_other
-otherhits429	1269	0	1269	omics/mirna_target_control.tsv	anticorrelated_other
-outsideref	127	0	127	cohort/centroid_summary.tsv	reference_n
-packsNA	57	0	57	cohort/characteristics.tsv	pack_years_missing
-paired_methylation	40	0	40	cohort/flow.tsv	n
-paired_mirna	45	0	45	cohort/flow.tsv	n
-paired_rna	51	0	51	cohort/flow.tsv	n
-pathways	10	0	10	latent/progeny_tumour_normal.tsv	q
-pfileft	424	0	424	endpoints/deletion_ranges.tsv	q_below_05
-platen	467	0	467	batch/plate_adjusted.tsv	n
-plates	22	0	22	batch/plate_adjusted.tsv	plates
-prediction	329	0	329	cohort/flow.tsv	n
-prediction_neg	234	0	234	cohort/dna_patterns.tsv	n
-prediction_pos	95	0	95	cohort/flow.tsv	altered
-preds	1645	0	1645	benchmark/summary.tsv	predictions
-primitive	52	0	52	cohort/characteristics.tsv	primitive
-promneg	69.51038575668	1e-8	69.5	omics/cis_summary.tsv	fraction
-promnegative	937	0	937	omics/cis_summary.tsv	negative
-promoters	1348	0	1348	omics/cis_summary.tsv	pairs
-prompart	-0.1205296148237	1e-8	-0.121	omics/cis_summary.tsv	median
-promrho	-0.1304577400271	1e-8	-0.130	omics/cis_summary.tsv	median
-promsig	720	0	720	omics/cis_summary.tsv	negative_q
-promwide	-0.1335014846484	1e-8	-0.134	omics/cis_summary.tsv	median
-pur1	0.807374461015	1e-8	0.807	latent/mofa_nrf2_sensitivities.tsv	difference_sd
-pur1hi	0.963107966856	1e-8	0.963	latent/mofa_nrf2_sensitivities.tsv	hi
-pur1lo	0.6516409551739	1e-8	0.652	latent/mofa_nrf2_sensitivities.tsv	lo
-randomap	0.330159576451	1e-8	0.330	benchmark/summary.tsv	random_ap
-raw1	0.948461821321	1e-8	0.948	latent/mofa_nrf2_sensitivities.tsv	difference_sd
-raw1hi	1.122664139698	1e-8	1.123	latent/mofa_nrf2_sensitivities.tsv	hi
-raw1lo	0.7742595029438	1e-8	0.774	latent/mofa_nrf2_sensitivities.tsv	lo
-raw2	-0.7196807226437	1e-8	-0.720	latent/mofa_nrf2_sensitivities.tsv	difference_sd
-raw2hi	-0.5362934381101	1e-8	-0.536	latent/mofa_nrf2_sensitivities.tsv	hi
-raw2lo	-0.9030680071773	1e-8	-0.903	latent/mofa_nrf2_sensitivities.tsv	lo
-raw5	-0.1020840880866	1e-8	-0.102	latent/mofa_nrf2_sensitivities.tsv	difference_sd
-raw5hi	0.08974585581339	1e-8	0.090	latent/mofa_nrf2_sensitivities.tsv	hi
-raw5lo	-0.2939140319865	1e-8	-0.294	latent/mofa_nrf2_sensitivities.tsv	lo
-raw6	-0.6973793792754	1e-8	-0.697	latent/mofa_nrf2_sensitivities.tsv	difference_sd
-raw6hi	-0.5296130808714	1e-8	-0.530	latent/mofa_nrf2_sensitivities.tsv	hi
-raw6lo	-0.8651456776794	1e-8	-0.865	latent/mofa_nrf2_sensitivities.tsv	lo
-rawthree	341	0	341	cohort/overlap.tsv	raw
-reclass	37	0	37	cohort/centroid_summary.tsv	changed_benchmark
-recover1	9	0	9	latent/mofa_stability.tsv	recovered
-recover13	9	0	9	latent/mofa_stability.tsv	recovered
-recover2	9	0	9	latent/mofa_stability.tsv	recovered
-recover3	6	0	6	latent/mofa_stability.tsv	recovered
-recover4	8	0	8	latent/mofa_stability.tsv	recovered
-recover5	9	0	9	latent/mofa_stability.tsv	recovered
-recover6	5	0	5	latent/mofa_stability.tsv	recovered
-recover7	0	0	0	latent/mofa_stability.tsv	recovered
-ref	176	0	176	cohort/centroid_summary.tsv	reference_n
-refagree	159	0	159	cohort/centroid_summary.tsv	agreement_with_reference
-refpred	49	0	49	cohort/centroid_summary.tsv	reference_in_benchmark
-reftargets	13	0	13	cohort/centroid_summary.tsv	target_genes
-repeatdiff	0.01038317347485	1e-8	0.010	benchmark/contrasts.tsv	difference
-repeatdiffhi	0.03738608306765	1e-8	0.037	benchmark/contrasts.tsv	hi
-repeatdifflo	-0.01661973611794	1e-8	-0.017	benchmark/contrasts.tsv	lo
-repeatdiffn	25	0	25	benchmark/contrasts.tsv	n
-repeatdiffp	0.4351983570734	1e-8	0.435	benchmark/contrasts.tsv	p
-repeatdiffwins	18	0	18	benchmark/contrasts.tsv	wins
-riskfive	82	0	82	endpoints/endpoint_summary.tsv	at_risk_5y
-rna	494	0	494	cohort/flow.tsv	n
-rnadown	3537	0	3537	de_s18/summary.tsv	down
-rnaenap	0.8138206511966	1e-8	0.814	benchmark/summary.tsv	AP
-rnaenauc	0.9131389064706	1e-8	0.913	benchmark/summary.tsv	AUROC
-rnaprior	4.066737906444	1e-8	4.07	de_s18/summary.tsv	df_prior
-rnaq	13989	0	13989	de_s18/summary.tsv	q05
-rnarepeatap	0.8126158420259	1e-8	0.813	benchmark/summary.tsv	AP
-rnarepeatauc	0.9119294999757	1e-8	0.912	benchmark/summary.tsv	AUROC
-rnatested	18072	0	18072	de_s18/summary.tsv	genes
-rnaup	2564	0	2564	de_s18/summary.tsv	up
-rtwoM	44.8865753622	1e-8	44.9	latent/mofa_variance.tsv	total_pct
-rtwoR	44.08574749801	1e-8	44.1	latent/mofa_variance.tsv	total_pct
-rtwoU	31.53812686262	1e-8	31.5	latent/mofa_variance.tsv	total_pct
-sauc	0.9017397645588	1e-8	0.902	nrf2_target_score_stats.tsv	AUROC
-sauchi	0.9315793311803	1e-8	0.932	nrf2_target_score_stats.tsv	auc_hi
-sauclo	0.8695259922909	1e-8	0.870	nrf2_target_score_stats.tsv	auc_lo
-scoreap	0.8105526657711	1e-8	0.811	benchmark/summary.tsv	AP
-scoreauc	0.9143531817518	1e-8	0.914	benchmark/summary.tsv	AUROC
-scoregap	1.574801855086	1e-8	1.575	nrf2_target_score_stats.tsv	median_diff
-scorehi	1.65913889421	1e-8	1.659	nrf2_target_score_stats.tsv	diff_hi
-scorelo	1.452626794042	1e-8	1.453	nrf2_target_score_stats.tsv	diff_lo
-scoresd	0.8268703972843	1e-8	0.827	nrf2_target_score_stats.tsv	score_sd
-sdratio	2.104136013979	1e-8	2.10	latent/mofa_missing_views.tsv	sd_ratio_missing_over_complete
-seahi	8.683446956075	1e-8	8.68	omics/methylation_context.tsv	hi
-sealo	6.405272424598	1e-8	6.41	omics/methylation_context.tsv	lo
-sealoss	618	0	618	omics/methylation_context.tsv	n_dmp
-seaor	7.457871233683	1e-8	7.46	omics/methylation_context.tsv	OR
-seas	1170	0	1170	omics/methylation_context.tsv	n_tested
-secretory	120	0	120	cohort/characteristics.tsv	secretory
-seed	4	0	4	latent/mofa_variance.tsv	seed
-sfthi	-9.072799975002	1e-8	-9.07	cohort/markers.tsv	ci_high
-sftlo	-11.69724391878	1e-8	-11.70	cohort/markers.tsv	ci_low
-sftmax	-10.23069324174	1e-8	-10.23	cohort/markers.tsv	loo_mean_max
-sftmin	-10.58470569198	1e-8	-10.58	cohort/markers.tsv	loo_mean_min
-sftpc	-10.38502194689	1e-8	-10.39	cohort/markers.tsv	mean_delta
-singleap	0.7496892139708	1e-8	0.750	benchmark/summary.tsv	AP
-singleauc	0.8463596085496	1e-8	0.846	benchmark/summary.tsv	AUROC
-sites	35	0	35	cohort/characteristics.tsv	sites
-smokingNA	11	0	11	cohort/characteristics.tsv	smoking_missing
-soxhits	127	0	127	v113/subtype_tracks.tsv	Classical_events
-soxn	194	0	194	v113/subtype_tracks.tsv	Classical_n
-soxpct	65.46391752577	1e-8	65.5	v113/subtype_tracks.tsv	Classical
-strictap	0.5904089346556	1e-8	0.590	benchmark/summary.tsv	AP
-strictauc	0.824868299333	1e-8	0.825	benchmark/summary.tsv	AUROC
-sub1	-0.05745452871063	1e-8	-0.057	latent/mofa_nrf2_sensitivities.tsv	difference_sd
-sub1hi	0.1046125487321	1e-8	0.105	latent/mofa_nrf2_sensitivities.tsv	hi
-sub1lo	-0.2195216061533	1e-8	-0.220	latent/mofa_nrf2_sensitivities.tsv	lo
-subtypeap	0.5761827892562	1e-8	0.576	benchmark/summary.tsv	AP
-subtypeauc	0.8247295389259	1e-8	0.825	benchmark/summary.tsv	AUROC
-target_q	2	0	2	omics/mirna_target_control.tsv	q
-target_q_perm_all	32	0	32	omics/mirna_target_control.tsv	q_perm_all
-target_q_perm_subtype	28	0	28	omics/mirna_target_control.tsv	q_perm_subtype
-targetor	37	0	37	omics/mirna_target_control.tsv	OR
-targets200b	528	0	528	omics/mirna_target_control.tsv	n_targets_expressed
-targets429	444	0	444	omics/mirna_target_control.tsv	n_targets_expressed
-three_view	339	0	339	cohort/flow.tsv	n
-three_view_unlabelled	10	0	10	cohort/flow.tsv	n
-ties	64	0	64	benchmark/summary.tsv	tied_pairs
-unavailable	84	0	84	gsea/families.tsv	unavailable
-union	501	0	501	cohort/flow.tsv	n
-wrong	118	0	118	benchmark/summary.tsv	extreme_wrong
+key	expected	tolerance	printed	source	field	selector
+DSSboth	0.06276349980904	1e-8	0.063	endpoints/cox_models.tsv	q_secondary_26	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""endpoint"":""DSS"",""model"":""factor"",""predictor"":""F7"",""term"":""score""}}"
+DSSevents	84	0	84	endpoints/cox_models.tsv	events	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""endpoint"":""DSS"",""model"":""factor"",""predictor"":""F7"",""term"":""score""}}"
+DSShi	0.9037875125717	1e-8	0.90	endpoints/cox_models.tsv	hi	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":2,""where"":{""endpoint"":""DSS"",""model"":""factor"",""predictor"":""F7"",""term"":""score""}}"
+DSShr	0.7173737111308	1e-8	0.72	endpoints/cox_models.tsv	HR	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":2,""where"":{""endpoint"":""DSS"",""model"":""factor"",""predictor"":""F7"",""term"":""score""}}"
+DSSlo	0.5694093293647	1e-8	0.57	endpoints/cox_models.tsv	lo	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":2,""where"":{""endpoint"":""DSS"",""model"":""factor"",""predictor"":""F7"",""term"":""score""}}"
+DSSn	428	0	428	endpoints/cox_models.tsv	n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""endpoint"":""DSS"",""model"":""factor"",""predictor"":""F7"",""term"":""score""}}"
+DSSq	0.06276349980904	1e-8	0.063	endpoints/cox_models.tsv	fdr_factors	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""endpoint"":""DSS"",""model"":""factor"",""predictor"":""F7"",""term"":""score""}}"
+GOBPminus	916	0	916	gsea/families.tsv	negative	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""collection"":""GOBP"",""ranking"":""tumour_vs_normal""}}"
+GOBPn	3886	0	3886	gsea/families.tsv	eligible	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""collection"":""GOBP"",""ranking"":""tumour_vs_normal""}}"
+GOBPplus	451	0	451	gsea/families.tsv	positive	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""collection"":""GOBP"",""ranking"":""tumour_vs_normal""}}"
+GOBPsig	1367	0	1367	gsea/families.tsv	significant	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""collection"":""GOBP"",""ranking"":""tumour_vs_normal""}}"
+KEGGminus	37	0	37	gsea/families.tsv	negative	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""collection"":""KEGG"",""ranking"":""tumour_vs_normal""}}"
+KEGGn	174	0	174	gsea/families.tsv	eligible	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""collection"":""KEGG"",""ranking"":""tumour_vs_normal""}}"
+KEGGplus	23	0	23	gsea/families.tsv	positive	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""collection"":""KEGG"",""ranking"":""tumour_vs_normal""}}"
+KEGGsig	60	0	60	gsea/families.tsv	significant	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""collection"":""KEGG"",""ranking"":""tumour_vs_normal""}}"
+PFIboth	0.06276349980904	1e-8	0.063	endpoints/cox_models.tsv	q_secondary_26	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""endpoint"":""PFI"",""model"":""factor"",""predictor"":""F7"",""term"":""score""}}"
+PFIevents	141	0	141	endpoints/cox_models.tsv	events	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""endpoint"":""PFI"",""model"":""factor"",""predictor"":""F7"",""term"":""score""}}"
+PFIhi	0.9168989372598	1e-8	0.92	endpoints/cox_models.tsv	hi	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":2,""where"":{""endpoint"":""PFI"",""model"":""factor"",""predictor"":""F7"",""term"":""score""}}"
+PFIhr	0.7709039541551	1e-8	0.77	endpoints/cox_models.tsv	HR	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":2,""where"":{""endpoint"":""PFI"",""model"":""factor"",""predictor"":""F7"",""term"":""score""}}"
+PFIlo	0.6481553008536	1e-8	0.65	endpoints/cox_models.tsv	lo	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":2,""where"":{""endpoint"":""PFI"",""model"":""factor"",""predictor"":""F7"",""term"":""score""}}"
+PFIn	479	0	479	endpoints/cox_models.tsv	n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""endpoint"":""PFI"",""model"":""factor"",""predictor"":""F7"",""term"":""score""}}"
+PFIq	0.04261080830542	1e-8	0.043	endpoints/cox_models.tsv	fdr_factors	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""endpoint"":""PFI"",""model"":""factor"",""predictor"":""F7"",""term"":""score""}}"
+absolute	322	0	322	cohort/characteristics.tsv	absolute	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""group"":""eligible""}}"
+adj1	0.007582296545216	1e-8	0.008	latent/mofa_nrf2_sensitivities.tsv	difference_sd	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""factor"":""Factor1"",""model"":""subtype_estimate""}}"
+adj1hi	0.1594206718916	1e-8	0.159	latent/mofa_nrf2_sensitivities.tsv	hi	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""factor"":""Factor1"",""model"":""subtype_estimate""}}"
+adj1lo	-0.1442560788012	1e-8	-0.144	latent/mofa_nrf2_sensitivities.tsv	lo	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""factor"":""Factor1"",""model"":""subtype_estimate""}}"
+adj2	-0.5784631239583	1e-8	-0.578	latent/mofa_nrf2_sensitivities.tsv	difference_sd	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""factor"":""Factor2"",""model"":""subtype_estimate""}}"
+adj2hi	-0.3485363989166	1e-8	-0.349	latent/mofa_nrf2_sensitivities.tsv	hi	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""factor"":""Factor2"",""model"":""subtype_estimate""}}"
+adj2lo	-0.8083898489999	1e-8	-0.808	latent/mofa_nrf2_sensitivities.tsv	lo	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""factor"":""Factor2"",""model"":""subtype_estimate""}}"
+adj5	-0.2488736941082	1e-8	-0.249	latent/mofa_nrf2_sensitivities.tsv	difference_sd	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""factor"":""Factor5"",""model"":""subtype_estimate""}}"
+adj5hi	-0.07953834588401	1e-8	-0.080	latent/mofa_nrf2_sensitivities.tsv	hi	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""factor"":""Factor5"",""model"":""subtype_estimate""}}"
+adj5lo	-0.4182090423323	1e-8	-0.418	latent/mofa_nrf2_sensitivities.tsv	lo	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""factor"":""Factor5"",""model"":""subtype_estimate""}}"
+adj6	-0.5584430907926	1e-8	-0.558	latent/mofa_nrf2_sensitivities.tsv	difference_sd	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""factor"":""Factor6"",""model"":""subtype_estimate""}}"
+adj6hi	-0.3283865286536	1e-8	-0.328	latent/mofa_nrf2_sensitivities.tsv	hi	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""factor"":""Factor6"",""model"":""subtype_estimate""}}"
+adj6lo	-0.7884996529316	1e-8	-0.788	latent/mofa_nrf2_sensitivities.tsv	lo	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""factor"":""Factor6"",""model"":""subtype_estimate""}}"
+age	68	0	68	cohort/characteristics.tsv	age_median	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""group"":""eligible""}}"
+allpairs	39666	0	39666	omics/mirna_target_all.tsv	gene	"{""matched_rows"":39666,""multiplier"":1,""operation"":""count"",""places"":0,""where"":{}}"
+allpairsgenes	9011	0	9011	omics/mirna_target_all.tsv	gene	"{""matched_rows"":39666,""multiplier"":1,""operation"":""nunique"",""places"":0,""where"":{}}"
+allpairsmir	117	0	117	omics/mirna_target_all.tsv	mirna	"{""matched_rows"":39666,""multiplier"":1,""operation"":""nunique"",""places"":0,""where"":{}}"
+basal	123	0	123	cohort/characteristics.tsv	basal	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""group"":""eligible""}}"
+batchhits	29	0	29	batch/axis_tests.tsv	q	"{""matched_rows"":65,""multiplier"":1,""operation"":""below_05"",""places"":0,""where"":{""adjustment"":""residual""}}"
+batchsize	65	0	65	batch/axis_tests.tsv	q	"{""matched_rows"":65,""multiplier"":1,""operation"":""count"",""places"":0,""where"":{""adjustment"":""residual""}}"
+bodies	1395	0	1395	omics/cis_summary.tsv	pairs	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""region"":""body"",""sample"":""primary""}}"
+bodyrho	0.08855540482056	1e-8	0.089	omics/cis_summary.tsv	median	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""region"":""body"",""sample"":""primary""}}"
+both_missing	15	0	15	cohort/flow.tsv	n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""both_missing""}}"
+candidates	642	0	642	omics/mirna_target_pairs.tsv	gene	"{""matched_rows"":642,""multiplier"":1,""operation"":""count"",""places"":0,""where"":{}}"
+candidatesgenes	358	0	358	omics/mirna_target_pairs.tsv	gene	"{""matched_rows"":642,""multiplier"":1,""operation"":""nunique"",""places"":0,""where"":{}}"
+candidatesmir	58	0	58	omics/mirna_target_pairs.tsv	mirna	"{""matched_rows"":642,""multiplier"":1,""operation"":""nunique"",""places"":0,""where"":{}}"
+carriers0	72	0	72	cohort/nfe2l2_positions.tsv	patients	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""cohort"":""dna"",""protein_start"":""all""}}"
+carriers1	67	0	67	cohort/nfe2l2_positions.tsv	patients	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""cohort"":""dna"",""protein_start"":""1-97""}}"
+carriers2	63	0	63	cohort/nfe2l2_positions.tsv	patients	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""cohort"":""dna"",""protein_start"":""24-34 or 75-82""}}"
+carriers3	40	0	40	cohort/nfe2l2_positions.tsv	patients	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""cohort"":""dna"",""protein_start"":""DLG or ETGE""}}"
+cisfamily	2883	0	2883	omics/cis_summary.tsv	family	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""region"":""promoter"",""sample"":""primary""}}"
+ciswide	3128	0	3128	omics/cis_summary.tsv	family	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""region"":""promoter"",""sample"":""unfiltered""}}"
+classauc	0.7685668862139	1e-8	0.769	nrf2_target_score_stats.tsv	AUROC	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""subtype"":""Classical""}}"
+classical	199	0	199	cohort/characteristics.tsv	classical	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""group"":""eligible""}}"
+classneg	74	0	74	nrf2_target_score_stats.tsv	n_reference	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""subtype"":""Classical""}}"
+classpos	119	0	119	nrf2_target_score_stats.tsv	n_altered	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""subtype"":""Classical""}}"
+cna	479	0	479	cohort/flow.tsv	n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""cna""}}"
+cna_only	3	0	3	cohort/flow.tsv	n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""cna_only""}}"
+comparisons	22230	0	22230	benchmark/summary.tsv	pairs	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""model"":""MOGONET (3 views)""}}"
+cpgq	4318	0	4318	omics/dmp_summary.tsv	q05	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{}}"
+cpgtested	4564	0	4564	omics/dmp_summary.tsv	tested	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{}}"
+diff	0.00899264813282	1e-8	0.009	benchmark/contrasts.tsv	difference	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""metric"":""AUROC"",""model"":""Elastic net (3 views)"",""reference"":""Elastic net (RNA)""}}"
+diffhi	0.03435866382259	1e-8	0.034	benchmark/contrasts.tsv	hi	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""metric"":""AUROC"",""model"":""Elastic net (3 views)"",""reference"":""Elastic net (RNA)""}}"
+difflo	-0.01637336755695	1e-8	-0.016	benchmark/contrasts.tsv	lo	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""metric"":""AUROC"",""model"":""Elastic net (3 views)"",""reference"":""Elastic net (RNA)""}}"
+diffn	25	0	25	benchmark/contrasts.tsv	n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""metric"":""AUROC"",""model"":""Elastic net (3 views)"",""reference"":""Elastic net (RNA)""}}"
+diffp	0.4714460106783	1e-8	0.471	benchmark/contrasts.tsv	p	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""metric"":""AUROC"",""model"":""Elastic net (3 views)"",""reference"":""Elastic net (RNA)""}}"
+diffwins	19	0	19	benchmark/contrasts.tsv	wins	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""metric"":""AUROC"",""model"":""Elastic net (3 views)"",""reference"":""Elastic net (RNA)""}}"
+dna	476	0	476	cohort/flow.tsv	n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""dna""}}"
+dna_missing	18	0	18	cohort/flow.tsv	n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""dna_missing""}}"
+dna_neg	331	0	331	cohort/dna_patterns.tsv	n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""CUL3"":0,""KEAP1"":0,""NFE2L2"":0,""cohort"":""dna""}}"
+dna_pos	145	0	145	cohort/flow.tsv	altered	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""dna""}}"
+eligible	494	0	494	cohort/flow.tsv	n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""eligible""}}"
+enap	0.8348252616791	1e-8	0.835	benchmark/summary.tsv	AP	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""model"":""Elastic net (3 views)""}}"
+enauc	0.9221315546034	1e-8	0.922	benchmark/summary.tsv	AUROC	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""model"":""Elastic net (3 views)""}}"
+enbrier	0.1173519706558	1e-8	0.117	benchmark/summary.tsv	Brier	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""model"":""Elastic net (3 views)""}}"
+enpooled	0.9183085919928	1e-8	0.918	benchmark/summary.tsv	pooled_auc	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""model"":""Elastic net (3 views)""}}"
+enrepeatap	0.8348712579413	1e-8	0.835	benchmark/summary.tsv	AP	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""model"":""Elastic net (3 views) seeded""}}"
+enrepeatauc	0.9223126734505	1e-8	0.922	benchmark/summary.tsv	AUROC	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""model"":""Elastic net (3 views) seeded""}}"
+extreme	1061	0	1061	benchmark/summary.tsv	extreme	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""model"":""MOGONET (3 views)""}}"
+featuresM	3371	0	3371	latent/mofa_variance.tsv	n_features	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""design"":""union"",""view"":""methylation""}}"
+featuresR	4000	0	4000	latent/mofa_variance.tsv	n_features	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""design"":""union"",""view"":""mRNA""}}"
+featuresU	324	0	324	latent/mofa_variance.tsv	n_features	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""design"":""union"",""view"":""miRNA""}}"
+flipped	30	0	30	benchmark/summary.tsv	people_changed	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""model"":""MOGONET (3 views)""}}"
+flips	36	0	36	benchmark/summary.tsv	changed	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""model"":""MOGONET (3 views)""}}"
+follow	36.13963039014	1e-8	36.1	endpoints/endpoint_summary.tsv	reverse_km_months	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":1,""where"":{""endpoint"":""OS""}}"
+gains	2658	0	2658	omics/dmp_summary.tsv	gained	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{}}"
+gcnbackground	2227	0	2227	bench_biomarkers/biomarker_overlap.tsv	universe_size	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""method"":""MOGONET"",""reference"":""WikiPathways NRF2 pathway""}}"
+gcnfold	3.259024390244	1e-8	3.26	bench_biomarkers/biomarker_overlap.tsv	fold	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":2,""where"":{""method"":""MOGONET"",""reference"":""WikiPathways NRF2 pathway""}}"
+gcnoverlap	6	0	6	bench_biomarkers/biomarker_overlap.tsv	overlap	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""method"":""MOGONET"",""reference"":""WikiPathways NRF2 pathway""}}"
+gcntop	100	0	100	bench_biomarkers/biomarker_overlap.tsv	n_top	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""method"":""MOGONET"",""reference"":""WikiPathways NRF2 pathway""}}"
+highclass	40	0	40	nrf2_target_score_stats.tsv	high_reference	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""subtype"":""Classical""}}"
+highref	44	0	44	nrf2_target_score_stats.tsv	high_reference	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""subtype"":""All""}}"
+hits200b	57	0	57	omics/mirna_target_control.tsv	anticorrelated_targets	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""mirna"":""hsa-mir-200b""}}"
+hits429	64	0	64	omics/mirna_target_control.tsv	anticorrelated_targets	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""mirna"":""hsa-mir-429""}}"
+hrdna	1.032129187134	1e-8	1.03	endpoints/dna_models.tsv	HR	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":2,""where"":{""endpoint"":""OS"",""model"":""dna_full"",""term"":""dna""}}"
+hrdnahi	1.40414172616	1e-8	1.40	endpoints/dna_models.tsv	hi	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":2,""where"":{""endpoint"":""OS"",""model"":""dna_full"",""term"":""dna""}}"
+hrdnalo	0.7586774462193	1e-8	0.76	endpoints/dna_models.tsv	lo	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":2,""where"":{""endpoint"":""OS"",""model"":""dna_full"",""term"":""dna""}}"
+islandgains	1624	0	1624	omics/methylation_context.tsv	n_dmp	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""category"":""Island"",""direction"":""gained""}}"
+islandhi	4.497058463494	1e-8	4.50	omics/methylation_context.tsv	hi	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":2,""where"":{""category"":""Island"",""direction"":""gained""}}"
+islandlo	3.491991768024	1e-8	3.49	omics/methylation_context.tsv	lo	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":2,""where"":{""category"":""Island"",""direction"":""gained""}}"
+islandor	3.962788303057	1e-8	3.96	omics/methylation_context.tsv	OR	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":2,""where"":{""category"":""Island"",""direction"":""gained""}}"
+islands	2165	0	2165	omics/methylation_context.tsv	n_tested	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""category"":""Island"",""direction"":""gained""}}"
+k	13	0	13	latent/mofa_variance.tsv	active_factors	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""design"":""union"",""view"":""mRNA""}}"
+labelled_incomplete	147	0	147	cohort/flow.tsv	n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""labelled_incomplete""}}"
+labelled_incomplete_pos	50	0	50	cohort/flow.tsv	altered	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""labelled_incomplete""}}"
+losses	1061	0	1061	omics/dmp_summary.tsv	lost	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{}}"
+male	367	0	367	cohort/characteristics.tsv	male	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""group"":""eligible""}}"
+mc3	476	0	476	cohort/flow.tsv	n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""mc3""}}"
+medianOS	55.16221765914	1e-8	55.2	endpoints/endpoint_summary.tsv	median_months	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":1,""where"":{""endpoint"":""OS""}}"
+methylation	368	0	368	cohort/flow.tsv	n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""methylation""}}"
+mgap	0.7401808598109	1e-8	0.740	benchmark/summary.tsv	AP	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""model"":""MOGONET (3 views)""}}"
+mgauc	0.8416471103754	1e-8	0.842	benchmark/summary.tsv	AUROC	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""model"":""MOGONET (3 views)""}}"
+mgbrier	0.1465984401606	1e-8	0.147	benchmark/summary.tsv	Brier	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""model"":""MOGONET (3 views)""}}"
+minos	0.2033844131982	1e-8	0.203	endpoints/cox_models.tsv	fdr_factors	"{""matched_rows"":13,""multiplier"":1,""operation"":""min"",""places"":3,""where"":{""endpoint"":""OS"",""model"":""factor"",""term"":""score""}}"
+mirdown	41	0	41	de_s18/summary.tsv	down	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""screen"":""eligible"",""view"":""miRNA""}}"
+mirna	340	0	340	cohort/flow.tsv	n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""mirna""}}"
+mirprior	5.070168923046	1e-8	5.07	de_s18/summary.tsv	df_prior	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":2,""where"":{""screen"":""eligible"",""view"":""miRNA""}}"
+mirq	304	0	304	de_s18/summary.tsv	q05	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""screen"":""eligible"",""view"":""miRNA""}}"
+mirtested	416	0	416	de_s18/summary.tsv	genes	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""screen"":""eligible"",""view"":""miRNA""}}"
+mirup	92	0	92	de_s18/summary.tsv	up	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""screen"":""eligible"",""view"":""miRNA""}}"
+mut0	75	0	75	cohort/nfe2l2_positions.tsv	records	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""cohort"":""dna"",""protein_start"":""all""}}"
+mut1	70	0	70	cohort/nfe2l2_positions.tsv	records	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""cohort"":""dna"",""protein_start"":""1-97""}}"
+mut2	66	0	66	cohort/nfe2l2_positions.tsv	records	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""cohort"":""dna"",""protein_start"":""24-34 or 75-82""}}"
+mut3	41	0	41	cohort/nfe2l2_positions.tsv	records	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""cohort"":""dna"",""protein_start"":""DLG or ETGE""}}"
+neoadjuvant	7	0	7	cohort/flow.tsv	n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""neoadjuvant""}}"
+netbackground	2227	0	2227	bench_biomarkers/biomarker_overlap.tsv	universe_size	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""method"":""Elastic net"",""reference"":""WikiPathways NRF2 pathway""}}"
+netfold	4.345365853659	1e-8	4.35	bench_biomarkers/biomarker_overlap.tsv	fold	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":2,""where"":{""method"":""Elastic net"",""reference"":""WikiPathways NRF2 pathway""}}"
+netoverlap	8	0	8	bench_biomarkers/biomarker_overlap.tsv	overlap	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""method"":""Elastic net"",""reference"":""WikiPathways NRF2 pathway""}}"
+nettop	100	0	100	bench_biomarkers/biomarker_overlap.tsv	n_top	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""method"":""Elastic net"",""reference"":""WikiPathways NRF2 pathway""}}"
+onlyrna	125	0	125	cohort/overlap.tsv	eligible	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""methylation"":0,""mirna"":0,""rna"":1}}"
+or200b	1.701676849084	1e-8	1.70	omics/mirna_target_control.tsv	OR	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":2,""where"":{""mirna"":""hsa-mir-200b""}}"
+or429	2.095508274232	1e-8	2.10	omics/mirna_target_control.tsv	OR	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":2,""where"":{""mirna"":""hsa-mir-429""}}"
+os	487	0	487	cohort/flow.tsv	n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""os""}}"
+os_clinical	424	0	424	cohort/flow.tsv	n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""os_clinical""}}"
+os_clinical_events	186	0	186	cohort/flow.tsv	events	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""os_clinical""}}"
+os_dna	469	0	469	cohort/flow.tsv	n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""os_dna""}}"
+os_dna_adjusted	460	0	460	cohort/flow.tsv	n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""os_dna_adjusted""}}"
+os_dna_adjusted_events	196	0	196	cohort/flow.tsv	events	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""os_dna_adjusted""}}"
+os_dna_events	198	0	198	cohort/flow.tsv	events	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""os_dna""}}"
+os_events	208	0	208	cohort/flow.tsv	events	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""os""}}"
+os_factors	478	0	478	cohort/flow.tsv	n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""os_factors""}}"
+os_factors_events	206	0	206	cohort/flow.tsv	events	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""os_factors""}}"
+other200b	16974	0	16974	omics/mirna_target_control.tsv	n_other	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""mirna"":""hsa-mir-200b""}}"
+other429	17058	0	17058	omics/mirna_target_control.tsv	n_other	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""mirna"":""hsa-mir-429""}}"
+otherhits200b	1127	0	1127	omics/mirna_target_control.tsv	anticorrelated_other	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""mirna"":""hsa-mir-200b""}}"
+otherhits429	1269	0	1269	omics/mirna_target_control.tsv	anticorrelated_other	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""mirna"":""hsa-mir-429""}}"
+outsideref	127	0	127	cohort/centroid_summary.tsv	reference_n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""model"":""disjoint_minus_genes""}}"
+packsNA	57	0	57	cohort/characteristics.tsv	pack_years_missing	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""group"":""eligible""}}"
+paired_methylation	40	0	40	cohort/flow.tsv	n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""paired_methylation""}}"
+paired_mirna	45	0	45	cohort/flow.tsv	n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""paired_mirna""}}"
+paired_rna	51	0	51	cohort/flow.tsv	n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""paired_rna""}}"
+pathways	10	0	10	latent/progeny_tumour_normal.tsv	q	"{""matched_rows"":14,""multiplier"":1,""operation"":""below_05"",""places"":0,""where"":{}}"
+pfileft	424	0	424	endpoints/deletion_ranges.tsv	q_below_05	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""endpoint"":""PFI"",""predictor"":""F7""}}"
+platen	467	0	467	batch/plate_adjusted.tsv	n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""factor"":""Factor1"",""model"":""fixed""}}"
+plates	22	0	22	batch/plate_adjusted.tsv	plates	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""factor"":""Factor1"",""model"":""fixed""}}"
+prediction	329	0	329	cohort/flow.tsv	n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""prediction""}}"
+prediction_neg	234	0	234	cohort/dna_patterns.tsv	n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""CUL3"":0,""KEAP1"":0,""NFE2L2"":0,""cohort"":""prediction""}}"
+prediction_pos	95	0	95	cohort/flow.tsv	altered	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""prediction""}}"
+preds	1645	0	1645	benchmark/summary.tsv	predictions	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""model"":""MOGONET (3 views)""}}"
+primitive	52	0	52	cohort/characteristics.tsv	primitive	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""group"":""eligible""}}"
+promneg	69.51038575668	1e-8	69.5	omics/cis_summary.tsv	fraction	"{""matched_rows"":1,""multiplier"":100,""operation"":""one"",""places"":1,""where"":{""region"":""promoter"",""sample"":""primary""}}"
+promnegative	937	0	937	omics/cis_summary.tsv	negative	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""region"":""promoter"",""sample"":""primary""}}"
+promoters	1348	0	1348	omics/cis_summary.tsv	pairs	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""region"":""promoter"",""sample"":""primary""}}"
+prompart	-0.1205296148237	1e-8	-0.121	omics/cis_summary.tsv	median	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""region"":""promoter"",""sample"":""partial""}}"
+promrho	-0.1304577400271	1e-8	-0.130	omics/cis_summary.tsv	median	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""region"":""promoter"",""sample"":""primary""}}"
+promsig	720	0	720	omics/cis_summary.tsv	negative_q	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""region"":""promoter"",""sample"":""primary""}}"
+promwide	-0.1335014846484	1e-8	-0.134	omics/cis_summary.tsv	median	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""region"":""promoter"",""sample"":""unfiltered""}}"
+pur1	0.807374461015	1e-8	0.807	latent/mofa_nrf2_sensitivities.tsv	difference_sd	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""factor"":""Factor1"",""model"":""estimate_only""}}"
+pur1hi	0.963107966856	1e-8	0.963	latent/mofa_nrf2_sensitivities.tsv	hi	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""factor"":""Factor1"",""model"":""estimate_only""}}"
+pur1lo	0.6516409551739	1e-8	0.652	latent/mofa_nrf2_sensitivities.tsv	lo	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""factor"":""Factor1"",""model"":""estimate_only""}}"
+randomap	0.330159576451	1e-8	0.330	benchmark/summary.tsv	random_ap	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""model"":""MOGONET (3 views)""}}"
+raw1	0.948461821321	1e-8	0.948	latent/mofa_nrf2_sensitivities.tsv	difference_sd	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""factor"":""Factor1"",""model"":""unadjusted""}}"
+raw1hi	1.122664139698	1e-8	1.123	latent/mofa_nrf2_sensitivities.tsv	hi	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""factor"":""Factor1"",""model"":""unadjusted""}}"
+raw1lo	0.7742595029438	1e-8	0.774	latent/mofa_nrf2_sensitivities.tsv	lo	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""factor"":""Factor1"",""model"":""unadjusted""}}"
+raw2	-0.7196807226437	1e-8	-0.720	latent/mofa_nrf2_sensitivities.tsv	difference_sd	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""factor"":""Factor2"",""model"":""unadjusted""}}"
+raw2hi	-0.5362934381101	1e-8	-0.536	latent/mofa_nrf2_sensitivities.tsv	hi	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""factor"":""Factor2"",""model"":""unadjusted""}}"
+raw2lo	-0.9030680071773	1e-8	-0.903	latent/mofa_nrf2_sensitivities.tsv	lo	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""factor"":""Factor2"",""model"":""unadjusted""}}"
+raw5	-0.1020840880866	1e-8	-0.102	latent/mofa_nrf2_sensitivities.tsv	difference_sd	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""factor"":""Factor5"",""model"":""unadjusted""}}"
+raw5hi	0.08974585581339	1e-8	0.090	latent/mofa_nrf2_sensitivities.tsv	hi	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""factor"":""Factor5"",""model"":""unadjusted""}}"
+raw5lo	-0.2939140319865	1e-8	-0.294	latent/mofa_nrf2_sensitivities.tsv	lo	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""factor"":""Factor5"",""model"":""unadjusted""}}"
+raw6	-0.6973793792754	1e-8	-0.697	latent/mofa_nrf2_sensitivities.tsv	difference_sd	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""factor"":""Factor6"",""model"":""unadjusted""}}"
+raw6hi	-0.5296130808714	1e-8	-0.530	latent/mofa_nrf2_sensitivities.tsv	hi	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""factor"":""Factor6"",""model"":""unadjusted""}}"
+raw6lo	-0.8651456776794	1e-8	-0.865	latent/mofa_nrf2_sensitivities.tsv	lo	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""factor"":""Factor6"",""model"":""unadjusted""}}"
+rawthree	341	0	341	cohort/overlap.tsv	raw	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""methylation"":1,""mirna"":1,""rna"":1}}"
+reclass	37	0	37	cohort/centroid_summary.tsv	changed_benchmark	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""model"":""disjoint_minus_genes""}}"
+recover1	9	0	9	latent/mofa_stability.tsv	recovered	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""factor"":""Factor1""}}"
+recover13	9	0	9	latent/mofa_stability.tsv	recovered	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""factor"":""Factor13""}}"
+recover2	9	0	9	latent/mofa_stability.tsv	recovered	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""factor"":""Factor2""}}"
+recover3	6	0	6	latent/mofa_stability.tsv	recovered	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""factor"":""Factor3""}}"
+recover4	8	0	8	latent/mofa_stability.tsv	recovered	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""factor"":""Factor4""}}"
+recover5	9	0	9	latent/mofa_stability.tsv	recovered	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""factor"":""Factor5""}}"
+recover6	5	0	5	latent/mofa_stability.tsv	recovered	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""factor"":""Factor6""}}"
+recover7	0	0	0	latent/mofa_stability.tsv	recovered	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""factor"":""Factor7""}}"
+ref	176	0	176	cohort/centroid_summary.tsv	reference_n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""model"":""original""}}"
+refagree	159	0	159	cohort/centroid_summary.tsv	agreement_with_reference	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""model"":""original""}}"
+refpred	49	0	49	cohort/centroid_summary.tsv	reference_in_benchmark	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""model"":""original""}}"
+reftargets	13	0	13	cohort/centroid_summary.tsv	target_genes	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""model"":""original""}}"
+repeatdiff	0.01038317347485	1e-8	0.010	benchmark/contrasts.tsv	difference	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""metric"":""AUROC"",""model"":""Elastic net (3 views) seeded"",""reference"":""Elastic net (RNA) seeded""}}"
+repeatdiffhi	0.03738608306765	1e-8	0.037	benchmark/contrasts.tsv	hi	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""metric"":""AUROC"",""model"":""Elastic net (3 views) seeded"",""reference"":""Elastic net (RNA) seeded""}}"
+repeatdifflo	-0.01661973611794	1e-8	-0.017	benchmark/contrasts.tsv	lo	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""metric"":""AUROC"",""model"":""Elastic net (3 views) seeded"",""reference"":""Elastic net (RNA) seeded""}}"
+repeatdiffn	25	0	25	benchmark/contrasts.tsv	n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""metric"":""AUROC"",""model"":""Elastic net (3 views) seeded"",""reference"":""Elastic net (RNA) seeded""}}"
+repeatdiffp	0.4351983570734	1e-8	0.435	benchmark/contrasts.tsv	p	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""metric"":""AUROC"",""model"":""Elastic net (3 views) seeded"",""reference"":""Elastic net (RNA) seeded""}}"
+repeatdiffwins	18	0	18	benchmark/contrasts.tsv	wins	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""metric"":""AUROC"",""model"":""Elastic net (3 views) seeded"",""reference"":""Elastic net (RNA) seeded""}}"
+riskfive	82	0	82	endpoints/endpoint_summary.tsv	at_risk_5y	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""endpoint"":""OS""}}"
+rna	494	0	494	cohort/flow.tsv	n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""rna""}}"
+rnadown	3537	0	3537	de_s18/summary.tsv	down	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""screen"":""eligible"",""view"":""RNA""}}"
+rnaenap	0.8138206511966	1e-8	0.814	benchmark/summary.tsv	AP	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""model"":""Elastic net (RNA)""}}"
+rnaenauc	0.9131389064706	1e-8	0.913	benchmark/summary.tsv	AUROC	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""model"":""Elastic net (RNA)""}}"
+rnaprior	4.066737906444	1e-8	4.07	de_s18/summary.tsv	df_prior	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":2,""where"":{""screen"":""eligible"",""view"":""RNA""}}"
+rnaq	13989	0	13989	de_s18/summary.tsv	q05	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""screen"":""eligible"",""view"":""RNA""}}"
+rnarepeatap	0.8126158420259	1e-8	0.813	benchmark/summary.tsv	AP	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""model"":""Elastic net (RNA) seeded""}}"
+rnarepeatauc	0.9119294999757	1e-8	0.912	benchmark/summary.tsv	AUROC	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""model"":""Elastic net (RNA) seeded""}}"
+rnatested	18072	0	18072	de_s18/summary.tsv	genes	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""screen"":""eligible"",""view"":""RNA""}}"
+rnaup	2564	0	2564	de_s18/summary.tsv	up	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""screen"":""eligible"",""view"":""RNA""}}"
+rtwoM	44.8865753622	1e-8	44.9	latent/mofa_variance.tsv	total_pct	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":1,""where"":{""design"":""union"",""view"":""methylation""}}"
+rtwoR	44.08574749801	1e-8	44.1	latent/mofa_variance.tsv	total_pct	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":1,""where"":{""design"":""union"",""view"":""mRNA""}}"
+rtwoU	31.53812686262	1e-8	31.5	latent/mofa_variance.tsv	total_pct	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":1,""where"":{""design"":""union"",""view"":""miRNA""}}"
+sauc	0.9017397645588	1e-8	0.902	nrf2_target_score_stats.tsv	AUROC	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""subtype"":""All""}}"
+sauchi	0.9315793311803	1e-8	0.932	nrf2_target_score_stats.tsv	auc_hi	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""subtype"":""All""}}"
+sauclo	0.8695259922909	1e-8	0.870	nrf2_target_score_stats.tsv	auc_lo	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""subtype"":""All""}}"
+scoreap	0.8105526657711	1e-8	0.811	benchmark/summary.tsv	AP	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""model"":""Target score (19 genes)""}}"
+scoreauc	0.9143531817518	1e-8	0.914	benchmark/summary.tsv	AUROC	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""model"":""Target score (19 genes)""}}"
+scoregap	1.574801855086	1e-8	1.575	nrf2_target_score_stats.tsv	median_diff	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""subtype"":""All""}}"
+scorehi	1.65913889421	1e-8	1.659	nrf2_target_score_stats.tsv	diff_hi	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""subtype"":""All""}}"
+scorelo	1.452626794042	1e-8	1.453	nrf2_target_score_stats.tsv	diff_lo	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""subtype"":""All""}}"
+scoresd	0.8268703972843	1e-8	0.827	nrf2_target_score_stats.tsv	score_sd	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""subtype"":""All""}}"
+sdratio	2.104136013979	1e-8	2.10	latent/mofa_missing_views.tsv	sd_ratio_missing_over_complete	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":2,""where"":{""factor"":""Factor3""}}"
+seahi	8.683446956075	1e-8	8.68	omics/methylation_context.tsv	hi	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":2,""where"":{""category"":""OpenSea"",""direction"":""lost""}}"
+sealo	6.405272424598	1e-8	6.41	omics/methylation_context.tsv	lo	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":2,""where"":{""category"":""OpenSea"",""direction"":""lost""}}"
+sealoss	618	0	618	omics/methylation_context.tsv	n_dmp	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""category"":""OpenSea"",""direction"":""lost""}}"
+seaor	7.457871233683	1e-8	7.46	omics/methylation_context.tsv	OR	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":2,""where"":{""category"":""OpenSea"",""direction"":""lost""}}"
+seas	1170	0	1170	omics/methylation_context.tsv	n_tested	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""category"":""OpenSea"",""direction"":""lost""}}"
+secretory	120	0	120	cohort/characteristics.tsv	secretory	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""group"":""eligible""}}"
+seed	4	0	4	latent/mofa_variance.tsv	seed	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""design"":""union"",""view"":""mRNA""}}"
+sfthi	-9.072799975002	1e-8	-9.07	cohort/markers.tsv	ci_high	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":2,""where"":{""gene"":""SFTPC""}}"
+sftlo	-11.69724391878	1e-8	-11.70	cohort/markers.tsv	ci_low	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":2,""where"":{""gene"":""SFTPC""}}"
+sftmax	-10.23069324174	1e-8	-10.23	cohort/markers.tsv	loo_mean_max	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":2,""where"":{""gene"":""SFTPC""}}"
+sftmin	-10.58470569198	1e-8	-10.58	cohort/markers.tsv	loo_mean_min	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":2,""where"":{""gene"":""SFTPC""}}"
+sftpc	-10.38502194689	1e-8	-10.39	cohort/markers.tsv	mean_delta	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":2,""where"":{""gene"":""SFTPC""}}"
+singleap	0.7496892139708	1e-8	0.750	benchmark/summary.tsv	AP	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""model"":""MOGONET (3 views) single""}}"
+singleauc	0.8463596085496	1e-8	0.846	benchmark/summary.tsv	AUROC	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""model"":""MOGONET (3 views) single""}}"
+sites	35	0	35	cohort/characteristics.tsv	sites	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""group"":""eligible""}}"
+smokingNA	11	0	11	cohort/characteristics.tsv	smoking_missing	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""group"":""eligible""}}"
+soxhits	127	0	127	v113/subtype_tracks.tsv	Classical_events	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""SOX2_amp""}}"
+soxn	194	0	194	v113/subtype_tracks.tsv	Classical_n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""SOX2_amp""}}"
+soxpct	65.46391752577	1e-8	65.5	v113/subtype_tracks.tsv	Classical	"{""matched_rows"":1,""multiplier"":100,""operation"":""one"",""places"":1,""where"":{""key"":""SOX2_amp""}}"
+strictap	0.5904089346556	1e-8	0.590	benchmark/summary.tsv	AP	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""model"":""Subtype disjoint_minus_genes""}}"
+strictauc	0.824868299333	1e-8	0.825	benchmark/summary.tsv	AUROC	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""model"":""Subtype disjoint_minus_genes""}}"
+sub1	-0.05745452871063	1e-8	-0.057	latent/mofa_nrf2_sensitivities.tsv	difference_sd	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""factor"":""Factor1"",""model"":""subtype_only""}}"
+sub1hi	0.1046125487321	1e-8	0.105	latent/mofa_nrf2_sensitivities.tsv	hi	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""factor"":""Factor1"",""model"":""subtype_only""}}"
+sub1lo	-0.2195216061533	1e-8	-0.220	latent/mofa_nrf2_sensitivities.tsv	lo	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""factor"":""Factor1"",""model"":""subtype_only""}}"
+subtypeap	0.5761827892562	1e-8	0.576	benchmark/summary.tsv	AP	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""model"":""Subtype only""}}"
+subtypeauc	0.8247295389259	1e-8	0.825	benchmark/summary.tsv	AUROC	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":3,""where"":{""model"":""Subtype only""}}"
+target_q	2	0	2	omics/mirna_target_control.tsv	q	"{""matched_rows"":117,""multiplier"":1,""operation"":""below_05"",""places"":0,""where"":{}}"
+target_q_perm_all	32	0	32	omics/mirna_target_control.tsv	q_perm_all	"{""matched_rows"":117,""multiplier"":1,""operation"":""below_05"",""places"":0,""where"":{}}"
+target_q_perm_subtype	28	0	28	omics/mirna_target_control.tsv	q_perm_subtype	"{""matched_rows"":117,""multiplier"":1,""operation"":""below_05"",""places"":0,""where"":{}}"
+targetor	37	0	37	omics/mirna_target_control.tsv	OR	"{""matched_rows"":117,""multiplier"":1,""operation"":""above_one"",""places"":0,""where"":{}}"
+targets200b	528	0	528	omics/mirna_target_control.tsv	n_targets_expressed	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""mirna"":""hsa-mir-200b""}}"
+targets429	444	0	444	omics/mirna_target_control.tsv	n_targets_expressed	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""mirna"":""hsa-mir-429""}}"
+three_view	339	0	339	cohort/flow.tsv	n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""three_view""}}"
+three_view_unlabelled	10	0	10	cohort/flow.tsv	n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""three_view_unlabelled""}}"
+ties	64	0	64	benchmark/summary.tsv	tied_pairs	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""model"":""MOGONET (3 views)""}}"
+unavailable	84	0	84	gsea/families.tsv	unavailable	"{""matched_rows"":28,""multiplier"":1,""operation"":""sum"",""places"":0,""where"":{}}"
+union	501	0	501	cohort/flow.tsv	n	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""key"":""union""}}"
+wrong	118	0	118	benchmark/summary.tsv	extreme_wrong	"{""matched_rows"":1,""multiplier"":1,""operation"":""one"",""places"":0,""where"":{""model"":""MOGONET (3 views)""}}"

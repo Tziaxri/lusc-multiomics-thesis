@@ -21,7 +21,9 @@ LABELS = {
 def fmt(x, digits=2):
     if pd.isna(x):
         return r"\textemdash"
-    return f"${x:.{digits}f}$"
+    # Rounding a small negative contrast to zero should not imply a direction.
+    rounded = f"{x:.{digits}f}"
+    return "$" + (rounded.lstrip("-") if float(rounded) == 0 else rounded) + "$"
 
 
 def prob(p):
