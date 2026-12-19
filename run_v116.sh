@@ -138,6 +138,7 @@ if [ "$mode" != analysis ]; then
   export LUSC_V116_ENDPOINTS="$OUT/endpoints" LUSC_V116_CDR="$CDR" LUSC_V116_LABELS="$L"
   "$PY" -m pytest -ra -q tests
   "$RS" tests/test_progeny.R --package
+  "$RS" tests/test_v116_covariates.R "$V" "$OUT"
   "$RS" tests/test_v116_survival.R
   "$RS" tests/test_v116_strata.R "$OUT"
   "$RS" tests/test_v116_cis.R "$LUNG" "$OUT"

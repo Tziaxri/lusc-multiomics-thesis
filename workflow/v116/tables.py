@@ -202,6 +202,15 @@ def latent(book):
         rows.append([k.replace("_", " "), int(a.n), int(a.groups), int((v.q < .05).sum()), short(a.factor),
                      fmt(a.eta2, 3), fmt(a.null_mean, 3), prob(a.q)])
     book.add("batches", r"Grouping|$n$|Groups|Hits|Largest|$\eta^2$|Null|$q$", rows)
+    d = book.read("mofa_covariates").set_index(["factor", "covariate"])
+    rows = []
+    for i in range(1, 14):
+        values = [f"F{i}"]
+        for name in ("Age", "Stage", "Pack-years", "Sex (male vs female)"):
+            r = d.loc[(f"Factor{i}", name)]
+            values.extend((fmt(r.effect, 3), prob(r.q)))
+        rows.append(values)
+    book.add("clinical-factors", "Factor|Age|$q$|Stage|$q$|Pack-years|$q$|Sex|$q$", rows)
     d = book.read("endpoints/endpoint_flow")
     c = book.read("endpoints/cox_models")
     c = c.loc[(c.model == "factor") & (c.predictor == "F1") & (c.term == "score")].set_index("endpoint")
