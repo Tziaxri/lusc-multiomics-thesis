@@ -165,7 +165,7 @@ def cohort(book):
     p.label(76, 36, f"{n.dna_missing} lack one or both DNA assays", 7.9, GREY)
     p.head(1, 46, "b", "Exact intersections among eligible patients")
     for x, text in zip([9, 24, 39, 114, 131.5, 147],
-                       ["RNA", "CpG", "miRNA", "Eligible", "DNA", "Altered"]):
+                       ["RNA", "CpG", "miRNA", "Eligible", "Labelled", "Altered"]):
         p.label(x, 54, text, 7.8, INK, True, "center")
     p.label(51, 54, "Patients", 7.7, GREY)
     for i, row in enumerate(d.itertuples()):
@@ -175,20 +175,30 @@ def cohort(book):
         p.line(xs[0], y, max(x for x, v in zip(xs, vals) if v), y, INK, 1.3)
         for x, v in zip(xs, vals):
             p.dot(x, y, INK if v else "white", 1.25, ec=INK if v else LINE, lw=.85, zorder=3)
-        p.rect(51, y-2, 51*row.eligible/d.eligible.max(), 4, "#d3dfe6")
-        p.rect(51, y-2, 51*row.dna/d.eligible.max(), 4, TEAL)
-        p.rect(51, y-2, 51*row.altered/d.eligible.max(), 4, RED)
-        for x, num, c in zip([114, 131.5, 147], [row.eligible, row.dna, row.altered], [INK, TEAL, RED]):
+        x = 51
+        for count, colour in [(row.altered, RED), (row.dna-row.altered, TEAL),
+                              (row.eligible-row.dna, "#c2cfda")]:
+            if count < 0:
+                raise ValueError("Invalid nested DNA counts")
+            width = 51*count/d.eligible.max()
+            if count:
+                p.rect(x, y-2, width, 4, colour)
+            x += width
+        for x, num, c in zip([114, 131.5, 147], [row.eligible, row.dna, row.altered], [INK, INK, RED]):
             p.label(x, y, str(num), 8.5, c, True, "center")
     p.line(1, 88, 154, 88)
     p.keyline(3, 93, "Assay present", INK)
-    p.keyline(35, 93, "Both DNA assays", TEAL, "s")
-    p.keyline(70, 93, "Qualifying event", RED, "s")
+    p.keyline(40, 93, "DNA altered", RED, "s")
+    p.keyline(75, 93, "DNA reference", TEAL, "s")
+    p.keyline(114, 93, "Unlabelled", "#c2cfda", "s")
     p.label(1, 100.5, f"Three views and DNA calls identify the {n.prediction} benchmark patients in the first row.", 8.4, INK, True)
     p.label(1, 106, f"{n.three_view_unlabelled} complete cases lack a label and {n.labelled_incomplete} labelled cases lack a view.", 8.1, GREY)
     p.save("Cohort flow and molecular overlap",
            f"After {n.neoadjuvant} exclusions, {n.eligible} tumours remain. Of {n.three_view} with all molecular views, "
-           f"{n.prediction} have a DNA label and {int(f.altered.prediction)} qualify as altered.", d[["eligible", "dna", "altered"]].to_dict("list"))
+           f"{n.prediction} have a DNA label and {int(f.altered.prediction)} qualify as altered. "
+           "Each bar partitions patients by altered, reference and unknown status.",
+           d.assign(reference=d.dna-d.altered, unlabelled=d.eligible-d.dna)[
+               ["eligible", "dna", "altered", "reference", "unlabelled"]].to_dict("list"))
 
 
 def workflow(book):
@@ -306,7 +316,7 @@ def validation_design(book):
     p.label(2, 69, "Concatenate the selected features.", 8.0)
     p.label(2, 75, "Tune penalty and mixing by AUROC.", 8.0)
     p.label(2, 81, "Repeat with RNA alone.", 8.0, BLUE, True)
-    p.label(77, 69, "Combine view logits through class products.", 8.0)
+    p.label(77, 69, "Multiply sigmoid-transformed logits.", 8.0)
     p.label(77, 75, "Tune graph density by balanced accuracy.", 8.0)
     p.label(77, 81, "Also score each test patient alone.", 8.0, TEAL, True)
     p.line(1, 86, 154, 86)

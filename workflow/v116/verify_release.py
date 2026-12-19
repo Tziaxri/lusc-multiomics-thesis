@@ -101,6 +101,13 @@ def verify(base):
         for file, digest in rec["inputs"].items():
             require(release["inputs_sha256"][file] == digest, key+" input "+file)
     val = {k: v["value"] for k, v in metrics.items()}
+    c = plots["cohort"]["checks"]
+    counts = pd.read_table(base / "cohort/overlap.tsv").query("eligible > 0").sort_values("eligible", ascending=False)
+    require(c["eligible"] == counts.eligible.tolist() and c["dna"] == counts.dna.tolist()
+            and c["altered"] == counts.altered.tolist()
+            and c.get("reference") == (counts.dna - counts.altered).tolist()
+            and c.get("unlabelled") == (counts.eligible - counts.dna).tolist(),
+            "Cohort bars must partition labelled patients and missing DNA status")
     require(abs(100*plots["subtypes"]["checks"]["SOX2_classical"]-val["soxpct"]) < 1e-10, "SOX2 plot")
     np.testing.assert_allclose(plots["comparisons"]["checks"]["Three-view EN"],
                                [val["diff"], val["difflo"], val["diffhi"]], rtol=0, atol=1e-12)
