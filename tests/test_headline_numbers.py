@@ -1,6 +1,8 @@
-"""Every number in thesis v11.5 is recomputed from the pipeline outputs and checked against
-config/canonical_numbers.tsv (reviewed expected values) and, for the 58 Phase-1 headline claims, against the value
-printed in thesis v11.4. Run after run_v12.sh (LUSC_RESULTS overrides the results directory)."""
+"""Historical metric compatibility against v7 and its v11.4 traceability fields.
+
+These checks cover the registered expectations, not every number in the manuscript.
+LUSC_RESULTS selects the historical results and LUSC_VERIFICATION the rebuilt inputs.
+"""
 import os, re, json, math, pathlib, sys
 import pandas as pd, pytest
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -21,7 +23,8 @@ def _lung():
             if m: return m.group(1).strip().strip('"')
     return None
 LUNG = _lung() if _lung() and os.path.isdir(_lung()) else None
-OBS = collect(RES, ROOT / "build/verification", ROOT / "data/frozen/project/tcga_nrf2_scores_cnv.tsv", LUNG).set_index("macro")
+VERIFICATION = pathlib.Path(os.environ.get("LUSC_VERIFICATION", ROOT / "build/verification"))
+OBS = collect(RES, VERIFICATION, ROOT / "data/frozen/project/tcga_nrf2_scores_cnv.tsv", LUNG).set_index("macro")
 DEN = pd.read_csv(RES / "00_cohort/denominators.tsv", sep="\t", index_col=0)["n"]
 
 def observed(macro):

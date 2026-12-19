@@ -1,3 +1,4 @@
+# Historical v7 replay only. For new analyses use workflow/v116/survival.R for matched diagnostics.
 """Stage 42 (code v7) - proportional-hazards diagnostics of the thesis Cox models (robustness analysis; appendix figure).
 
 Builds the aligned input table (tcga.tsv + participant barcode + NRF2 alteration + 19-gene target score), runs the

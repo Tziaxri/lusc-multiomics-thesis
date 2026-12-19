@@ -22,7 +22,8 @@ for k in range(1, 14):
         dd = ov[[f, cov]].dropna(); r, p = spearmanr(dd[f], dd[cov]); rows.append((f, lab, r, p, len(dd)))
     dd = ov[[f, "sex"]].dropna(); a, b = dd[f][dd.sex == "Male"], dd[f][dd.sex == "Female"]
     u = mannwhitneyu(a, b); rows.append((f, "Sex (male vs female)", 2 * u.statistic / (len(a) * len(b)) - 1, u.pvalue, len(dd)))
-    rows.append((f, "OS (adjusted HR per SD)", cox.loc[f, "hr_adj"], cox.loc[f, "p_adj"], int(cox.loc[f, "n_adj"])))
+    if "--without-survival" not in sys.argv:
+        rows.append((f, "OS (adjusted HR per SD)", cox.loc[f, "hr_adj"], cox.loc[f, "p_adj"], int(cox.loc[f, "n_adj"])))
 T = pd.DataFrame(rows, columns=["factor", "covariate", "effect", "p", "n"])
 T["q"] = T.groupby("covariate").p.transform(lambda v: multipletests(v, method="fdr_bh")[1])
 T.to_csv(os.path.join(O, "mofa_covariates.tsv"), sep="\t", index=False)
@@ -32,3 +33,11 @@ pd.set_option("display.width", 250); print(W_.round(2).to_string()); print("sign
 for cov in W_.index:
     s = T[(T.covariate == cov) & (T.q < 0.05)].sort_values("p").head(4)
     print(cov, s[["factor", "effect", "q"]].round(3).values.tolist())
+
+# v11.6 reports harmonised survival models from a separate stage.
+if "--without-survival" in sys.argv:
+    footprints = [c for c in ov if c.startswith("PROGENy_")]
+    axes = [f"Factor{k}" for k in range(1, 14)]
+    values = ov[footprints + axes].corr(method="spearman").loc[footprints, axes]
+    values.index = values.index.str.removeprefix("PROGENy_")
+    values.to_csv(os.path.join(O, "mofa_progeny_rho.tsv"), sep="\t")

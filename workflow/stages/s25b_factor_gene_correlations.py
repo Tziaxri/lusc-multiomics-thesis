@@ -1,5 +1,5 @@
 """Gene-factor correlations for MOFA2 factor annotation (thesis v11, Chapter 4).
-The fitted MOFA2 model file of the thesis was not available, so factors are annotated by the Pearson correlation of each expressed
+This historical annotation, distinct from fitted weights, is the Pearson correlation of each expressed
 gene (mean log2 expression > 1, non-zero variance) with each factor score across the 494 eligible tumours.
 Output: factor_gene_correlations.tsv (genes x Factor1..Factor13), the ranking used by s24 (fgsea) and fig_factor_genes.py.
 Usage: python s25b_factor_gene_correlations.py <ws> <rna_parquet> <out_dir>"""

@@ -1,3 +1,4 @@
+# Historical v7 replay only. For new analyses use workflow/v116/survival.py for harmonised endpoints.
 """Stage 41 (code v7) - survival endpoints and causes of death (robustness / sensitivity analysis).
 
 Thesis v11.x analysed overall survival (OS) only. The TCGA Pan-Cancer Clinical Data Resource (CDR; Liu et al., Cell 2018)

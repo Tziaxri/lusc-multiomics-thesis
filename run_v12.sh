@@ -17,7 +17,7 @@ RUN_BENCHMARK=${RUN_BENCHMARK:-0}; REFRESH_GDC=${REFRESH_GDC:-0}; BENCH_CACHE=${
 export PYTHONPATH=$PWD/src
 OUT=${OUT:-results/v12}; B=build; WS=$B/ws; FIG=$OUT/figures; ROB=$OUT/robustness
 CDR=$REF/TCGA-CDR-SupplementalTableS1.xlsx; MASK=$REF/HM450.hg38.mask.tsv.gz; CLIN=$LUNG/lung
-mkdir -p "$OUT" "$FIG" "$ROB" "$WS/ov/data/verification" "$OUT/v113"
+mkdir -p "$B/robustness_views" "$OUT" "$FIG" "$ROB" "$WS/ov/data/verification" "$OUT/v113"
 log() { echo "[$(date +%H:%M:%S)] $*"; }
 
 log "0 | cohort, frozen inputs and their checks"
@@ -25,7 +25,8 @@ $PY workflow/stages/s00a_cohort_manifest.py "$LUNG" $B/cohort_manifest.tsv
 $PY workflow/stages/s00_cohort.py $B/cohort_manifest.tsv "$OUT/00_cohort"
 $PY workflow/stages/thesis_prepare_inputs.py --history data/frozen/msc_thesis_a2ca82ca --exp "$LUNG/exp" \
     --cbio data/frozen/msc_thesis_4066a3f/thesis_v3_analysis/data/cbioportal --out $B/verification
-cmp $B/verification/tcga.tsv data/frozen/overleaf_verification/data/tcga.tsv && log "tcga.tsv byte-identical to the thesis table"
+cmp $B/verification/tcga.tsv data/frozen/overleaf_verification/data/tcga.tsv
+log "tcga.tsv byte-identical to the thesis table"
 $PY workflow/stages/s01_prepare_rna.py "$LUNG" $B/prep_tcga_rna.parquet
 $PY workflow/stages/s03_mofa_atlas.py data/frozen/msc_thesis_a2ca82ca/outputs/node03 $WS
 $PY workflow/stages/s22_cbio_from_frozen.py data/frozen/msc_thesis_4066a3f/thesis_v3_analysis/data/cbioportal $WS
@@ -46,7 +47,8 @@ $PY workflow/stages/s25_mofa_associations.py $WS "$OUT"
 $PY workflow/stages/s26_nrf2_benchmark_prepare.py "$PKG" "$OUT" "$OUT/bench_data"
 $PY -c "import pandas as pd,sys; c=pd.read_csv(sys.argv[1],sep='\t',index_col=0,nrows=1).columns; open(sys.argv[2],'w').write('\n'.join(sorted(c))+'\n')" \
     "$OUT/bench_data/methylation_mvalues.tsv.gz" "$OUT/cpgs.txt"
-cmp -s "$OUT/cpgs.txt" results/v11/cpgs.txt && log "cpgs.txt identical to v11" || log "WARNING cpgs.txt differs from results/v11"
+cmp "$OUT/cpgs.txt" results/v11/cpgs.txt
+log "cpgs.txt identical to v11"
 $RS workflow/R/s32a_cpg_annotation.R "$OUT/cpgs.txt" "$OUT/cpg_annotation.tsv"
 $PY workflow/stages/s32_methylation_context.py $DMP "$OUT/cpg_annotation.tsv" "$OUT/bench_data" "$OUT/omics"
 $PY workflow/stages/s33_mirna_targets.py "$OUT/bench_data" "$OUT/de_s18" "$OUT/mirdb_targets.tsv.gz" "$OUT/omics"
@@ -57,8 +59,16 @@ if [ "$RUN_BENCHMARK" = 1 ]; then
   $PY workflow/benchmark/mogonet_nrf2.py --config workflow/benchmark/mogonet_full.yaml --data "$OUT/bench_data" --views rna,meth,mirna --out "$OUT/bench_mogonet"
 else
   log "1b | using cached benchmark predictions from $BENCH_CACHE (folds checked below)"
-  cmp "$OUT/bench_data/folds.tsv" "$BENCH_CACHE/bench_data/folds.tsv" && log "CV folds identical to the cached run"
-  rm -rf "$OUT/bench_enet" "$OUT/bench_mogonet"; cp -r "$BENCH_CACHE/bench_enet" "$BENCH_CACHE/bench_mogonet" "$OUT/"
+  cmp "$OUT/bench_data/folds.tsv" "$BENCH_CACHE/bench_data/folds.tsv"
+  cmp "$OUT/bench_data/labels.tsv" "$BENCH_CACHE/bench_data/labels.tsv"
+  log "CV folds identical to the cached run"
+  for name in bench_enet bench_mogonet; do
+    if [ -e "$OUT/$name" ]; then
+      diff -qr "$BENCH_CACHE/$name" "$OUT/$name"
+    else
+      cp -r "$BENCH_CACHE/$name" "$OUT/$name"
+    fi
+  done
 fi
 $PY workflow/stages/s27_nrf2_benchmark_eval.py $WS "$OUT/bench_data" "$OUT/bench_mogonet" "$OUT/bench_enet" "$OUT/bench_eval"
 $RS workflow/R/s28a_genesets.R "$OUT/genesets_gobp_kegg_wpnrf2.tsv.gz"
@@ -73,8 +83,6 @@ $PY workflow/stages/s38_methylome_scores.py "$LUNG" $DMP "$OUT/cpg_annotation.ts
 
 log "2 | thesis figures (600 dpi)"
 F=workflow/figures
-$PY $F/fig_study_design_v11.py "$FIG" "$OUT/00_cohort/denominators.tsv" "$OUT/v113/inputs_manifest.tsv" "$OUT/nrf2_label_summary.tsv" \
-    "$OUT/mofa_fit_summary.tsv" "$OUT/survival/factor_refits.tsv" 2>/dev/null || true   # re-run after the survival step below
 $PY $F/fig_nrf2_schematic.py "$OUT" "$FIG"
 $PY $F/fig_pca_v11.py $WS "$LUNG" "$OUT" "$FIG"; $PY $F/fig_enrichment.py "$OUT" "$FIG" "$OUT/v113"
 $PY $F/fig_nrf2_oncoprint.py $WS "$OUT" "$FIG"; $PY $F/fig_nrf2_targets.py $WS $RNA "$OUT" "$FIG"

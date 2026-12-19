@@ -1,6 +1,6 @@
-"""Study design of thesis v11 (Figure 2.1): cohort, data views, NRF2 ground truth and the three analysis parts.
-Usage: python fig_study_design_v11.py <out_dir> [denominators.tsv inputs_manifest.tsv nrf2_label_summary.tsv mofa_fit_summary.tsv factor_refits.tsv]
-v7: all counts are read from the pipeline tables when the five optional arguments are given (run_v12.sh passes them)."""
+"""Study design of thesis v11 (Figure 2.1): cohort, data views, DNA-defined NRF2 status and the three analysis parts.
+Usage: python fig_study_design_v11.py <out_dir> denominators.tsv inputs_manifest.tsv nrf2_label_summary.tsv mofa_fit_summary.tsv factor_refits.tsv
+v7: all counts are read from the pipeline tables and all five inputs are required (run_v12.sh passes them)."""
 import sys, os
 import pandas as pd
 import matplotlib as mpl
@@ -10,17 +10,16 @@ from matplotlib.patches import FancyBboxPatch
 from lusc.figstyle import apply_style, OI, GREY
 
 OD = sys.argv[1]
-if len(sys.argv) > 6:
-    den = pd.read_csv(sys.argv[2], sep="\t", index_col=0)["n"]; man = pd.read_csv(sys.argv[3], sep="\t").set_index("quantity").value
-    lab = pd.read_csv(sys.argv[4], sep="\t", index_col=0); mf = pd.read_csv(sys.argv[5], sep="\t").set_index("quantity").value
-    fr = pd.read_csv(sys.argv[6], sep="\t"); fr = fr[(fr.endpoint == "OS") & (fr.cohort == "all")]
-    N = dict(union=int(den["nUnionTumours"]), neo=int(den["nNeoadjuvantExcluded"]), elig=int(den["nEligible"]), three=int(den["nCompleteMolecular"]),
-             rna=int(mf["n_mRNA"]), meth=int(man["CpG eligible tumours"]), mir=int(man["microRNA eligible tumours"]),
-             prna=int(man["RNA pairs"]), pcpg=int(man["CpG pairs"]), pmir=int(man["microRNA pairs"]),
-             prof=int(lab.loc["sequenced eligible", "n"]), alt=int(lab.loc["sequenced eligible", "altered"]), bench=int(lab.loc["three-view", "n"]),
-             k=int(mf["active_factors_best"]), cox=int(fr.n_adj.iloc[0]))
-else:
-    N = dict(union=501, neo=7, elig=494, three=339, rna=494, meth=368, mir=340, prna=51, pcpg=40, pmir=45, prof=476, alt=145, bench=329, k=13, cox=478)
+if len(sys.argv) != 7:
+    raise SystemExit(__doc__)
+den = pd.read_csv(sys.argv[2], sep="\t", index_col=0)["n"]; man = pd.read_csv(sys.argv[3], sep="\t").set_index("quantity").value
+lab = pd.read_csv(sys.argv[4], sep="\t", index_col=0); mf = pd.read_csv(sys.argv[5], sep="\t").set_index("quantity").value
+fr = pd.read_csv(sys.argv[6], sep="\t"); fr = fr[(fr.endpoint == "OS") & (fr.cohort == "all")]
+N = dict(union=int(den["nUnionTumours"]), neo=int(den["nNeoadjuvantExcluded"]), elig=int(den["nEligible"]), three=int(den["nCompleteMolecular"]),
+         rna=int(mf["n_mRNA"]), meth=int(man["CpG eligible tumours"]), mir=int(man["microRNA eligible tumours"]),
+         prna=int(man["RNA pairs"]), pcpg=int(man["CpG pairs"]), pmir=int(man["microRNA pairs"]),
+         prof=int(lab.loc["sequenced eligible", "n"]), alt=int(lab.loc["sequenced eligible", "altered"]), bench=int(lab.loc["three-view", "n"]),
+         k=int(mf["active_factors_best"]), cox=int(fr.n_adj.iloc[0]))
 N["pct"] = 100 * N["alt"] / N["prof"]
 apply_style(sizes=(8, 7, 6))
 fig, ax = plt.subplots(figsize=(7.2, 4.6)); ax.set_xlim(0, 100); ax.set_ylim(0, 64); ax.axis("off")

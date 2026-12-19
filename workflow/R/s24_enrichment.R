@@ -3,6 +3,13 @@
 # the factor score across the 494 eligible tumours (factor_gene_correlations.tsv). Gene sets: MSigDB C5 GO:BP and
 # C2 CP:KEGG_LEGACY via msigdbr; sizes 15-500; fgseaMultilevel; BH FDR within each ranking and collection.
 # Usage: Rscript s24_enrichment.R <de_table.tsv> <factor_gene_correlations.tsv> <out_dir>
+# Keep the original backend for the historical runner. The revised pipeline
+# can use a serial backend without creating sockets or sharing worker RNGs.
+if (identical(Sys.getenv("LUSC_FGSEA_SERIAL"), "1")) {
+  if (!nzchar(Sys.getenv("R_PARALLEL_PORT"))) Sys.setenv(R_PARALLEL_PORT = "11234")
+  options(warn = 1)
+  BiocParallel::register(BiocParallel::SerialParam())
+}
 suppressMessages({library(fgsea); library(msigdbr); library(data.table)})
 a <- commandArgs(TRUE); dir.create(a[3], showWarnings = FALSE)
 sets <- list(
