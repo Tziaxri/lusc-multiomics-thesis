@@ -17,3 +17,10 @@ __pycache__/
 renv/library/
 .DS_Store
 Thumbs.db
+
+# Local research protocols and private deliverables
+/.agents/skills/
+/delivery/
+/results/v116/
+/results/v116-*/
+/results/seeded_enet/
