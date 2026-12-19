@@ -6,6 +6,8 @@ the tests as descriptive, since feature selection and gene expression are
 dependent. No patient-level predictions are changed.
 """
 from argparse import ArgumentParser
+from itertools import combinations
+from math import comb
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -60,6 +62,37 @@ def test_references(tops, references, universe):
     return result
 
 
+def cutoff_sensitivity(ranked, tops, references, universe):
+    """Enumerate all subsets tied at the graph cutoff, retaining the other comparisons for BH."""
+    g = ranked.loc[ranked.feature.isin(universe)].sort_values("importance", ascending=False)
+    m = len(tops["MOGONET"])
+    if m == 0 or len(g) < m or g.feature.duplicated().any() or not np.isfinite(g.importance).all():
+        raise ValueError("Invalid graph ranking")
+    cut = g.importance.iloc[m-1]
+    fixed = set(g.loc[g.importance > cut, "feature"])
+    boundary = sorted(g.loc[g.importance == cut, "feature"])
+    slots = m - len(fixed)
+    if not fixed <= tops["MOGONET"] <= fixed.union(boundary):
+        raise ValueError("The chosen genes do not match the ranking")
+    # Group admissible alternatives by their overlap pattern. Only counts enter the tests.
+    seen = set()
+    values = []
+    for choice in combinations(boundary, slots):
+        chosen = fixed.union(choice)
+        key = tuple(len(chosen & s) for s in references.values())
+        if key in seen:
+            continue
+        seen.add(key)
+        table = test_references(dict(tops, MOGONET=chosen), references, universe)
+        values.append(table.loc[table.method == "MOGONET"])
+    v = pd.concat(values).groupby("reference", sort=False)
+    out = v.agg(min_hits=("overlap", "min"), max_hits=("overlap", "max"),
+                min_fold=("fold", "min"), max_fold=("fold", "max"),
+                min_q=("q", "min"), max_q=("q", "max")).reset_index()
+    return out.assign(universe_size=len(universe), tied=len(boundary), slots=slots,
+                      lists=comb(len(boundary), slots), distinct_patterns=len(seen))
+
+
 def analyse(root):
     out = root / "bench_biomarkers"
     out.mkdir(exist_ok=True, parents=True)
@@ -89,6 +122,8 @@ def analyse(root):
         raise ValueError("Invalid feature list")
     print("Shared genes in top 100", len(set.intersection(*tops.values())))
     for universe, suffix in ((eligible, ""), (broad, "_all")):
+        ties = cutoff_sensitivity(mg.loc[mg.view == "rna"], tops, refs, universe)
+        ties.to_csv(out / f"cutoff_sensitivity{suffix}.tsv", sep="\t", index=False)
         overlap = test_references(tops, refs, universe)
         overlap.to_csv(out / f"biomarker_overlap{suffix}.tsv", sep="\t", index=False)
         ora = overrepresentation(sets, universe, tops)

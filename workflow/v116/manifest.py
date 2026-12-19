@@ -185,6 +185,8 @@ def catalogue(base):
              f"{prefix}In/within/3 {prefix}Out/between/3")
     add("samepairs", "benchmark/strata", "same_pairs", where={"assignment": "original", "model": EN})
     add("sharepairs", "benchmark/strata", "within_fraction", 3, where={"assignment": "original", "model": EN})
+    cols("bench_biomarkers/cutoff_sensitivity", {"reference": "WikiPathways NRF2 pathway"},
+         "tiesize/tied tieslots/slots tielists/lists tiehits/min_hits tiefold/min_fold/2 tieq/max_q/3")
     return r.records
 
 
