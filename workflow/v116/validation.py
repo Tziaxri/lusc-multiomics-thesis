@@ -68,6 +68,8 @@ def per_fold(values):
                 trapezoidal_pr=metrics.auc(recall, precision), random_ap=random_ap,
                 BalAcc=metrics.balanced_accuracy_score(y, p >= .5),
                 F1=metrics.f1_score(y, p >= .5, zero_division=0), pairs=differences.size, ties=int(ties),
+                Brier=np.mean((p-y)**2),
+                extreme_wrong=int((((p < .01) & (y == 1)) | ((p > .99) & (y == 0))).sum()),
                 extreme=int(((p < .01) | (p > .99)).sum()), endpoints=int(((p == 0) | (p == 1)).sum()))
 
 
@@ -193,8 +195,9 @@ def main(results, seeded=None, centroids=None):
                        classical_auc=metrics.roc_auc_score(sub.y, sub.p) if model != "Subtype only" else np.nan,
                        classical_n=len(sub), classical_pos=int(sub.y.sum()), patients=len(pooled), predictions=len(p),
                        pairs=vals.pairs.sum(), tied_pairs=vals.ties.sum(), extreme=vals.extreme.sum(),
+                       extreme_wrong=vals.extreme_wrong.sum(),
                        endpoints=vals.endpoints.sum(), random_ap=vals.random_ap.mean())
-        for col in ["AUROC", "AP", "trapezoidal_pr", "F1", "BalAcc"]:
+        for col in ["AUROC", "AP", "trapezoidal_pr", "F1", "BalAcc", "Brier"]:
             summary[col] = vals[col].mean()
             summary[col + "_sd"] = vals[col].std()
         if model in GRAPHS.values():

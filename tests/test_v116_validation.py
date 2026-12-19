@@ -94,3 +94,10 @@ def test_seeded_checkpoints_require_single_writer_and_intact_folds(tmp_path):
         (tmp_path / "grid.tsv").write_text("a\n2\n")
         with pytest.raises(ValueError, match="checksum"):
             validate_checkpoint(tmp_path)
+
+
+def test_extreme_errors_and_squared_loss_are_observation_level():
+    x = pd.DataFrame({"p": [0., 1., .99, .01, .005, .995], "y": [1, 0, 0, 1, 0, 0]})
+    row = per_fold(x)
+    assert row["extreme"] == 4 and row["extreme_wrong"] == 3
+    assert row["Brier"] == pytest.approx((2 + 2*.99**2 + .005**2 + .995**2)/6)
