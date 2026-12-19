@@ -180,6 +180,11 @@ def catalogue(base):
     for name, code in [("MOGONET", "gcn"), ("Elastic net", "net")]:
         cols("bench_biomarkers/biomarker_overlap", {"method": name, "reference": "WikiPathways NRF2 pathway"},
              f"{code}top/n_top {code}overlap/overlap {code}background/universe_size {code}fold/fold/2")
+    for prefix, code in [("allviews", EN), ("rnaonly", RNA)]:
+        cols("benchmark/strata", {"assignment": "original", "model": code},
+             f"{prefix}In/within/3 {prefix}Out/between/3")
+    add("samepairs", "benchmark/strata", "same_pairs", where={"assignment": "original", "model": EN})
+    add("sharepairs", "benchmark/strata", "within_fraction", 3, where={"assignment": "original", "model": EN})
     return r.records
 
 

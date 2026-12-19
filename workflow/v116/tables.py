@@ -295,6 +295,14 @@ def prediction(book):
             rows.append([k, z.universe_size, z.n_ref, z.overlap, fmt(z.fold), prob(z.q), *vals])
     book.add("features", "Method|Universe|Set|Hits|Fold|$q$|GO BP|KEGG", rows)
 
+    strata = book.read("benchmark/strata")
+    rows = []
+    for assignment, ref in [("original", "Original"), ("disjoint_minus_genes", "Restricted")]:
+        for z in strata.loc[strata.assignment == assignment].itertuples():
+            rows.append([ref, "Subtype" if z.model in (SUB, STRICT) else LABELS[z.model],
+                         fmt(z.within_fraction, 3), fmt(z.within, 3), fmt(z.between, 3), fmt(z.overall, 3)])
+    book.add("strata", "Assignment|Model|Same fraction|Within|Between|Overall", rows, "llrrrr")
+
 
 def render(out):
     b = Book(out)

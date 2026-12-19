@@ -115,6 +115,7 @@ if [ "$mode" != report ]; then
   fi
   if [ -f "$OUT/cohort/centroids.tsv" ]; then checks+=(--centroids "$OUT/cohort/centroids.tsv"); fi
   "$PY" "$A/validation.py" "$OUT" "${checks[@]}"
+  if [ -f "$OUT/cohort/centroids.tsv" ]; then "$PY" "$A/strata.py" "$OUT"; fi
   "$PY" "$A/feature_sets.py" "$OUT"
   log "Analysis tables complete"
 fi
@@ -134,6 +135,7 @@ if [ "$mode" != analysis ]; then
   "$PY" -m pytest -ra -q tests
   "$RS" tests/test_progeny.R --package
   "$RS" tests/test_v116_survival.R
+  "$RS" tests/test_v116_strata.R "$OUT"
   "$RS" tests/test_v116_cis.R "$LUNG" "$OUT"
   log "Release checks complete"
 fi
