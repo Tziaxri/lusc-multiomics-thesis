@@ -1,5 +1,7 @@
 # CHANGELOG_METRICS — code v7 (thesis v11.5)
 
+> This document records the historical code-v7 comparison. Its 383 fields check agreement with archived expectations, including seven text or logical fields. See [v11.6 methods and corrections](docs/REPRODUCTION_v116.md) for the current evaluation, populations and verification scope.
+
 Numeric changes between the thesis v11.x tables (code v6.3, `results/v11/`, `results/v113_tables/`) and the code-v7 run
 (`run_v12.sh`, 14 Dec 2026, wall time 12m5.665s; outputs in `results/v12/`). Every value below is read from
 `results/metrics_manifest.json` (383 metrics) or from `build/cmp_v11_v12.tsv` (written by `tools/compare_results.py`).

@@ -1,5 +1,5 @@
-# Stage 46 (code v7) - redundancy-reduced GO:BP themes (defence backup; not a thesis claim).
-# The 1,391 GO:BP sets with FDR < 0.05 in the paired tumour-normal fgsea ranking overlap heavily. Terms are clustered by
+# Stage 46. Group the significant GO terms supplied by each analysis revision.
+# The number of terms is computed from the current input. Terms are clustered by
 # semantic similarity (simplifyEnrichment::GO_similarity, Sim_XGraSM_2013, org.Hs.eg.db annotation) with binary cut
 # (Gu & Hubschmann 2022), overall and separately for up- and down-regulated terms; factor-level GO:BP sets
 # (FDR < 0.05, |NES| >= 2; factors 1, 2, 3, 4, 5, 6, 8, 9, 13) are grouped the same way. Seed 2026.

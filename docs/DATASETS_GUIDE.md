@@ -1,5 +1,7 @@
 # Guide to the datasets in the LUSC multi-omics thesis (v11.1, December 2026)
 
+> Historical data definitions. See [the v11.6 input guide](REPRODUCTION_v116.md) for current filters, sensitivity analyses and checksums.
+
 Version 11 uses **one cohort** (TCGA-LUSC), analysed layer by layer and integrated with MOFA2, and **one DNA-level label** (NRF2-pathway alteration) as a test case. Everything else that earlier
 editions used (CPTAC-LSCC, the LuCA single-cell atlas, GDC STAR re-quantification, GSE81089, ABSOLUTE) has been removed; see the
 last section.

@@ -1,112 +1,50 @@
-# Multi-omic integration of LUSC — analysis code v7 (thesis v11.5)
+# Multi-omic integration of lung squamous cell carcinoma
 
-Code for the MSc thesis *Multi-Omic Integration of Lung Squamous Cell Carcinoma* (C. Tziastas, MSc in Applied Bioinformatics,
-Aristotle University of Thessaloniki, 2026).
+This repository contains the analysis for thesis v11.6. It studies bulk TCGA-LUSC specimens at three levels.
 
-One cohort (TCGA-LUSC, Rappoport & Shamir benchmark release: RNA, 5,000 CpGs, microRNA) is analysed in three parts: single-omic
-analyses of each layer, MOFA2 integration, and a KEAP1–NRF2–CUL3 case study (MC3 mutations and GISTIC2 copy number of *NFE2L2*,
-*KEAP1*, *CUL3*) that compares elastic net, MOGONET and a 19-gene target score. Version 7 makes the thesis rebuildable from the raw
-release plus a small set of frozen upstream outputs, adds robustness analyses, and checks every quoted number with tests.
+* How do the RNA, DNA methylation and microRNA profiles change between tumours and adjacent tissue from the same person?
+* Which sources of variation recur across fitted MOFA2 models? What do the scores tell us about tissue composition, clinical characteristics and follow-up?
+* Do the profiles distinguish tumours with selected alterations in *NFE2L2*, *KEAP1* or *CUL3*? How do graph, linear and pathway-based models compare, and how much do the extra assays add to RNA?
 
-## Quick start
+The composite label requires both mutation and copy-number coverage. It measures DNA status. An unlabelled tumour is never a negative control. The 494 eligible tumours, 476 with a DNA label, 339 with all three views and 329 with both are overlapping populations.
+
+## Reproduce the analysis
+
+Use a fresh Linux checkout. Read [the input and environment guide](docs/REPRODUCTION_v116.md) before running the full workflow. The analysis needs external processed data, two R environments and a Python environment. No GPU is required to evaluate the stored predictions or refit the seeded elastic nets.
 
 ```bash
-cp config/local_paths.example.env config/local_paths.env   # set LUNG, PKG, REF and the interpreters
-bash run_v12.sh                                             # ~10 min of CPU stages, then ~10 min of robustness analyses
+python3 workflow/v116/inputs.py --project-only
+cp config/local_paths.example.env config/local_paths.env
+# Supply the external paths and interpreter commands in the local file.
+bash run_v116.sh
 ```
 
-`run_v12.sh` writes everything to `results/v12/` (figures in `results/v12/figures/`, 600 dpi PNG + PDF), rebuilds
-`results/metrics_manifest.json` and runs the tests. Options: `RUN_BENCHMARK=1` retrains elastic net and MOGONET (GPU, about 2 h);
-`REFRESH_GDC=1` re-downloads GDC aliquot barcodes. By default the MOGONET and elastic-net predictions of the thesis are taken from
-`results/v11/` after checking that the cross-validation folds are identical.
+The first command checks the archived inputs with the Python standard library. The full command checks additional input digests before analysis, writes to `build/v116/` and `results/v116/`, and runs Python and R checks. A second analysis needs a fresh output directory. `bash run_v116.sh report` regenerates the outputs from completed analysis tables. Both directories can contain individual-level information and should stay local.
 
-## What is regenerated and what is frozen
-
-| Regenerated from the raw release on every run | Frozen (`data/frozen/`, SHA-256 in `MANIFEST.tsv`, see `PROVENANCE.md`) |
+| Where to look | What it provides |
 |---|---|
-| cohort, paired limma-trend (RNA, microRNA), enrichment, methylation context, microRNA targets, factor annotation and associations, NRF2 labels, benchmark folds and evaluation, survival refits, all figures, all robustness analyses | MOFA2 fit (`msc_thesis@a2ca82ca`, Node 3A; 10 seeds), clinical harmonisation, tumour scores and purity, cBioPortal snapshot (MC3, GISTIC2), paired methylation table, GDC aliquot barcodes; cached MOGONET/elastic-net predictions in `results/v11/` |
+| [Source inventory](config/v116_sources.tsv), [frozen inventory](data/frozen/MANIFEST.tsv) | Named data releases, file and directory digests |
+| [Run order](run_v116.sh), [reused stages](workflow/stages), [R helpers](workflow/R) | Processing sequence, clinical joins, annotation and enrichment |
+| [Analysis modules](workflow/v116) | Sample checks, refits, rank analyses, factor reconstruction, clinical endpoints and paired comparisons |
+| [Latent analysis notes](workflow/v116/latent_keys) | Transformation and identifier choices, archived fit and optional verification |
+| [Classifier implementations](workflow/benchmark) | Original training code and reproducible seeded sensitivity analysis |
+| [Figures](workflow/figures/render_v116.py), [style](src/lusc/figstyle.py), [tables](workflow/v116/tables.py) | Vector, raster and tabular outputs with data provenance |
+| [Release tests](tests), [reviewed quantities](config/v116_expectations.tsv) | Tests of numerical values, source selection, statistical behaviour and rendering |
 
-The rebuilt `tcga.tsv`, `nrf2_labels.tsv`, `cpgs.txt`, CV folds and biomarker tables are checked byte-for-byte against the thesis
-versions. Upstream commits: `Tziaxri/msc_thesis` `a2ca82ca442653adea17dafdebc3ba612cf061f6` (historical) and
-`4066a3f0c6b353ed9129e8c8505a2e72b70b3f32` (repository); `Tziaxri/tcga-lusc-multiomics` `22f829163fca360de1d04f9b02b177a2ccc8f977`
-(QC cross-checks only).
+## Reading the results
 
-## Layout
+The paired analysis retains 18,072 RNA features, 4,564 filtered CpGs and 416 precursor miRNAs. The methylation panel was selected before this analysis. The genomic background matters. The RNA and miRNA results describe processed measurements, and target enrichment cannot establish direct regulation.
 
-```
-run_v12.sh             complete run order (raw + data/frozen -> results/v12 -> tests)
-config/                local_paths.example.env, config.yaml (parameters, documentation), canonical_numbers.tsv (expected values),
-                       progeny_human_top500.csv, r_s46_go_themes_packages.tsv
-src/lusc/              cohort.py (cohort rules), metrics.py (every quoted number), robustness.py (shared loaders), figstyle.py
-workflow/stages/       Python stages s00-s47, s99
-workflow/R/            R stages (limma, fgsea, annotation, survival, PH tests, GO themes)
-workflow/benchmark/    elastic-net and MOGONET runners
-workflow/figures/      one script per thesis figure (counts read from pipeline tables)
-workflow/robustness/   MOFA2 reconstruction (sensitivity check only)
-data/frozen/           frozen upstream outputs with PROVENANCE.md;  data/verification/  blob IDs and reference tables
-results/v11/           cached benchmark predictions and v11 tables;  results/v12/  output of run_v12.sh
-results/metrics_manifest.json   observed value, precision, source file and SHA-256 of every number
-tests/                 test_headline_numbers.py, test_cohort.py, test_progeny.R
-legacy/                scripts kept for provenance only (not run), each with a header saying why
-```
+The fitted molecular score most strongly associated with classical expression subtype has little residual association with the DNA label after conditioning on subtype and purity. Factors 2 and 6 retain the larger negative differences. A smaller difference for Factor 5 emerges after adjustment and depends more strongly on the analysis population. The adjusted overall-survival screen does not yield a discovery at 5% FDR. Biological annotation, survival association and ability to classify a DNA alteration answer separate questions.
 
-## Stages
+The three-view elastic net achieved a mean test-fold AUROC of 0.922 versus 0.913 for RNA alone. The paired increment was 0.009 with an approximate corrected 95% interval of −0.016 to 0.034. The original graph model achieved 0.842 and the short expression model 0.914. These are internal comparisons on shared splits. They do not establish clinical utility or equivalence.
 
-| Thesis | Stage | Output |
-|---|---|---|
-| 2 | `s00a_cohort_manifest.py`, `s00_cohort.py` | cohort manifest and denominators (501 union, 7 neoadjuvant excluded, 494 eligible, 339 three-view) |
-| 2 | `thesis_prepare_inputs.py` | `tcga.tsv` and the factor survival table from frozen upstream outputs (blob-checked) |
-| 2 | `s01_prepare_rna.py`, `s03_mofa_atlas.py`, `s22_cbio_from_frozen.py` | tumour RNA matrix; MOFA2 atlas and fit summary; offline cBioPortal inputs |
-| 5 | `s23_nrf2_label.py` | NRF2 labels (145/476 altered), mutual exclusivity |
-| 3 | `R/s18_paired_limma_trend.R` | paired tumour–normal limma-trend (RNA 18,064 genes; microRNA 416) |
-| 3–4 | `s25b_factor_gene_correlations.py`, `R/s33a_mirdb_targets.R`, `R/s24_enrichment.R` | gene–factor correlations; miRDB targets; fgsea GO:BP/KEGG |
-| 4–5 | `s34_mofa_covariates.py`, `s25_mofa_associations.py` | factor covariates; factor–NRF2 associations, NRF2 survival |
-| 5 | `s26_nrf2_benchmark_prepare.py` | 329 tumours, three views, 5×5 outer + 3 inner folds |
-| 3 | `R/s32a_cpg_annotation.R`, `s32_methylation_context.py`, `s33_mirna_targets.py` | CpG context and cis coupling; microRNA-target analysis |
-| 5 | `benchmark/enet_nrf2.py`, `benchmark/mogonet_nrf2.py` (`RUN_BENCHMARK=1`) | predictions and MOGONET importance |
-| 5 | `s27_nrf2_benchmark_eval.py`, `R/s28a_genesets.R`, `s28_nrf2_biomarkers.py` | metrics and tests; gene sets; feature rankings, overlaps, ORA |
-| 5–App. | `s29_bench_macros.py`, `s30_biomarker_tables.py`, `s31_appendix_tables.py` | LaTeX macros and appendix tables |
-| 3 | `s35_landscape_inputs.py`, `R/s36_limma_diagnostics.R`, `R/s37_fgsea_curves.R`, `s38_methylome_scores.py` | landscape annotation, limma diagnostics, fgsea curves, methylome scores |
-| 4 | `R/thesis_survival.R` | factor Cox refits, clinical Cox model (`clinical_cox.tsv`), clinical CV |
-| Robustness | `s41_survival_endpoints.py` | OS/DSS/DFI/PFI (TCGA-CDR), causes of death, cause-specific hazards, subtype and factor models per endpoint |
-| Robustness | `s42_ph_diagnostics.py` + `R/s42_ph_tests.R` | Schoenfeld tests, stage-stratified and time-split models, functional form, influence |
-| Robustness | `s39_fetch_gdc_aliquots.py` (optional), `robustness/prep_mofa.py`, `s40_batch_audit.py` | plate/TSS/year linkage, factor η² after biology adjustment, gPCA and DSC, plate-centred sensitivity |
-| Backup | `R/s46_go_themes.R`, `s47_clinical_eda.py` | redundancy-reduced GO themes; clinical exploratory analysis (hypothesis-generating) |
-| All | `s99_metrics_manifest.py` | `results/metrics_manifest.json` |
+## What is frozen
 
-## Tests
+The upstream MOFA2 solution, its multi-start summaries, the clinical harmonisation, cBioPortal snapshot, GDC metadata and original cross-validation predictions are archived. The release recomputes view matrices, fixed-fit reconstructions and associations, refits the paired and survival models, verifies the prediction inputs and outcomes, and repeats all 8,200 elastic-net fits with fixed seeds. No new MOFA2 or neural network optimisation is implied.
 
-`tests/test_headline_numbers.py` recomputes every number from `results/v12/` with `src/lusc/metrics.py` and checks it against
-`config/canonical_numbers.tsv` at the precision printed in the thesis. This covers all 58 headline claims of the Phase-1 audit
-(split into atomic values), the MOFA2 fit facts, the clinical Cox table and every robustness key number. For the headline claims it
-also checks the value printed in thesis v11.4. One claim is a known correction: the Figure 3.5 note prints SOX2 amplification in 66%
-of classical tumours, but the data give 127/194 = 65.5% (65%). `canonical_numbers.tsv` is written once from a reviewed run
-(`s99_metrics_manifest.py ... --init-canonical`); later runs only compare against it, so any numeric drift fails the tests.
-`test_cohort.py` checks the cohort rules; `test_progeny.R` checks the PROGENy implementation against fixtures.
+`results/v11/` includes the prediction archive. `run_v12.sh`, `results/v12/`, `config/config.yaml`, `config/canonical_numbers.tsv` and `results/metrics_manifest.json` describe the historical code-v7 analysis. Their names are independent of manuscript version numbers. The [historical changes](CHANGELOG_METRICS.md) retain their original scope. Use `results/v116/manifest.json` for the corrected release. [Reproduction notes](docs/REPRODUCTION_v116.md) explain the changes and remaining limits.
 
-## Environments
+## Licence and attribution
 
-* Python 3.11.18 (`environment.yml`): pandas 2.3.3, scipy 1.17.1, statsmodels 0.15.0, lifelines 0.30.3, scikit-learn 1.9.1,
-  mofapy2 0.7.5, matplotlib 3.11.2, pytest 9.2.0.
-* R 4.5.3, Bioconductor 3.22 (`renv.lock`): limma 3.66.0, fgsea 1.36.2, msigdbr 26.1.0, survival 3.8-12, progeny 1.32.0,
-  IlluminaHumanMethylation450kanno.ilmn12.hg19 0.6.1. The thesis v11.x tables were produced with limma 3.64.3 and fgsea 1.34.2;
-  differences are listed in `CHANGELOG_METRICS.md`.
-* Stage s46 only: simplifyEnrichment 2.4.1 with GO.db and org.Hs.eg.db 3.22.0 (`config/r_s46_go_themes_packages.tsv`).
-* MOGONET retraining: PyTorch 2.6.0 (CUDA 12.4); the cached run used an NVIDIA RTX 4060 Ti (8 GB).
-
-## Reproducibility notes
-
-* All data-adaptive steps of the prediction benchmark (feature selection, scaling, tuning, graph construction) are fitted inside
-  training folds; every model uses the same folds.
-* Seeds: folds 20261203 + repeat (outer) and 1000 × repeat + fold (inner); fgsea 20261203; elastic-net saga 20261203 (v7; the
-  cached predictions predate it); MOGONET three seeds per fold; s40 permutations 2026; s41 Aalen–Johansen 20261214; s46 2026.
-* MOFA2 factors come from the frozen fit. Its total R² (44.1 / 44.9 / 31.5%), iterations (427–651) and active factors (12–13) are
-  verified against `node03a_summary.json` and `mofa_runs_union.tsv` (see `data/frozen/PROVENANCE.md`). Features were centred, with
-  view-level scaling (`scale_views = True`).
-* `s18` strips quote characters from identifiers before filtering (fixes a no-op filter of unannotated genes in v5).
-* The robustness analyses are sensitivity checks. They do not change the thesis results; their numbers are covered by the same tests.
-
-## Licence and citation
-
-MIT (`LICENSE`); cite with `CITATION.cff`. Data keep their own terms (`docs/DATASETS_GUIDE.md`); reproduced literature figures are
-credited in `docs/FIGURE_CREDITS.txt`.
+The [MIT licence](LICENSE) applies to the project code. Source data, annotation packages, archived software and third-party materials retain their own terms. See [CITATION.cff](CITATION.cff) for attribution and include the exact Git revision when reporting a result. The v11.6 figures are generated from data and original schematics. [Earlier figure credits](docs/FIGURE_CREDITS.txt) concern the historical pipeline.
