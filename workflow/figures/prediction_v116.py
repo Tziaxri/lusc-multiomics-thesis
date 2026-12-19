@@ -32,6 +32,9 @@ def oncoprint(book):
     check = book.table("cohort/nfe2l2_positions.tsv").query("cohort == 'dna'").set_index("protein_start")
     if len(obs) != check.loc["all", "records"] or pos[pos.index <= 97].sum() != check.loc["1-97", "records"]:
         raise ValueError("Residue record mismatch")
+    motifs = pos.index.isin([29, 30, 31, 79, 80, 81, 82])
+    if pos[motifs].sum() != check.loc["DLG or ETGE", "records"]:
+        raise ValueError("Motif count mismatch")
     p = book.start("oncoprint", 109)
     p.head(1, 4, "a", f"Qualifying events in {len(t)} of {len(lab)} tumours")
     ax = p.axes(16, 11, 120, 25)
@@ -52,7 +55,7 @@ def oncoprint(book):
     p.label(102, 41, "Copy calls in lower strip", 7.7, GREY)
     for j, (s, col) in enumerate(SUB.items()):
         p.keyline(2.5+30*j, 47, s, col, "s")
-    p.head(1, 55, "b", "All NFE2L2 variant starts")
+    p.head(1, 55, "b", "NFE2L2 protein changes")
     p.head(77, 55, "c", "N-terminal region")
     for j, (lo, hi, ticks) in enumerate([(0, 389, [1, 100, 200, 300, 370]), (19, 99, [20, 34, 50, 65, 79, 97])]):
         ax = p.axes(11+j*77, 64, 60 if j == 0 else 64, 32)
@@ -66,7 +69,7 @@ def oncoprint(book):
             p.label(88, 60.2, "Windows 24–34 and 75–82", 7.7, GREY)
         ax.vlines(d.index, 0, d, lw=.9, color=VIOLET)
         ax.scatter(d.index, d, s=12, c=VIOLET, lw=0)
-        ax.set(xlim=(lo, hi), ylim=(0, max(d)+2), xlabel="First amino-acid position", ylabel="Records", xticks=ticks)
+        ax.set(xlim=(lo, hi), ylim=(0, max(d)+2), xlabel="First named residue", ylabel="Records", xticks=ticks)
         ax.grid(axis="y")
     p.save("DNA alterations in the NRF2 regulatory complex",
            f"Each column is one of {len(t)} positive tumours. Mutation and copy events occupy separate strips. "

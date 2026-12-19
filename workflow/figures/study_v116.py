@@ -87,7 +87,7 @@ def mechanism(book):
     p.label(30, 21, "Ub", 7.3, GOLD, True, "center")
     p.arrow(30, 34, 30, 41)
     p.label(30, 46, "Proteasomal degradation", 8.4, INK, True, "center")
-    p.label(80, 12, "Reduced ubiquitination", 8.3, INK, True)
+    p.label(80, 12, "Reduced NRF2 turnover", 8.3, INK, True)
     p.label(80, 17.4, "Stress or impaired complex function", 8.0, GREY)
     p.arrow(115, 21, 115, 25.8)
     p.rect(80, 27, 73, 24)

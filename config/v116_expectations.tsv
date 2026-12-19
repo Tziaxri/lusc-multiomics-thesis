@@ -41,6 +41,8 @@ allpairsmir	117	0	117	omics/mirna_target_all.tsv	mirna
 basal	123	0	123	cohort/characteristics.tsv	basal
 batchhits	29	0	29	batch/axis_tests.tsv	q
 batchsize	65	0	65	batch/axis_tests.tsv	q
+bodies	1395	0	1395	omics/cis_summary.tsv	pairs
+bodyrho	0.08855540482056	1e-8	0.089	omics/cis_summary.tsv	median
 both_missing	15	0	15	cohort/flow.tsv	n
 candidates	642	0	642	omics/mirna_target_pairs.tsv	gene
 candidatesgenes	358	0	358	omics/mirna_target_pairs.tsv	gene
@@ -48,6 +50,9 @@ candidatesmir	58	0	58	omics/mirna_target_pairs.tsv	mirna
 carriers0	72	0	72	cohort/nfe2l2_positions.tsv	patients
 carriers1	67	0	67	cohort/nfe2l2_positions.tsv	patients
 carriers2	63	0	63	cohort/nfe2l2_positions.tsv	patients
+carriers3	40	0	40	cohort/nfe2l2_positions.tsv	patients
+cisfamily	2883	0	2883	omics/cis_summary.tsv	family
+ciswide	3128	0	3128	omics/cis_summary.tsv	family
 classauc	0.7685668862139	1e-8	0.769	nrf2_target_score_stats.tsv	AUROC
 classical	199	0	199	cohort/characteristics.tsv	classical
 classneg	74	0	74	nrf2_target_score_stats.tsv	n_reference
@@ -119,6 +124,7 @@ mirup	92	0	92	de_s18/summary.tsv	up
 mut0	75	0	75	cohort/nfe2l2_positions.tsv	records
 mut1	70	0	70	cohort/nfe2l2_positions.tsv	records
 mut2	66	0	66	cohort/nfe2l2_positions.tsv	records
+mut3	41	0	41	cohort/nfe2l2_positions.tsv	records
 neoadjuvant	7	0	7	cohort/flow.tsv	n
 netbackground	2227	0	2227	bench_biomarkers/biomarker_overlap.tsv	universe_size
 netfold	4.345365853659	1e-8	4.35	bench_biomarkers/biomarker_overlap.tsv	fold
@@ -155,11 +161,13 @@ prediction_neg	234	0	234	cohort/dna_patterns.tsv	n
 prediction_pos	95	0	95	cohort/flow.tsv	altered
 preds	1645	0	1645	benchmark/summary.tsv	predictions
 primitive	52	0	52	cohort/characteristics.tsv	primitive
-promall	-0.1348269991815	1e-8	-0.135	omics/cis_sensitivity.tsv	rho_all
-promneg	70.15121630506	1e-8	70.2	omics/methylation_cis_summary.tsv	frac_negative
-promoters	1521	0	1521	omics/methylation_cis_summary.tsv	n
-promrho	-0.1335014846484	1e-8	-0.134	omics/methylation_cis_summary.tsv	median_rho
-promsig	52.07100591716	1e-8	52.1	omics/methylation_cis_summary.tsv	frac_negative_fdr05
+promneg	69.51038575668	1e-8	69.5	omics/cis_summary.tsv	fraction
+promnegative	937	0	937	omics/cis_summary.tsv	negative
+promoters	1348	0	1348	omics/cis_summary.tsv	pairs
+prompart	-0.1205296148237	1e-8	-0.121	omics/cis_summary.tsv	median
+promrho	-0.1304577400271	1e-8	-0.130	omics/cis_summary.tsv	median
+promsig	720	0	720	omics/cis_summary.tsv	negative_q
+promwide	-0.1335014846484	1e-8	-0.134	omics/cis_summary.tsv	median
 pur1	0.807374461015	1e-8	0.807	latent/mofa_nrf2_sensitivities.tsv	difference_sd
 pur1hi	0.963107966856	1e-8	0.963	latent/mofa_nrf2_sensitivities.tsv	hi
 pur1lo	0.6516409551739	1e-8	0.652	latent/mofa_nrf2_sensitivities.tsv	lo

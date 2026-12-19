@@ -152,6 +152,11 @@ def molecular(book):
              ci(z, "OR"), int(down.at[label, "n_dmp"]), ci(down.loc[label], "OR"))
             for label, z in up.iterrows()]
     book.add("contexts", r"Context|Tested|Gains|OR [95\% CI]|Losses|OR [95\% CI]", rows)
+    d = book.read("omics/cis_summary")
+    names = {"primary": "Filtered", "restricted": "Complete", "partial": "Partial ranks", "unfiltered": "Wider panel"}
+    rows = [[names[z.sample], z.patients, z.family, z.region.capitalize(), z.pairs, fmt(z.median, 3),
+             fmt(100*z.fraction, 1), fmt(z.negative_q, 0)] for z in d.itertuples()]
+    book.add("cis", r"Analysis|Patients|Family|Region|Pairs|Median|Neg. (\%)|Neg. $q$", rows, "lrrlrrrr")
     d = book.read("omics/mirna_target_control").set_index("mirna")
     zeb = book.read("omics/mirna_zeb").pivot(index="mirna", columns="gene", values="rho")
     rows = []

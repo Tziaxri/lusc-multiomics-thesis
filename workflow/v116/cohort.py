@@ -600,7 +600,8 @@ def molecular_coverage(data, e, patients, labels, out):
         nf = q[q.patientId.isin(panel.index) & q.symbol.eq("NFE2L2")]
         pos = pd.to_numeric(nf.proteinPosStart)
         for region, selected in (("all", pos.notna()), ("1-97", pos.between(1, 97)),
-                                 ("24-34 or 75-82", pos.between(24, 34) | pos.between(75, 82))):
+                                 ("24-34 or 75-82", pos.between(24, 34) | pos.between(75, 82)),
+                                 ("DLG or ETGE", pos.between(29, 31) | pos.between(79, 82))):
             domains.append(dict(cohort=cohort, protein_start=region, records=int(selected.sum()),
                                 patients=nf.loc[selected, "patientId"].nunique()))
     save(pd.DataFrame(rows), out, "dna_genes")

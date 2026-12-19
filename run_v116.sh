@@ -85,6 +85,7 @@ if [ "$mode" != report ]; then
   "$RS" workflow/R/s33a_mirdb_targets.R "$OUT/mirdb_targets.tsv.gz"
   "$PY" "$A/mirna.py" "$OUT"
   "$PY" "$A/landscape.py" "$LUNG" "$OUT"
+  "$PY" "$A/cis.py" "$LUNG" "$OUT"
   "$RS" workflow/R/s28a_genesets.R "$OUT/genesets_gobp_kegg_wpnrf2.tsv.gz"
   "$RS" "$A/enrichment.R" "$OUT" "$GSEA_JOBS"
   "$RS" workflow/R/s37_fgsea_curves.R "$OUT/de_s18/paired_limma_trend_RNA.tsv" "$T"
@@ -133,5 +134,6 @@ if [ "$mode" != analysis ]; then
   "$PY" -m pytest -ra -q tests
   "$RS" tests/test_progeny.R --package
   "$RS" tests/test_v116_survival.R
+  "$RS" tests/test_v116_cis.R "$LUNG" "$OUT"
   log "Release checks complete"
 fi

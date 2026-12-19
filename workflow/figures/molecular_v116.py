@@ -209,7 +209,7 @@ def methylation(book):
     counts = book.table("v113/beta_histogram.tsv")
     scores = book.table("v113/methylome_scores.tsv")
     odds = book.table("omics/methylation_context.tsv").query("axis == 'CpG-island context'")
-    cis = book.table("omics/cis_sensitivity.tsv")
+    cis = book.table("omics/cis_filtered.tsv")
     n = book.table("cohort/flow.tsv").set_index("key").n
     p = book.start("methylation", 122)
     p.head(1, 4, "a", "Selected panel")
@@ -241,11 +241,11 @@ def methylation(book):
     ax.set_xticks([.5, 3.2], ["Island gains", "Open-sea losses"])
     ax.set(ylabel="Mean β", ylim=(0, 1), xlim=(-.75, 4.45))
     ax.grid(axis="y")
-    p.head(79, 68, "d", f"CpG–RNA pairs · {n.prediction} tumours")
+    p.head(79, 68, "d", f"CpG–RNA pairs · {n.methylation} tumours")
     ax = p.axes(91, 79, 61, 31)
     for j, (test, desc, col, ls) in enumerate([(cis.promoter, "Promoter", VIOLET, "-"),
                                                (cis.region == "Body", "Body", TEAL, "--")]):
-        rho = cis.loc[test, "rho"].sort_values()
+        rho = cis.loc[test, "rho_primary"].sort_values()
         ax.step(rho, np.arange(1, len(rho)+1)/len(rho), where="post", c=col, ls=ls, lw=1.4)
         p.label(90+j*34, 74, f"{desc} ({len(rho):,})", 7.7, col, True)
     numeric_axis(ax, zero=True)
@@ -253,7 +253,7 @@ def methylation(book):
     p.save("Methylation context and nearby gene expression",
            "Island membership is enriched among gains and open-sea membership among losses. The distribution "
            "of promoter correlations is displaced towards negative values relative to body correlations.",
-           {"odds_ratios": odds.OR.to_list(), "assayed": int(len(scores))})
+           {"cis_pairs": len(cis), "odds_ratios": odds.OR.to_list(), "assayed": int(len(scores))})
 
 
 def mirna(book):

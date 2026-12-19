@@ -106,12 +106,14 @@ def catalogue(base):
          "islands/n_tested islandgains/n_dmp islandor/OR/2 islandlo/lo/2 islandhi/hi/2")
     cols("omics/methylation_context", {"direction": "lost", "category": "OpenSea"},
          "seas/n_tested sealoss/n_dmp seaor/OR/2 sealo/lo/2 seahi/hi/2")
-    cols("omics/methylation_cis_summary", {"set": "promoter"}, "promoters/n promrho/median_rho/3")
-    add("promneg", "omics/methylation_cis_summary", "frac_negative", 1,
-        where={"set": "promoter"}, multiplier=100)
-    add("promsig", "omics/methylation_cis_summary", "frac_negative_fdr05", 1,
-        where={"set": "promoter"}, multiplier=100)
-    add("promall", "omics/cis_sensitivity", "rho_all", 3, op="median", where={"promoter": True})
+    cols("omics/cis_summary", {"sample": "primary", "region": "promoter"},
+         "cisfamily/family promoters/pairs promrho/median/3 promsig/negative_q promnegative/negative")
+    add("promneg", "omics/cis_summary", "fraction", 1, where={"sample": "primary", "region": "promoter"},
+        multiplier=100)
+    cols("omics/cis_summary", {"sample": "primary", "region": "body"},
+         "bodies/pairs bodyrho/median/3")
+    cols("omics/cis_summary", {"sample": "partial", "region": "promoter"}, "prompart/median/3")
+    cols("omics/cis_summary", {"sample": "unfiltered", "region": "promoter"}, "ciswide/family promwide/median/3")
     for source, prefix in [("all", "allpairs"), ("pairs", "candidates")]:
         path = "omics/mirna_target_" + source
         add(prefix, path, "gene", op="count")
@@ -141,7 +143,7 @@ def catalogue(base):
     add("batchhits", "batch/axis_tests", "q", where={"adjustment": "residual"}, op="below_05")
     add("batchsize", "batch/axis_tests", "q", where={"adjustment": "residual"}, op="count")
     cols("batch/plate_adjusted", {"model": "fixed", "factor": "Factor1"}, "platen/n plates/plates")
-    for idx, key in enumerate(("all", "1-97", "24-34 or 75-82")):
+    for idx, key in enumerate(("all", "1-97", "24-34 or 75-82", "DLG or ETGE")):
         cols("cohort/nfe2l2_positions", {"cohort": "dna", "protein_start": key},
              f"mut{idx}/records carriers{idx}/patients")
     cols("nrf2_target_score_stats", {"subtype": "All"},
