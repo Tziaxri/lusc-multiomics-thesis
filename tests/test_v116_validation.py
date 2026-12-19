@@ -1,6 +1,7 @@
 """Regression tests for the revised molecular and prediction checks."""
 from pathlib import Path
 import sys
+import os
 import numpy as np
 import pandas as pd
 import pytest
@@ -101,3 +102,28 @@ def test_extreme_errors_and_squared_loss_are_observation_level():
     row = per_fold(x)
     assert row["extreme"] == 4 and row["extreme_wrong"] == 3
     assert row["Brier"] == pytest.approx((2 + 2*.99**2 + .005**2 + .995**2)/6)
+
+
+@pytest.mark.skipif(not os.environ.get("LUSC_V116"), reason="Provide the evaluated benchmark")
+@pytest.mark.parametrize("reference", ["Elastic net (3 views)", "Target score (19 genes)"])
+def test_direct_graph_comparison(reference):
+    """Reconstruct both exploratory contrasts from equally weighted paired folds."""
+    from workflow.v116.tables import Book, prediction
+    base = Path(os.environ["LUSC_V116"])
+    book = Book(base)
+    prediction(book)
+    label = "MOGONET vs " + ("all EN" if reference.startswith("Elastic") else "score")
+    lines = [s for s in book.files["contrasts"].splitlines() if s.startswith(label + " &")]
+    assert len(lines) == 1
+    folds = pd.read_table(base / "benchmark/fold_metrics.tsv")
+    for metric in ("AUROC", "AP"):
+        m = folds.pivot(index=["repeat", "outer_fold"], columns="model", values=metric)
+        d = m["MOGONET (3 views)"] - m[reference]
+        assert len(d) == d.count() == 25
+        se = d.std(ddof=1) * np.sqrt(.29)
+        low, high = stats.t.interval(.95, 24, loc=d.mean(), scale=se)
+        for value in (d.mean(), low, high):
+            assert f"${value:.3f}$" in lines[0]
+        if metric == "AUROC":
+            assert f" & {(d > 0).sum()} & " in lines[0]
+            assert f"${2*stats.t.sf(abs(d.mean()/se), 24):.3f}$" in lines[0]

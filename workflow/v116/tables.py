@@ -267,6 +267,7 @@ def prediction(book):
     book.add("performance", r"Model|AUC|SD|AP|PR area|Brier|BA|$F_1$|Pooled", rows)
     comparisons = [(EN, RNA, "All EN vs RNA"), (EN+" seeded", RNA+" seeded", "Refit, all vs RNA"),
                    (TARGET, RNA, "Score vs RNA"), (MG, RNA, "MOGONET vs RNA"),
+                   (MG, EN, "MOGONET vs all EN"), (MG, TARGET, "MOGONET vs score"),
                    (MG+" single", MG, "Single vs batch"), (EN, TARGET, "All EN vs score")]
     d = book.read("benchmark/contrasts").set_index(["metric", "model", "reference"])
     rows = []
