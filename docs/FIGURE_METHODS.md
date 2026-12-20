@@ -30,7 +30,7 @@ The [molecular module](../workflow/figures/publication/molecular.py) reads the p
 
 | Figure key | Implementation and interpretation |
 |---|---|
-| `paired` | Adapted [limma’s volcano axes][limmaSA] to the separate RNA, methylation and precursor-miRNA contrasts. The ordinate uses BH-adjusted probabilities for the indicated assay. Horizontal units and practical effect thresholds differ by assay. |
+| `paired` | Adapted [limma’s volcano axes][limmaVolcano] to the separate RNA, methylation and precursor-miRNA contrasts. The ordinate uses BH-adjusted probabilities for the indicated assay. Horizontal units and practical effect thresholds differ by assay. |
 | `markers` | Patient-matched RNA, paired changes and the actual [limma MA][limmaMA] and [SA][limmaSA] coordinates. The SA ordinate is the square root of the residual standard deviation. The interval for each paired mean is a descriptive t interval. |
 | `enrichment` | The [fgsea running-sum algorithm][fgs] defines the step before and after each hit. All 648 vertices for the four examples are tested against `plotEnrichmentData`. The term-level normalised score and the running, unnormalised score have separate axes. |
 | `footprints` | Uses 14 current pathway weights and actual paired score changes. See [PROGENy’s model vignette][prg], [decoupleR’s activity heatmap][mlmviz] and its [R][mlm] and [Python][decpyl] linear-model code. A response footprint need not comprise members of the pathway. |
@@ -54,7 +54,7 @@ The [molecular module](../workflow/figures/publication/molecular.py) reads the p
 | `batch` | Guided principal components and dispersion are displayed separately. A difference in dispersion can influence a permutation comparison of locations. |
 | `assumptions` | [R diagnostic code](../workflow/R/publication_diagnostics.R) refits the four specified models and calls [`plot.cox.zph`][zph] with plotting disabled. The plotted four-df spline, 40 grid points and ±2 SE envelopes come from the package. Individual event-day summaries are matched before export. |
 
-[MOFA2’s package description][mfdesc] records the inspected upstream development version 1.23.3. A separate [local test](../tests/test_publication_mofa.R) uses the installed MOFA2 1.18.0 and the archived binary. It checks assay presence, fitted scores, weights, reconstruction and per-person means. The independent graphic `mofa-levels` uses the diagnostic in [MOFA2’s quality-control code][mfqc]. We retain the sign of Pearson’s correlation in the reporting orientation and outline absolute values above 0.75. The two stronger correlations are F4 with average RNA and F3 with average methylation. Global intensity, composition and biology can all contribute. This diagnostic alone cannot attribute a cause.
+[MOFA2’s package description][mfdesc] records the inspected upstream development version 1.23.3. A separate [local test](../tests/test_publication_mofa.R) uses the installed MOFA2 1.18.0 and the archived binary. It checks assay presence, fitted scores, weights, reconstruction and per-person means. The independent graphic `mofa-levels` follows [MOFA2’s assay-mean check][mfcheck] and [its plotting function][mfqc]. We retain the sign of Pearson’s correlation in the reporting orientation and outline absolute values above 0.75. The two stronger correlations are F4 with average RNA and F3 with average methylation. Global intensity, composition and biology can all contribute. This diagnostic alone cannot attribute a cause.
 
 ## Alteration and prediction
 
@@ -115,3 +115,5 @@ The software-specific methods above describe what was used for this study. Refer
 [dzclin]: https://gitlab.com/cvejic-group/lung/-/blob/51a8997ebffc8a5b529736f45b71f06d16af31ac/scRNA-Seq/R_pipeline/Plot_clinical.R#L7
 [dzdocs]: https://gitlab.com/cvejic-group/lung/-/blob/51a8997ebffc8a5b529736f45b71f06d16af31ac/scRNA-Seq/R_pipeline/README.md#L11
 [mfqc]: https://github.com/bioFAM/MOFA2/blob/0d07f924e7a38286c3d5a967adf546de8cf3d1ef/R/QC.R#L186
+[limmaVolcano]: https://github.com/bioc/limma/blob/f1a5262ecd203a9cdc1269467c4a28932bb067bf/R/plots-fit.R#L3
+[mfcheck]: https://github.com/bioFAM/MOFA2/blob/0d07f924e7a38286c3d5a967adf546de8cf3d1ef/R/QC.R#L119

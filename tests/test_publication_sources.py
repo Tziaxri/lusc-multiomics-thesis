@@ -62,3 +62,18 @@ def test_exact_git_object_identity_without_network_calls(tmp_path):
     assert check_code(tmp_path, registry) == ["script"]
     (tmp_path / "script").write_bytes(b"")
     assert not check_code(tmp_path, registry)
+
+
+def test_method_links_resolve_to_the_indexed_files_and_distinct_plot_functions():
+    text = (ROOT / "docs/FIGURE_METHODS.md").read_text()
+    links = dict(re.findall(r"^\[(\w+)\]: (https://\S+)$", text, re.M))
+    sources = json.loads((ROOT / "config/v117_plot_sources.json").read_text())
+    assert {v.split("#", 1)[0] for v in links.values()} == {source_url(r) for r in sources.values()}
+    assert set(links) == set(re.findall(r"\]\[(\w+)\]", text))
+
+    # These functions share one R file. A correct file URL can still open the wrong plot.
+    fit = source_url(sources["limmaSA"])
+    assert links["limmaVolcano"] == fit + "#L3"
+    assert links["limmaSA"] == fit + "#L193"
+    assert links["mfcheck"] == source_url(sources["mfqc"]) + "#L119"
+    assert links["mfqc"] == source_url(sources["mfqc"]) + "#L186"
