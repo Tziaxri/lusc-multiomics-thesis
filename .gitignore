@@ -24,3 +24,7 @@ Thumbs.db
 /results/v116/
 /results/v116-*/
 /results/seeded_enet/
+
+# Local figure releases rely on restricted input data.
+/results/v117/
+/results/v117-*/

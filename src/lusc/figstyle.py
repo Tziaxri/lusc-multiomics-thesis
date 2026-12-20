@@ -272,3 +272,49 @@ def artboard_report(fig, tolerance_pt=.5):
                 min(u.y1, v.y1) - max(u.y0, v.y0) > tolerance):
             issues.append(["overlap", a, b])
     return issues
+
+
+# The publication edition adjusts the actual artists for each physical width.
+# The historical profile and its geometry above stay reproducible.
+PRINT_PROFILES = {
+    # width in mm, raster dpi, text scale, upper bound on text in points, panel pt
+    "thesis": (155, 600, 1.0, 10.0, 10.0),
+    "nature": (183, 600, .83, 7.0, 7.0),
+    "communications": (180, 600, .97, 8.5, 8.5),
+    "science": (184, 600, .94, 8.5, 8.5),
+    "bioinformatics": (178, 1200, 1.0, 9.0, 9.0),
+}
+
+
+def journal_style(profile="thesis"):
+    """Local printing context for the publication renderer."""
+    _, dpi, scale, cap, _ = PRINT_PROFILES[profile]
+    line_width = 1.0 if profile == "communications" else .62
+    return mpl.rc_context(rc={
+        "figure.dpi": 240, "savefig.dpi": dpi, "savefig.bbox": None,
+        "figure.facecolor": "white", "axes.facecolor": "white",
+        "savefig.facecolor": "white", "savefig.transparent": False,
+        "font.family": "sans-serif", "font.sans-serif": ["Liberation Sans", "DejaVu Sans"],
+        "font.size": min(8.1 * scale, cap), "text.color": "#171b20",
+        "pdf.fonttype": 42, "ps.fonttype": 42, "svg.fonttype": "none",
+        "svg.hashsalt": "lusc-publication", "mathtext.fontset": "dejavusans",
+        "axes.linewidth": line_width, "axes.edgecolor": "#30353a",
+        "axes.labelsize": min(8.0 * scale, cap), "axes.labelcolor": "#171b20",
+        "axes.labelpad": 2.4, "axes.spines.top": False, "axes.spines.right": False,
+        "axes.axisbelow": True, "axes.grid": False,
+        "axes.titleweight": "normal", "axes.titlesize": min(8.2 * scale, cap),
+        "lines.linewidth": 1.03, "lines.solid_capstyle": "round",
+        "lines.solid_joinstyle": "round", "patch.linewidth": .52,
+        "legend.frameon": False, "legend.fontsize": 7.45 * scale,
+        "legend.handlelength": 1.35, "legend.columnspacing": 1.3,
+        "legend.handletextpad": .42, "legend.labelspacing": .42,
+        "legend.borderaxespad": .3, "legend.borderpad": .12,
+        "grid.linewidth": .42, "grid.color": "#dfe3e6", "grid.linestyle": "-",
+        "xtick.labelsize": 7.3 * scale, "ytick.labelsize": 7.3 * scale,
+        "xtick.color": "#202427", "ytick.color": "#202427",
+        "xtick.direction": "out", "ytick.direction": "out",
+        "xtick.major.size": 2.5, "ytick.major.size": 2.5,
+        "xtick.major.pad": 2.0, "ytick.major.pad": 2.0,
+        "xtick.major.width": line_width, "ytick.major.width": line_width,
+        "axes.unicode_minus": True, "path.simplify": False,
+    })
