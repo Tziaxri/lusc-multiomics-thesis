@@ -1,0 +1,178 @@
+[
+  {
+    "key": "bulk",
+    "sha256": "20f66a8491ddad4554bf813bde86a7964b8c7d504772787f3b68d6716f9976f4",
+    "figure_or_artwork": "1",
+    "licence_or_status": "CC BY 4.0",
+    "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2018.00430/full#F1",
+    "doi": "10.3389/fonc.2018.00430",
+    "owner_or_terms": "© 2018 Finotello and Eduati",
+    "existing_changes": "PNG instead of WebP. No panel changes seen."
+  },
+  {
+    "key": "tcga",
+    "sha256": "b5e2d3c6f12c61caa278de32e6b5ed1721f995183fb6ac703c07a3dc7f9b65b3",
+    "figure_or_artwork": "2",
+    "licence_or_status": "CC BY-NC-SA 3.0",
+    "rights_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "source_url": "https://www.nature.com/articles/nature11404/figures/2",
+    "doi": "10.1038/nature11404",
+    "owner_or_terms": "© 2012 Macmillan Publishers Limited",
+    "existing_changes": "Page crop, x 334–3589 and y 461–1856 px. Surrounding text and caption removed. Both diagrams and legend retained."
+  },
+  {
+    "key": "integration",
+    "sha256": "6154a8007d71fc2b24b0673874ffdfc58158f2dae9e3a9277e9bc0262588f3ff",
+    "figure_or_artwork": "2",
+    "licence_or_status": "CC BY 4.0",
+    "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://link.springer.com/article/10.1186/s13040-024-00391-z/figures/2",
+    "doi": "10.1186/s13040-024-00391-z",
+    "owner_or_terms": "© The Author(s) 2024",
+    "existing_changes": "Artwork unchanged. Supply own caption."
+  },
+  {
+    "key": "jdr-original",
+    "sha256": "98bed16cc8a3a58145f30a48883b62406f4d9f596ef09204b66022c52716c387",
+    "figure_or_artwork": "1 A–B",
+    "licence_or_status": "CC BY 4.0",
+    "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://www.nature.com/articles/s41467-020-20430-7/figures/1",
+    "doi": "10.1038/s41467-020-20430-7",
+    "owner_or_terms": "© The Author(s) 2021",
+    "existing_changes": "Artwork unchanged. Supply own caption."
+  },
+  {
+    "key": "jdr",
+    "sha256": "9b9e99e412167f65608c13fbd991ffa04d4665ebe0a7f08e06f5bbd7b5998192",
+    "figure_or_artwork": "1 A–B",
+    "licence_or_status": "CC BY 4.0",
+    "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://www.nature.com/articles/s41467-020-20430-7/figures/1",
+    "doi": "10.1038/s41467-020-20430-7",
+    "owner_or_terms": "© The Author(s) 2021",
+    "existing_changes": "Extracted from a JPEG stream and stored as PNG."
+  },
+  {
+    "key": "progeny",
+    "sha256": "c4b14360670aa8f856ba71247a3a83d98a9cfa0d1f388d80d87c5bd5d2918826",
+    "figure_or_artwork": "1 a–c",
+    "licence_or_status": "CC BY 4.0",
+    "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://www.nature.com/articles/s41467-017-02391-6/figures/1",
+    "doi": "10.1038/s41467-017-02391-6",
+    "owner_or_terms": "© The Author(s) 2017 and separately credited Wikimedia contributors",
+    "existing_changes": "Artwork unchanged. Supply own caption."
+  },
+  {
+    "key": "estimate",
+    "sha256": "dd1f46e191501322f7a5d1fb715760727b7095bb9f5201ea1d40e5833dcaf402",
+    "figure_or_artwork": "1",
+    "licence_or_status": "CC BY-NC-SA 3.0",
+    "rights_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "source_url": "https://www.nature.com/articles/ncomms3612/figures/1",
+    "doi": "10.1038/ncomms3612",
+    "owner_or_terms": "© 2013 Macmillan Publishers Limited",
+    "existing_changes": "Page crop, x 706–4252 and y 3256–5955 px. Surrounding text and caption removed. Diagram retained."
+  },
+  {
+    "key": "mofa",
+    "sha256": "5347d422f4dd5b142a8915d3747e7adf3ef4a13b69f0ed244d95ca862a59a49f",
+    "figure_or_artwork": "1 A–B",
+    "licence_or_status": "CC BY 4.0",
+    "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://link.springer.com/article/10.15252/msb.20178124/figures/1",
+    "doi": "10.15252/msb.20178124",
+    "owner_or_terms": "© 2018 The Authors",
+    "existing_changes": "Artwork unchanged. Supply own caption."
+  },
+  {
+    "key": "mogonet",
+    "sha256": "29b5f548bc9b047bd92bafaa8380389e653a041bf93a44b08d9d88d535bb1815",
+    "figure_or_artwork": "1",
+    "licence_or_status": "CC BY 4.0",
+    "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://www.nature.com/articles/s41467-021-23774-w/figures/1",
+    "doi": "10.1038/s41467-021-23774-w",
+    "owner_or_terms": "© The Author(s) 2021",
+    "existing_changes": "Artwork unchanged. Supply own caption."
+  },
+  {
+    "key": "luca",
+    "sha256": "7f7ecc12810593547ba358ae60d19fee6c7ee9e467675a813002e100eff499b1",
+    "figure_or_artwork": "1 A–G",
+    "licence_or_status": "CC BY 4.0",
+    "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9767679/figure/fig1/",
+    "doi": "10.1016/j.ccell.2022.10.008",
+    "owner_or_terms": "© 2022 The Authors",
+    "existing_changes": "PDF clip. Page margins and caption removed. All seven panels retained."
+  },
+  {
+    "key": "partipy",
+    "sha256": "52a3b51bca2aa568a45142e06cb481b06285c02b2d4ae4ad851f94b1d853be0c",
+    "figure_or_artwork": "1",
+    "licence_or_status": "CC BY 3.0 IGO",
+    "rights_url": "https://creativecommons.org/licenses/by/3.0/igo/",
+    "source_url": "https://link.springer.com/article/10.1038/s44320-026-00209-6/figures/1",
+    "doi": "10.1038/s44320-026-00209-6",
+    "owner_or_terms": "© European Molecular Biology Laboratory and the Authors 2026",
+    "existing_changes": "Artwork unchanged. Supply own caption."
+  },
+  {
+    "key": "mlm",
+    "sha256": "07c9cb43f0f71e92ab1d401dc1aa4daf2603f55a811963cc535a01b6839ce28d",
+    "figure_or_artwork": "docs/_static/images/mlm.png",
+    "licence_or_status": "BSD 3-Clause",
+    "rights_url": "https://github.com/scverse/decoupler/blob/48ecbcee73d2eeb6701a902ce79299f24212ec39/LICENSE",
+    "source_url": "https://github.com/scverse/decoupler/blob/48ecbcee73d2eeb6701a902ce79299f24212ec39/docs/_static/images/mlm.png",
+    "doi": "10.1093/bioadv/vbac016",
+    "owner_or_terms": "Copyright (c) 2025, Pau Badia i Mompel",
+    "existing_changes": "Artwork unchanged. Supply own caption."
+  },
+  {
+    "key": "mogonet-code",
+    "sha256": "98bc14ba68038383eb974d8d05ad0c6dfbdcb8b7e3e4f5e064769e637e4deb6f",
+    "figure_or_artwork": "MOGONET.png",
+    "licence_or_status": "MIT",
+    "rights_url": "https://github.com/txWang/MOGONET/blob/9ed714f5c6f3e5a30178202e5d09d763fce67398/LICENSE",
+    "source_url": "https://github.com/txWang/MOGONET/blob/9ed714f5c6f3e5a30178202e5d09d763fce67398/MOGONET.png",
+    "doi": "10.1038/s41467-021-23774-w",
+    "owner_or_terms": "Copyright (c) 2021 txWang",
+    "existing_changes": "Artwork unchanged. Supply own caption."
+  },
+  {
+    "key": "mofa-code",
+    "sha256": "d7e01c9fdee2a1e4303e007f40ce69103d3bda84ab5a67422d996ff20c0687ce",
+    "figure_or_artwork": "images/mofa_overview.png",
+    "licence_or_status": "No standalone image licence identified",
+    "rights_url": "https://github.com/bioFAM/MOFA2/tree/e7c31c44636bf69267bec05ed60a52da31659f54",
+    "source_url": "https://github.com/bioFAM/MOFA2/blob/e7c31c44636bf69267bec05ed60a52da31659f54/images/mofa_overview.png",
+    "doi": "10.1186/s13059-020-02015-1",
+    "owner_or_terms": "bioFAM MOFA2 website, commit by rargelaguet",
+    "existing_changes": "Artwork unchanged. Supply own caption."
+  },
+  {
+    "key": "mofaplus",
+    "sha256": "a65d76bfdca6df152182b3529a4705730428657b1bcab4a2fa37d0bda7e77373",
+    "figure_or_artwork": "1 a–b",
+    "licence_or_status": "CC BY 4.0",
+    "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://link.springer.com/article/10.1186/s13059-020-02015-1/figures/1",
+    "doi": "10.1186/s13059-020-02015-1",
+    "owner_or_terms": "© The Author(s) 2020",
+    "existing_changes": "Artwork unchanged. Supply own caption."
+  },
+  {
+    "key": "nsclc",
+    "sha256": "4d5178802342d1c35878bea60bb82a280dfa354983ee8647aa6688a8755c768d",
+    "figure_or_artwork": "1 A–I",
+    "licence_or_status": "CC BY 4.0",
+    "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://www.nature.com/articles/s41467-024-48700-8/figures/1",
+    "doi": "10.1038/s41467-024-48700-8",
+    "owner_or_terms": "© The Author(s) 2024",
+    "existing_changes": "Artwork unchanged. Supply own caption."
+  }
+]

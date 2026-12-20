@@ -1,3 +1,4 @@
+# Historical v7 replay only. For new analyses use workflow/v116/feature_sets.py for complete BH families.
 """Biomarkers of the NRF2-status classifiers and their overlap with MOFA2 (thesis v11, Chapter 5).
 
 MOGONET (3 views): feature-ablation importance per outer test set (importance_r*_f*.tsv), averaged over all test sets with

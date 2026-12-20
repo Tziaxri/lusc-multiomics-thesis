@@ -38,6 +38,8 @@ from sklearn.linear_model import LogisticRegression
 TARGETS = ["GCLC", "GCLM", "SLC7A11", "TXN", "TXNRD1", "SRXN1", "G6PD", "PGD", "TKT", "TALDO1", "ME1",
            "NQO1", "AKR1C1", "AKR1C2", "AKR1C3", "AKR1B10", "ABCC1", "ABCC2", "ABCC3"]
 R = pd.read_csv(os.path.join(D, "rna_log2rsem.tsv.gz"), sep="\t", index_col=0); R = R[[g for g in TARGETS if g in R.columns]].loc[lab.index]
+if list(R.columns) != TARGETS:
+    raise ValueError("The fixed reference requires all 19 target genes")
 for (r, k), ff in folds.groupby(["repeat", "outer_fold"]):
     tr = ff[ff.set == "train"].patient; te = ff[ff.set == "test"].patient
     mu, sd = R.loc[tr].mean(), R.loc[tr].std()
@@ -57,7 +59,7 @@ def met(x):
     yp = (x.p >= 0.5).astype(int)
     return pd.Series({"AUROC": roc_auc_score(x.y, x.p), "AUPRC": average_precision_score(x.y, x.p),
                       "F1": f1_score(x.y, yp, zero_division=0), "BalAcc": balanced_accuracy_score(x.y, yp)})
-F = P.groupby(["model", "repeat", "outer_fold"]).apply(met).reset_index()
+F = P.groupby(["model", "repeat", "outer_fold"])[["y", "p"]].apply(met).reset_index()
 F.to_csv(os.path.join(O, "benchmark_fold_metrics.tsv"), sep="\t", index=False)
 nfold = F.groupby("model").size()
 S = F.groupby("model")[["AUROC", "AUPRC", "F1", "BalAcc"]].agg(["mean", "std"])

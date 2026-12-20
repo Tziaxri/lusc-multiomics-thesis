@@ -124,20 +124,6 @@ def figure_letter(fig, letter, x=0.005, y=0.995, size=None):
              va="top", ha="left")
 
 
-def embed_axes(ax, xlab="PC1", ylab="PC2"):
-    """Dimensionality-reduction convention: no ticks, corner arrow pair."""
-    ax.set_xticks([]); ax.set_yticks([])
-    for sp in ("left", "bottom"):
-        ax.spines[sp].set_visible(False)
-    ax.annotate("", xy=(0.17, 0.02), xytext=(0.02, 0.02), xycoords="axes fraction",
-                arrowprops=dict(arrowstyle="->", lw=0.7, color="black"))
-    ax.annotate("", xy=(0.02, 0.17), xytext=(0.02, 0.02), xycoords="axes fraction",
-                arrowprops=dict(arrowstyle="->", lw=0.7, color="black"))
-    ax.text(0.185, 0.02, xlab, transform=ax.transAxes, fontsize=TICK, va="center", ha="left")
-    ax.text(0.02, 0.185, ylab, transform=ax.transAxes, fontsize=TICK, va="bottom",
-            ha="left", rotation=90)
-
-
 def log_axis(ax, which="x", ticks=(0.5, 1, 2, 4)):
     """Log axis with human-readable ticks and no minor labels (figure-style 3.3)."""
     from matplotlib.ticker import NullFormatter
@@ -170,11 +156,6 @@ def inset_colorbar(fig, im, ax, label, rect=(1.015, 0.0, 0.020, 0.30), ticks=Non
     cb.ax.tick_params(labelsize=TICK, length=1.8, width=0.5)
     cb.outline.set_linewidth(0.4)
     return cb
-
-
-def panel_letter(ax, letter, dx=-0.085, dy=1.06, size=None):
-    ax.text(dx, dy, letter, transform=ax.transAxes, fontsize=size or (BASE + 2),
-            fontweight="bold", va="top", ha="left")
 
 
 def embed_axes(ax, xlab="PC1", ylab="PC2"):
@@ -225,3 +206,115 @@ def bbox_report(fig):
     out += [(t.get_text(), "spine") for t, bt in texts for s, bs in spines
             if bt.overlaps(bs) and t not in tickl.get(s.axes, set())]
     return out
+
+
+# Artboard measurements use mm throughout. No tight crop or global rescaling
+# of individual panels. The SVG keeps text editable. The PDF embeds TrueType.
+ARTBOARDS = {"thesis": (155, 600), "nature": (183, 600),
+             "science": (184, 600), "bioinformatics": (178, 1200)}
+
+
+def article_style(profile="thesis"):
+    width, dpi = ARTBOARDS[profile]
+    apply_style((8.5, 7.6, 7.4))
+    mpl.rcParams.update({
+        "figure.dpi": 120, "savefig.dpi": dpi, "savefig.bbox": None,
+        "pdf.fonttype": 42, "ps.fonttype": 42, "svg.fonttype": "none",
+        "svg.hashsalt": "lusc-v116", "font.sans-serif": ["Liberation Sans", "DejaVu Sans"],
+        "mathtext.fontset": "dejavusans", "axes.edgecolor": "#677889",
+        "axes.labelcolor": "#162e44", "axes.labelpad": 2.8,
+        "text.color": "#162e44", "axes.linewidth": .65,
+        "xtick.color": "#253d53", "ytick.color": "#253d53",
+        "xtick.major.pad": 2.3, "ytick.major.pad": 2.3,
+        "grid.color": "#d9e2e8", "grid.linewidth": .5,
+        "legend.handlelength": 1.65, "axes.axisbelow": True,
+    })
+    return width, dpi
+
+
+def artboard_report(fig, tolerance_pt=.5):
+    """Report out-of-bounds text and label collisions on the final artboard."""
+    from itertools import combinations
+    fig.canvas.draw()
+    renderer = fig.canvas.get_renderer()
+    tolerance = tolerance_pt * fig.dpi / 72
+    labels = []
+    issues = []
+    # Matplotlib constructs surplus tick labels outside the current view.
+    # Only labels actually drawn by the axis can overlap printed content.
+    excluded = set()
+    for ax in fig.axes:
+        for axis in (ax.xaxis, ax.yaxis):
+            lim = sorted(axis.get_view_interval())
+            for tick in axis.get_major_ticks() + axis.get_minor_ticks():
+                if (not ax.axison or not axis.get_visible() or
+                        not lim[0] - 1e-10 <= tick.get_loc() <= lim[1] + 1e-10):
+                    excluded.update([tick.label1, tick.label2])
+    for item in fig.findobj(mpl.text.Text):
+        if item in excluded:
+            continue
+        if not item.get_visible() or not item.get_text().strip():
+            continue
+        if item.axes is not None and not item.axes.get_visible():
+            continue
+        box = item.get_window_extent(renderer)
+        if box.width < 1 or box.height < 1:
+            continue
+        # Hidden tick labels in a suppressed axis do not print.
+        if box.x0 == 0 and box.y0 == 0 and not item.get_position()[0]:
+            continue
+        if (box.x0 < -tolerance or box.x1 > fig.bbox.width + tolerance or
+                box.y0 < -tolerance or box.y1 > fig.bbox.height + tolerance):
+            issues.append(["edge", item.get_text()])
+        labels.append((item.get_text(), box))
+    for (a, u), (b, v) in combinations(labels, 2):
+        if (min(u.x1, v.x1) - max(u.x0, v.x0) > tolerance and
+                min(u.y1, v.y1) - max(u.y0, v.y0) > tolerance):
+            issues.append(["overlap", a, b])
+    return issues
+
+
+# The publication edition adjusts the actual artists for each physical width.
+# The historical profile and its geometry above stay reproducible.
+PRINT_PROFILES = {
+    # width in mm, raster dpi, text scale, upper bound on text in points, panel pt
+    "thesis": (155, 600, 1.0, 10.0, 10.0),
+    "nature": (183, 600, .83, 7.0, 7.0),
+    "communications": (180, 600, .97, 8.5, 8.5),
+    "science": (184, 600, .94, 8.5, 8.5),
+    "bioinformatics": (178, 1200, 1.0, 9.0, 9.0),
+}
+
+
+def journal_style(profile="thesis"):
+    """Local printing context for the publication renderer."""
+    _, dpi, scale, cap, _ = PRINT_PROFILES[profile]
+    line_width = 1.0 if profile == "communications" else .62
+    return mpl.rc_context(rc={
+        "figure.dpi": 240, "savefig.dpi": dpi, "savefig.bbox": None,
+        "figure.facecolor": "white", "axes.facecolor": "white",
+        "savefig.facecolor": "white", "savefig.transparent": False,
+        "font.family": "sans-serif", "font.sans-serif": ["Liberation Sans", "DejaVu Sans"],
+        "font.size": min(8.1 * scale, cap), "text.color": "#171b20",
+        "pdf.fonttype": 42, "ps.fonttype": 42, "svg.fonttype": "none",
+        "svg.hashsalt": "lusc-publication", "mathtext.fontset": "dejavusans",
+        "axes.linewidth": line_width, "axes.edgecolor": "#30353a",
+        "axes.labelsize": min(8.0 * scale, cap), "axes.labelcolor": "#171b20",
+        "axes.labelpad": 2.4, "axes.spines.top": False, "axes.spines.right": False,
+        "axes.axisbelow": True, "axes.grid": False,
+        "axes.titleweight": "normal", "axes.titlesize": min(8.2 * scale, cap),
+        "lines.linewidth": 1.03, "lines.solid_capstyle": "round",
+        "lines.solid_joinstyle": "round", "patch.linewidth": .52,
+        "legend.frameon": False, "legend.fontsize": 7.45 * scale,
+        "legend.handlelength": 1.35, "legend.columnspacing": 1.3,
+        "legend.handletextpad": .42, "legend.labelspacing": .42,
+        "legend.borderaxespad": .3, "legend.borderpad": .12,
+        "grid.linewidth": .42, "grid.color": "#dfe3e6", "grid.linestyle": "-",
+        "xtick.labelsize": 7.3 * scale, "ytick.labelsize": 7.3 * scale,
+        "xtick.color": "#202427", "ytick.color": "#202427",
+        "xtick.direction": "out", "ytick.direction": "out",
+        "xtick.major.size": 2.5, "ytick.major.size": 2.5,
+        "xtick.major.pad": 2.0, "ytick.major.pad": 2.0,
+        "xtick.major.width": line_width, "ytick.major.width": line_width,
+        "axes.unicode_minus": True, "path.simplify": False,
+    })

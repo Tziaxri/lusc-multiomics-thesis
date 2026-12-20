@@ -1,3 +1,4 @@
+# Historical v7 replay only. For new analyses use workflow/v116/mirna.py for matched Spearman denominators.
 """MicroRNA-target analysis (thesis v11, Chapter 3).
 Targets: miRDB predictions (MSigDB C3 MIR:MIRDB; stage s33a), mapped from mature-microRNA set names to precursors by family and,
 where given, precursor number; both arms are pooled. For every differentially abundant precursor (paired limma, FDR < 0.05,

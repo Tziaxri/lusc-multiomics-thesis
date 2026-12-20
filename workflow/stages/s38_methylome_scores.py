@@ -1,3 +1,4 @@
+# Historical v7 replay only. For new analyses use workflow/v116/landscape.py for control-free summaries.
 """Per-sample methylome summaries (thesis v11.3) for all methylation-profiled eligible tumours and normals.
 island_hyper: mean beta of CpG-island CpGs that gained methylation in tumours (paired DMPs, FDR < 0.05, delta beta >= 0.2);
 opensea_hypo: mean beta of open-sea CpGs that lost methylation (FDR < 0.05, delta beta <= -0.2). Both sets come from the 40-pair

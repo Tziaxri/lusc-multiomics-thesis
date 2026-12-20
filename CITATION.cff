@@ -1,13 +1,12 @@
 cff-version: 1.2.0
-title: "Multi-omics integration of TCGA lung squamous cell carcinoma: MOFA2 factors and the KEAP1-NRF2-CUL3 axis (MSc thesis code, v7)"
+title: "Multi-omics integration of TCGA lung squamous cell carcinoma: MOFA2 factors and the KEAP1-NRF2-CUL3 axis (analysis for MSc thesis v11.6)"
 message: If you use this code or its results, please cite the thesis and this repository.
 type: software
 authors:
   - family-names: Tziastas
     given-names: Christos
     affiliation: "MSc Applied Bioinformatics, Aristotle University of Thessaloniki"
-version: "7.0"
-date-released: "2026-12-14"
+repository-code: "https://github.com/Tziaxri/lusc-multiomics-thesis"
 license: MIT
 keywords:
   - lung squamous cell carcinoma

@@ -11,6 +11,10 @@ from scipy.stats import fisher_exact, mannwhitneyu, spearmanr
 from statsmodels.stats.multitest import multipletests
 DMP, ANN, D, O = sys.argv[1:5]; os.makedirs(O, exist_ok=True)
 d = pd.read_csv(DMP, index_col=0); A = pd.read_csv(ANN, sep="\t").set_index("cpg")
+if "--require-annotation" in sys.argv:
+    if (not d.index.is_unique or not A.index.is_unique or not d.index.isin(A.index).all()
+            or not d.index.str.fullmatch(r"cg[0-9]+").all()):
+        raise ValueError("Every tested position must be an annotated CpG")
 d = d.join(A[["Relation_to_Island", "UCSC_RefGene_Group", "UCSC_RefGene_Name"]], how="left")
 d["dir"] = np.where((d["adj.P.Val"] < 0.05) & (d.delta_beta >= 0.2), "gained", np.where((d["adj.P.Val"] < 0.05) & (d.delta_beta <= -0.2), "lost", "ns"))
 isl = d.Relation_to_Island.fillna("OpenSea").replace({"N_Shore": "Shore", "S_Shore": "Shore", "N_Shelf": "Shelf", "S_Shelf": "Shelf", "": "OpenSea"})

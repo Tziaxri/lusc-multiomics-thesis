@@ -19,7 +19,7 @@ for v, f in files.items():
     X = X.loc[lab.index]
     if v == "rna": X = X.drop(columns=[g for g in ("NFE2L2", "KEAP1", "CUL3") if g in X.columns])
     assert X.notna().all().all()
-    X.to_csv(os.path.join(O, f), sep="\t", compression="gzip"); print(v, X.shape)
+    X.to_csv(os.path.join(O, f), sep="\t", compression={"method": "gzip", "mtime": 0}); print(v, X.shape)
 lab.rename("nrf2").to_frame().to_csv(os.path.join(O, "labels.tsv"), sep="\t")
 rows = []
 for rep in range(1, 6):

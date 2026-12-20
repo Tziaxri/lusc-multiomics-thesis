@@ -1,5 +1,5 @@
-# Stage 46 (code v7) - redundancy-reduced GO:BP themes (defence backup; not a thesis claim).
-# The 1,391 GO:BP sets with FDR < 0.05 in the paired tumour-normal fgsea ranking overlap heavily. Terms are clustered by
+# Stage 46. Group the significant GO terms supplied by each analysis revision.
+# The number of terms is computed from the current input. Terms are clustered by
 # semantic similarity (simplifyEnrichment::GO_similarity, Sim_XGraSM_2013, org.Hs.eg.db annotation) with binary cut
 # (Gu & Hubschmann 2022), overall and separately for up- and down-regulated terms; factor-level GO:BP sets
 # (FDR < 0.05, |NES| >= 2; factors 1, 2, 3, 4, 5, 6, 8, 9, 13) are grouped the same way. Seed 2026.
@@ -35,7 +35,20 @@ set.seed(2026); clf <- binary_cut(Sf)
 m <- merge(data.table(go_id = rownames(Sf), cluster = paste0("T", as.integer(clf))), id_map, by = "go_id")
 efm <- merge(ef[ranking %in% fsel, .(pathway, ranking, NES, padj)], m, by = "pathway")
 lab <- efm[, .(rep_term = tolower(gsub("_", " ", sub("^GOBP_", "", pathway[which.max(abs(NES))]))), n_terms = uniqueN(pathway)), by = cluster]
-hm <- merge(efm[, .(median_NES = median(NES), frac_sig = mean(padj < 0.05 & abs(NES) >= 2)), by = .(cluster, ranking)], lab, by = "cluster")
+if ("simple_draws" %in% names(ef)) {
+  # All eligible terms remain in the denominator of the discovery fraction.
+  # A non-estimable tail gives no direction and cannot enter a median.
+  hm <- merge(efm[, .(median_NES = if (any(is.finite(NES))) median(NES, na.rm = TRUE) else NA_real_,
+                       finite = sum(is.finite(NES)), unavailable = sum(!is.finite(NES)),
+                       frac_sig = sum(padj < 0.05 & abs(NES) >= 2, na.rm = TRUE) / .N),
+                   by = .(cluster, ranking)], lab, by = "cluster")
+  fwrite(data.table(go_id = setdiff(idf, rownames(Sf))),
+         file.path(O, "unclustered_factor_terms.tsv"), sep = "\t")
+  fwrite(data.table(go_id = setdiff(sig$go_id, rownames(S))),
+         file.path(O, "unclustered_de_terms.tsv"), sep = "\t")
+} else {
+  hm <- merge(efm[, .(median_NES = median(NES), frac_sig = mean(padj < 0.05 & abs(NES) >= 2)), by = .(cluster, ranking)], lab, by = "cluster")
+}
 fwrite(hm, file.path(O, "go_themes_factors.tsv"), sep = "\t")
 cat("DE GO:BP terms", nrow(terms), "| clusters", uniqueN(terms$cluster), "| >=5 terms", sum(table(terms$cluster) >= 5),
     "| up clusters", dirs[direction == "up", .N], "(>=5:", dirs[direction == "up" & n_terms >= 5, .N], ") down clusters", dirs[direction == "down", .N],

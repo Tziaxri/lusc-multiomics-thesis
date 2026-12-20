@@ -1,6 +1,8 @@
-"""NRF2-status benchmark (thesis v11, Chapter 5): a, AUROC and b, AUPRC on each of the 25 outer test sets with mean +/- SD;
-c, ROC curves of the mean out-of-fold probability per tumour; d, paired AUROC difference to the RNA elastic net with the
-corrected resampled-t 95% CI (Nadeau and Bengio 2003).
+"""Historical six-panel NRF2-status benchmark.
+a, AUROC, and b, average precision across 25 outer folds with mean and SD.
+c and d, ROC and precision–recall for each person's mean out-of-fold score.
+e, paired AUROC differences against RNA elastic net with corrected 95% CIs.
+f, probabilities below 0.01, between 0.01 and 0.99 inclusive and above 0.99.
 Inputs: bench_eval/benchmark_fold_metrics.tsv, benchmark_metrics.tsv, benchmark_predictions.tsv.
 Usage: python fig_nrf2_benchmark.py <bench_eval_dir> <out_dir>"""
 import re, sys, os
@@ -14,7 +16,7 @@ E, OD = sys.argv[1:3]
 apply_style(sizes=(8, 7, 6))
 F = pd.read_csv(os.path.join(E, "benchmark_fold_metrics.tsv"), sep="\t")
 S = pd.read_csv(os.path.join(E, "benchmark_metrics.tsv"), sep="\t", index_col=0)
-TSN = next((m for m in S.index if m.startswith("Target score")), "Target score")   # v7: gene count comes from s27
+TSN = next(m for m in S.index if m.startswith("Target score"))   # v7: gene count comes from s27
 P = pd.read_csv(os.path.join(E, "benchmark_predictions.tsv"), sep="\t")
 P = P[~P.model.str.endswith(" single")]; F = F[~F.model.str.endswith(" single")]
 ORDER = ["Elastic net (3 views)", "Elastic net (RNA)", "Elastic net (methylation)", "Elastic net (microRNA)",
