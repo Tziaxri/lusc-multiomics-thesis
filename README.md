@@ -1,6 +1,6 @@
 # Multi-omic integration of lung squamous cell carcinoma
 
-This repository contains the analysis for thesis v11.6. It studies bulk TCGA-LUSC specimens at three levels.
+This repository contains the analysis for thesis v11.6 and the v11.7 figure workflow. It studies bulk TCGA-LUSC specimens at three levels.
 
 * How do the RNA, DNA methylation and microRNA profiles change between tumours and adjacent tissue from the same person?
 * Which sources of variation recur across fitted MOFA2 models? What do the scores tell us about tissue composition, clinical characteristics and follow-up?
@@ -29,7 +29,20 @@ The first command checks the archived inputs with the Python standard library. T
 | [Latent analysis notes](workflow/v116/latent_keys) | Transformation and identifier choices, archived fit and optional verification |
 | [Classifier implementations](workflow/benchmark) | Original training code and reproducible seeded sensitivity analysis |
 | [Figures](workflow/figures/render_v116.py), [style](src/lusc/figstyle.py), [tables](workflow/v116/tables.py) | Vector, raster and tabular outputs with data provenance |
+| [Publication figures](workflow/figures/publication), [R panels](workflow/R/publication_panels.R), [methods](docs/FIGURE_METHODS.md) | 34 study figures and an optional standalone overview, linked to the papers’ source code |
 | [Release tests](tests), [reviewed quantities](config/v116_expectations.tsv) | Tests of numerical values, source selection, statistical behaviour and rendering |
+
+## Reproduce the publication figures
+
+After the analysis, follow the [print and environment guide](docs/FIGURE_REPRODUCTION.md). The full set uses Matplotlib, ggplot2 and ComplexHeatmap. The optional overview can be drawn from the completed analysis tables with Python alone.
+
+```bash
+bash run_v117_figures.sh thesis
+bash run_v117_figures.sh all
+bash run_v117_figures.sh overview
+```
+
+These commands create separate local directories. The full set provides thesis and journal layouts for Nature, Nature Communications, Science and Bioinformatics. It preserves the analysis estimates and checks identical data across sizes. The [methods guide](docs/FIGURE_METHODS.md) distinguishes native package calls, reimplemented visual methods and original drawings. Each export records the input digests, code path, panel titles, descriptions and graphic checksums. The [source checker](tools/check_figure_sources.py) identifies previously obtained public code and artwork locally. The repository excludes the manuscript, third-party illustrations and private plot inputs.
 
 ## Reading the results
 
@@ -47,4 +60,4 @@ The upstream MOFA2 solution, its multi-start summaries, the clinical harmonisati
 
 ## Licence and attribution
 
-The [MIT licence](LICENSE) applies to the project code. Source data, annotation packages, archived software and third-party materials retain their own terms. See [CITATION.cff](CITATION.cff) for attribution and include the exact Git revision when reporting a result. The v11.6 figures are generated from data and original schematics. [Earlier figure credits](docs/FIGURE_CREDITS.txt) concern the historical pipeline.
+The [MIT licence](LICENSE) applies to the project code. Source data, annotation packages, archived software and third-party materials retain their own terms. See [CITATION.cff](CITATION.cff) for attribution and include the exact Git revision when reporting a result. Both figure workflows generate the study plots and original schematics. [Artwork provenance](config/v117_reference_art.json) identifies separately sourced literature figures and their individual terms. [Earlier figure credits](docs/FIGURE_CREDITS.txt) concern the historical pipeline.

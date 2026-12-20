@@ -12,6 +12,10 @@ The analysis repository has `src/lusc` for shared code, `workflow/stages` and `w
 
 Use `tools/install_research_skills.py` with PyYAML to install the pinned local protocols in `.agents/skills`. Read applicable SKILL.md files directly when the runtime does not list them. Use cancer-multiomics for cohort and assay checks, multiomics-integration for view alignment and factor interpretation, survival-analysis for endpoints and Cox diagnostics, scientific-critical-thinking for appraisal, citation-management for reference verification, scientific-writing for prose and scientific-visualization for figures. Adapt examples to the actual normalised data and model. Inspect scripts before execution. Keep unpublished research and individual-level information local. Never send these to external APIs. Public literature lookups should use public bibliographic identifiers.
 
+## Publication figures
+
+For the additional v11.7 graphics use `docs/FIGURE_REPRODUCTION.md`, `docs/FIGURE_METHODS.md` and `run_v117_figures.sh` after the analysis. Keep the 141 input digests and plot provenance under review. Prepared records, local paths and assets stay outside version control. Check the five print sizes and the optional overview independently. Treat differences in data, statistical summaries and rendering as separate issues. Keep credit for publisher images distinct from the methods adapted from the papers’ software.
+
 ## Scientific checks
 
 * Resolve primary tumours and adjacent tissue separately. Distinguish aliquots, samples and patients. Report the union, treatment exclusions, assay overlap, label availability and endpoint-specific complete cases. Rebuild joins and check uniqueness. Each analysis states its own inclusion criteria and missingness.
