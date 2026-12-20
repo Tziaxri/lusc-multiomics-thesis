@@ -1,0 +1,215 @@
+{
+  "mfdata": {
+    "repo": "bioFAM/MOFA2",
+    "path": "R/plot_data.R",
+    "ref": "0d07f924e7a38286c3d5a967adf546de8cf3d1ef",
+    "sha": "b9c84594e7528439b8f117b536a74103f11947e9"
+  },
+  "mfvar": {
+    "repo": "bioFAM/MOFA2",
+    "path": "R/calculate_variance_explained.R",
+    "ref": "0d07f924e7a38286c3d5a967adf546de8cf3d1ef",
+    "sha": "335a217e237e4a34f9a8d7e9c72d5890b560e27b"
+  },
+  "mfw": {
+    "repo": "bioFAM/MOFA2",
+    "path": "R/plot_weights.R",
+    "ref": "0d07f924e7a38286c3d5a967adf546de8cf3d1ef",
+    "sha": "b47bdc734eaa8094f0b90e25b95735fe84c8a4a9"
+  },
+  "onc": {
+    "repo": "jokergoo/ComplexHeatmap",
+    "path": "R/oncoPrint.R",
+    "ref": "931d04cbe54b11baf1538e977f42cf7185371391",
+    "sha": "66569615f770f4b9f367ec89d21c07d19433a65e"
+  },
+  "lollipop": {
+    "repo": "PoisonAlien/maftools",
+    "path": "R/lollipopPlot.R",
+    "ref": "015a4cf8c69ba89a55a3fdcea911421509e9a198",
+    "sha": "58b698049f836218a44425c453a839f022a1b208"
+  },
+  "prg": {
+    "repo": "saezlab/progeny",
+    "path": "vignettes/progeny.Rmd",
+    "ref": "9a19a3b641ef4c1c8dd9cb7959bd71d4dcf8c908",
+    "sha": "406352a73378661bd28a526d19fa8da125919ec9"
+  },
+  "km": {
+    "repo": "kassambara/survminer",
+    "path": "R/ggsurvplot_core.R",
+    "ref": "86c3aa209b3a7c4689ee731051d1af152930267a",
+    "sha": "97c7facb62d31605a875cecb5dbd2b2a721bc4d4"
+  },
+  "fgs": {
+    "repo": "alserglab/fgsea",
+    "path": "R/plot.R",
+    "ref": "6c18605014b18e3504ea3a56f29d7765befefb52",
+    "sha": "465b2831bd567a5fdf4803eb19495bb5217008be"
+  },
+  "mogUtils": {
+    "repo": "txWang/MOGONET",
+    "path": "utils.py",
+    "ref": "9ed714f5c6f3e5a30178202e5d09d763fce67398",
+    "sha": "91d5c6d84084badea5c9438dc88985b7c73cfdde"
+  },
+  "mogtest": {
+    "repo": "txWang/MOGONET",
+    "path": "train_test.py",
+    "ref": "9ed714f5c6f3e5a30178202e5d09d763fce67398",
+    "sha": "297e9e550c46bed8dab0e40a16b95b535d7d5897"
+  },
+  "upmat": {
+    "repo": "hms-dbmi/UpSetR",
+    "path": "R/Matrix.R",
+    "ref": "d2dd1d9e9ffc2b3bc47509467f89f37aefe7cb93",
+    "sha": "b828672abacd39444aac57bcf34cc70bcb2d9f78"
+  },
+  "mlm": {
+    "repo": "saezlab/decoupleR",
+    "path": "R/statistic-mlm.R",
+    "ref": "9b471f1f6b1c1c1f357544f5c5ad0515ae7f43b8",
+    "sha": "73cf4402f11ba2f7abae5c07e62b7b7d6cee9596"
+  },
+  "mlmviz": {
+    "repo": "saezlab/decoupleR",
+    "path": "vignettes/pw_bk.Rmd",
+    "ref": "9b471f1f6b1c1c1f357544f5c5ad0515ae7f43b8",
+    "sha": "4971d470d578dcd1e83ef96828510559965f9ddc"
+  },
+  "luca": {
+    "repo": "icbi-lab/luca",
+    "path": "analyses/90_plots_and_comparisons/93_patient_stratification_figures.py",
+    "ref": "a3c018451850fbb50b674bb606ea7348182420cb",
+    "sha": "9603e4e32572b0f1584b269af5cbe6c1763a4fa6"
+  },
+  "mfold": {
+    "repo": "bioFAM/MOFA",
+    "path": "R/calculateVarianceExplained.R",
+    "ref": "bf7df2f84489a6659d149c61ead97dd592f4b817",
+    "sha": "f10d6f0ab96d3bec7492b7efa5457b308a111b42"
+  },
+  "limmaSA": {
+    "repo": "bioc/limma",
+    "path": "R/plots-fit.R",
+    "ref": "f1a5262ecd203a9cdc1269467c4a28932bb067bf",
+    "sha": "b0ee7aefe14a0f6e4cdfda5a304e9693da51124c"
+  },
+  "prec": {
+    "repo": "scikit-learn/scikit-learn",
+    "path": "sklearn/metrics/_plot/precision_recall_curve.py",
+    "ref": "f1a7d9c526c9aef06718ec2269e55a8e10ea5c95",
+    "sha": "e2d0601775a35d69a966f2a8aa108a55a4b7fb78"
+  },
+  "rocs": {
+    "repo": "scikit-learn/scikit-learn",
+    "path": "sklearn/metrics/_plot/roc_curve.py",
+    "ref": "f1a7d9c526c9aef06718ec2269e55a8e10ea5c95",
+    "sha": "2bd1bd43e3c21deaeaad32d9ef9cb181e3d29c1e"
+  },
+  "mind": {
+    "repo": "bioc/minfi",
+    "path": "R/qc.R",
+    "ref": "d06cf0fcb18ab59e04f733713e3e9ce59b788206",
+    "sha": "c12db14c76b1870cf59448caad378127fcb8165a"
+  },
+  "mfpl": {
+    "repo": "bioFAM/MOFA2",
+    "path": "R/plot_factors.R",
+    "ref": "0d07f924e7a38286c3d5a967adf546de8cf3d1ef",
+    "sha": "1464e7be1dfe957d7a85bdbce429fa08cc0c5882"
+  },
+  "svfit": {
+    "repo": "therneau/survival",
+    "path": "R/survfitKM.R",
+    "ref": "360e9bed7292fd86b5934d9d5279d76817aedbaf",
+    "sha": "5e619b8ef9f9d9504c0f08ebad4b21c1fad6e0ac"
+  },
+  "limmaMA": {
+    "repo": "bioc/limma",
+    "path": "R/plots-ma.R",
+    "ref": "f1a5262ecd203a9cdc1269467c4a28932bb067bf",
+    "sha": "6b8c7d926e68e0f6d1a95bab75027841481f359b"
+  },
+  "momixrd": {
+    "repo": "cantinilab/momix-notebook",
+    "path": "README.md",
+    "ref": "628fcfde5e1cd3ab69d323b4be9232e480f42d31",
+    "sha": "c7f4937789b114fc4a6eb66ce635b688232af74b"
+  },
+  "decls": {
+    "repo": "scverse/decoupler",
+    "path": "LICENSE",
+    "ref": "48ecbcee73d2eeb6701a902ce79299f24212ec39",
+    "sha": "fe7a05af7514b630d2acf81c3f1fb9b86c142751"
+  },
+  "decpyl": {
+    "repo": "scverse/decoupler",
+    "path": "src/decoupler/mt/_mlm.py",
+    "ref": "48ecbcee73d2eeb6701a902ce79299f24212ec39",
+    "sha": "38246166a7fff35a093fccb823d2aa8f57f0e76a"
+  },
+  "momixr": {
+    "repo": "cantinilab/momix-notebook",
+    "path": "scripts/runfactorization.R",
+    "ref": "628fcfde5e1cd3ab69d323b4be9232e480f42d31",
+    "sha": "de9160f310b6864f1889d98f7f89307aef9511f3"
+  },
+  "moglic": {
+    "repo": "txWang/MOGONET",
+    "path": "LICENSE",
+    "ref": "9ed714f5c6f3e5a30178202e5d09d763fce67398",
+    "sha": "4d22040a5d4a6f78de06faf8f739ec5ae2c5d783"
+  },
+  "mfdesc": {
+    "repo": "bioFAM/MOFA2",
+    "path": "DESCRIPTION",
+    "ref": "0d07f924e7a38286c3d5a967adf546de8cf3d1ef",
+    "sha": "330f2d2c1adec1abecd63957bf952dd428261b72"
+  },
+  "mflic": {
+    "repo": "bioFAM/MOFA2",
+    "path": "LICENSE",
+    "ref": "0d07f924e7a38286c3d5a967adf546de8cf3d1ef",
+    "sha": "0a041280bd00a9d068f503b8ee7ce35214bd24a1"
+  },
+  "mogonet": {
+    "repo": "txWang/MOGONET",
+    "path": "models.py",
+    "ref": "9ed714f5c6f3e5a30178202e5d09d763fce67398",
+    "sha": "df1fbf44ce5c6777b8b07a2c3616298d4e289a5b"
+  },
+  "zph": {
+    "repo": "therneau/survival",
+    "ref": "360e9bed7292fd86b5934d9d5279d76817aedbaf",
+    "path": "R/plot.cox.zph.R",
+    "sha": "18b4cf913345a820db28f1e9c79eec0da608dc99"
+  },
+  "dzpct": {
+    "repo": "cvejic-group/lung",
+    "path": "scRNA-Seq/R_pipeline/Pct_stats_new.R",
+    "ref": "51a8997ebffc8a5b529736f45b71f06d16af31ac",
+    "sha": "1b3807b7cd7b4b92258eaea7fe631d40b570308a",
+    "host": "gitlab.com"
+  },
+  "dzclin": {
+    "repo": "cvejic-group/lung",
+    "path": "scRNA-Seq/R_pipeline/Plot_clinical.R",
+    "ref": "51a8997ebffc8a5b529736f45b71f06d16af31ac",
+    "sha": "5932297a63df1ba62557dc7b9ee613badd900f2a",
+    "host": "gitlab.com"
+  },
+  "dzdocs": {
+    "repo": "cvejic-group/lung",
+    "path": "scRNA-Seq/R_pipeline/README.md",
+    "ref": "51a8997ebffc8a5b529736f45b71f06d16af31ac",
+    "sha": "864ad8f27e6c4e90d258ae8d0b51b8415053c33e",
+    "host": "gitlab.com"
+  },
+  "mfqc": {
+    "repo": "bioFAM/MOFA2",
+    "path": "R/QC.R",
+    "ref": "0d07f924e7a38286c3d5a967adf546de8cf3d1ef",
+    "sha": "7484190fbbe57943aa954739080c00be6b432320"
+  }
+}
