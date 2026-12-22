@@ -98,10 +98,15 @@ def fig_study_design_v11():
     save(fig, "fig_study_design_v11")
 
 # ------------------------------------------------------------------------------------------------ 3.1
+def cpgs(d):
+    """Drop the SNP control probes (rs) that v7 tested among the CpGs and adjust the remaining P-values again."""
+    from scipy.stats import false_discovery_control
+    d = d[~d.index.str.match(r"rs\d+$")].copy(); d["adj.P.Val"] = false_discovery_control(d["P.Value"]); return d
+
 def fig_tumour_normal_volcano():
     rna = rd(V + "de_s18/paired_limma_trend_RNA.tsv", index_col=0); rna.index = rna.index.str.split("|").str[0]
     mir = rd(V + "de_s18/paired_limma_trend_miRNA.tsv", index_col=0); mir.index = mir.index.str.replace("hsa-", "")
-    dm = pd.read_csv(FZ + "analysis_mofa/DMP_tumour_vs_normal_paired_limma.csv", index_col=0)
+    dm = cpgs(pd.read_csv(FZ + "analysis_mofa/DMP_tumour_vs_normal_paired_limma.csv", index_col=0))
     spec = [(rna, "logFC", 1, "RNA (51 pairs)", "log$_2$ fold change", ("up", "down"), {"KRT6A": (10.6, 27.5), "KRT5": (10.6, 21), "SOX2": (10.6, 15.5), "TP63": (10.6, 12), "SFTPC": (-10.6, 24.2), "AGER": (-10.6, 29.8)}),
             (dm, "delta_beta", 0.2, "CpG methylation (40 pairs)", "Difference in β", ("gained", "lost"), {}),
             (mir, "logFC", 1, "microRNA (45 pairs)", "log$_2$ fold change", ("up", "down"), {"mir-205": (6.2, 17.6), "mir-210": (6.9, 20.3), "mir-144": (-4.6, 17.2), "mir-486": (-4.6, 10.2)})]

@@ -1,0 +1,11 @@
+quantity	value
+probes_tested_v7	4621
+snp_probes_removed	57
+cpgs_tested	4564
+cpgs_fdr05	4318
+cpgs_gained	2658
+cpgs_lost	1061
+mirna_pairs_v7	647
+mirna_pairs	642
+mirna_pairs_mirnas	58
+mirna_pairs_genes	358
