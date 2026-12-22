@@ -107,6 +107,10 @@ $PY workflow/stages/s40_batch_audit.py $V $P "$OUT/nrf2_labels.tsv" data/frozen/
 $RS_GO workflow/R/s46_go_themes.R "$OUT/enrichment_de.tsv" "$OUT/enrichment_factors.tsv" "$ROB/go_themes"
 $PY workflow/stages/s47_clinical_eda.py $V $P "$OUT/nrf2_labels.tsv" "$CLIN" "$OUT/v113/methylome_scores.tsv" "$ROB/clinical_eda" "$FIG"
 
+log "4b | review checks and v11.6 figure redraws (overwrite the v11.5 versions of the same figures)"
+$PY workflow/stages/s48_review_checks.py .
+$PY workflow/figures/figs_v116.py . "$FIG"
+
 log "5 | single source of truth and tests"
 $PY workflow/stages/s99_metrics_manifest.py "$OUT" $V data/frozen/project/tcga_nrf2_scores_cnv.tsv "$LUNG" results/metrics_manifest.json
 if [ -f config/canonical_numbers.tsv ]; then

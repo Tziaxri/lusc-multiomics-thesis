@@ -54,7 +54,7 @@ def apply_style(sizes=(BASE, SMALL, TICK)):
         "figure.dpi": 150, "savefig.dpi": 400, "savefig.bbox": "tight",
         "savefig.pad_inches": 0.02, "figure.facecolor": "white",
         "font.family": "sans-serif",
-        "font.sans-serif": ["Arial", "Helvetica", "DejaVu Sans"],
+        "font.sans-serif": ["Arial", "Liberation Sans", "Helvetica", "DejaVu Sans"],
         "font.size": b, "axes.titlesize": b, "axes.labelsize": b,
         "legend.fontsize": s, "xtick.labelsize": t, "ytick.labelsize": t,
         "axes.titleweight": "normal", "axes.titlelocation": "left",
