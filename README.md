@@ -39,7 +39,7 @@ run_v12.sh             complete run order (raw + data/frozen -> results/v12 -> t
 config/                local_paths.example.env, config.yaml (parameters, documentation), canonical_numbers.tsv (expected values),
                        progeny_human_top500.csv, r_s46_go_themes_packages.tsv
 src/lusc/              cohort.py (cohort rules), metrics.py (every quoted number), robustness.py (shared loaders), figstyle.py
-workflow/stages/       Python stages s00-s50, s99
+workflow/stages/       Python stages s00-s51, s99
 workflow/R/            R stages (limma, fgsea, annotation, survival, PH tests, GO themes)
 workflow/benchmark/    elastic-net and MOGONET runners
 workflow/figures/      figure scripts (counts read from pipeline tables); figs_v116.py redraws most of them
@@ -74,6 +74,7 @@ legacy/                scripts kept for provenance only (not run), each with a h
 | Robustness | `s39_fetch_gdc_aliquots.py` (optional), `robustness/prep_mofa.py`, `s40_batch_audit.py` | plate/TSS/year linkage, factor η² after biology adjustment, gPCA and DSC, plate-centred sensitivity |
 | Review checks | `s48_review_checks.py` | five purity measures, global subtype tests, paired model differences, classical-only intervals, Brier scores |
 | Corrections | `s49_corrections.py`, `s50_corrections_v119.py` | corrected CpG background, microRNA pairs and enrichment, CpG-only methylation summaries, factor 2 by gene, pack-years (`results/v12/robustness/corrections/`) |
+| Target genes | `s51_target_score_lists.py` | source of each of the 19 NRF2 target genes; target score with other gene lists (`results/v12/robustness/target_score/`) |
 | Backup | `R/s46_go_themes.R`, `s47_clinical_eda.py` | redundancy-reduced GO themes; clinical exploratory analysis (hypothesis-generating) |
 | All | `s99_metrics_manifest.py` | `results/metrics_manifest.json` |
 

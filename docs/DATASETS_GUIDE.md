@@ -41,8 +41,9 @@ last section.
 
 - MSigDB via msigdbr 26.1.0: GO Biological Process (7,538 sets), KEGG legacy (186 sets) and WikiPathways NRF2 pathway
   (WP_NRF2_PATHWAY), used for fgsea, over-representation and biomarker annotation.
-- 19 canonical NRF2 targets (glutathione, thioredoxin, NADPH, xenobiotic and efflux genes; Rojo de la Vega et al. 2018,
-  Taguchi and Yamamoto 2017), chosen in advance for the target score.
+- 19 NRF2 targets (glutathione, thioredoxin, NADPH, xenobiotic and efflux genes) for the target score. Twelve are named in Rojo de la
+  Vega et al. 2018 or Taguchi and Yamamoto 2017; the source of each gene is in `results/v12/robustness/target_score/target_gene_sources.tsv`.
+  An earlier version of this guide said the list was chosen in advance; no dated protocol shows this, so stage s51 tests other lists.
 - Illumina 450K annotation (IlluminaHumanMethylation450kanno.ilmn12.hg19) for CpG island context, gene region and CpG-to-gene mapping.
 - miRDB predicted microRNA targets (MSigDB C3 MIR:MIRDB via msigdbr 26.1.0; 2,377 sets, 372,038 pairs) for the microRNA-target analysis; precursors mapped to mature-microRNA sets by family.
 

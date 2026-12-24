@@ -84,3 +84,4 @@ Figs 1.7, 2.1, 3.1-3.9, 4.1-4.5, 5.1-5.5 and A.1-A.3 were drawn for this thesis 
 repository (run order in run_v12.sh), from the analysis tables except Fig. 1.7 and the lower part of Fig. 2.1, which are schematics.
 The curves of Fig. 4.5a were recovered from the vector artwork of v11.5. Fig. 1.7 (KEAP1-NRF2-CUL3 pathway) is an original schematic drawn
 after the descriptions in Taguchi & Yamamoto (2017) and Rojo de la Vega et al. (2018); no published image was reused.
+Sources of the target genes shown in it: results/v12/robustness/target_score/target_gene_sources.tsv.

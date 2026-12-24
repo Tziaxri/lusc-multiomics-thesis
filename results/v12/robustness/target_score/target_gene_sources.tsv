@@ -1,0 +1,20 @@
+gene	named_in_reviews_cited_to_v11_8	source	doi	evidence
+GCLC	True	Rojo de la Vega et al. 2018	10.1016/j.ccell.2018.03.022	review, names the gene as an NRF2 target or as part of an NRF2-regulated pathway
+GCLM	True	Rojo de la Vega et al. 2018	10.1016/j.ccell.2018.03.022	review, names the gene as an NRF2 target or as part of an NRF2-regulated pathway
+SLC7A11	True	Rojo de la Vega et al. 2018	10.1016/j.ccell.2018.03.022	review, names the gene as an NRF2 target or as part of an NRF2-regulated pathway
+TXN	True	Rojo de la Vega et al. 2018	10.1016/j.ccell.2018.03.022	review, names the gene as an NRF2 target or as part of an NRF2-regulated pathway
+TXNRD1	True	Tonelli et al. 2018	10.1089/ars.2017.7342	review, names the gene as regulated by NRF2
+SRXN1	False	Tonelli et al. 2018	10.1089/ars.2017.7342	review, names the gene as regulated by NRF2
+G6PD	True	Rojo de la Vega et al. 2018	10.1016/j.ccell.2018.03.022	review, names the gene as an NRF2 target or as part of an NRF2-regulated pathway
+PGD	True	Rojo de la Vega et al. 2018	10.1016/j.ccell.2018.03.022	review, names the gene as an NRF2 target or as part of an NRF2-regulated pathway
+TKT	True	Rojo de la Vega et al. 2018	10.1016/j.ccell.2018.03.022	review, names the gene as an NRF2 target or as part of an NRF2-regulated pathway
+TALDO1	True	Rojo de la Vega et al. 2018	10.1016/j.ccell.2018.03.022	review, names the gene as an NRF2 target or as part of an NRF2-regulated pathway
+ME1	True	Rojo de la Vega et al. 2018	10.1016/j.ccell.2018.03.022	review, names the gene as an NRF2 target or as part of an NRF2-regulated pathway
+NQO1	True	Rojo de la Vega et al. 2018	10.1016/j.ccell.2018.03.022	review, names the gene as an NRF2 target or as part of an NRF2-regulated pathway
+AKR1C1	True	Rojo de la Vega et al. 2018	10.1016/j.ccell.2018.03.022	review, names the gene as an NRF2 target or as part of an NRF2-regulated pathway
+AKR1C2	False	MacLeod et al. 2009	10.1093/carcin/bgp176	human keratinocytes: mRNA up 12- to 16-fold after KEAP1 knockdown
+AKR1C3	False	MacLeod et al. 2009	10.1093/carcin/bgp176	human keratinocytes: mRNA up 12- to 16-fold after KEAP1 knockdown
+AKR1B10	False	MacLeod et al. 2009	10.1093/carcin/bgp176	human keratinocytes: mRNA up 12- to 16-fold after KEAP1 knockdown
+ABCC1	False	Ji et al. 2013	10.1371/journal.pone.0063404	small cell lung cancer cells: NRF2 binds two promoter AREs, knockdown lowers MRP1; Adachi et al. 2007 (PMID 18038766) found little effect of NRF2 knockdown on ABCC1 induction in HepG2 cells
+ABCC2	False	Vollrath et al. 2006	10.1042/BJ20051518	NRF2 complexes bind an ARE of the mouse promoter; co-induced with GCLC in human HepG2 cells
+ABCC3	False	Mahaffey et al. 2009	10.1016/j.freeradbiomed.2009.03.023	human bronchial epithelial cells: NRF2 knockdown blocks induction; higher in KEAP1-mutant NSCLC lines

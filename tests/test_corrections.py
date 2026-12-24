@@ -47,3 +47,25 @@ def test_pack_years():
     y = pd.read_csv(O / "pack_years.tsv", sep="\t").set_index(["cohort", "rule"])
     assert y.loc[("eligible, valid OS", "never-smokers as 0"), ["median", "q1", "q3"]].tolist() == [45, 30, 63]
     assert y.loc[("eligible, valid OS", "smokers with a recorded value"), "median"] == 50 and (y.never_smokers.unique() == [18, 12]).all()
+
+
+TS = O.parent / "target_score"
+
+
+def test_target_gene_sources():
+    g = pd.read_csv(TS / "target_gene_sources.tsv", sep="\t")
+    assert len(g) == 19 and g.gene.is_unique and g.doi.str.startswith("10.").all() and g.named_in_reviews_cited_to_v11_8.sum() == 12
+    assert set(g.gene[~g.named_in_reviews_cited_to_v11_8]) == {"SRXN1", "AKR1C2", "AKR1C3", "AKR1B10", "ABCC1", "ABCC2", "ABCC3"}
+
+
+def test_target_score_lists():
+    s = pd.read_csv(TS / "target_score_lists.tsv", sep="\t").set_index("gene_list")
+    assert s.AUROC_mean.round(3).to_dict() == {"thesis_19": 0.914, "named_in_reviews_12": 0.913, "without_ABCC1_18": 0.915, "earlier_draft_14": 0.923, "earlier_draft_10": 0.921, "wikipathways_nrf2": 0.836}
+    assert [round(v, 3) for v in s.loc["thesis_19", ["dAUROC_vs_ENrna", "dENrna_lo", "dENrna_hi", "AUROC_within_classical"]]] == [0.001, -0.020, 0.022, 0.784]
+    assert [round(v, 3) + 0.0 for v in s.loc["named_in_reviews_12", ["dAUROC_vs_ENrna", "dENrna_lo", "dENrna_hi"]]] == [0.0, -0.024, 0.024]
+    assert [round(v, 3) for v in s.loc["wikipathways_nrf2", ["dAUROC_vs_ENrna", "dENrna_lo", "dENrna_hi"]]] == [-0.077, -0.125, -0.029] and s.n_used["wikipathways_nrf2"] == 136
+
+
+def test_target_score_leave_one_out():
+    x = pd.read_csv(TS / "target_score_leave_one_out.tsv", sep="\t")
+    assert len(x) == 19 and (round(x.AUROC_mean.min(), 3), round(x.AUROC_mean.max(), 3)) == (0.911, 0.917)
