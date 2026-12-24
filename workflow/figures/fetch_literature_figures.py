@@ -1,4 +1,5 @@
-"""Reproduced (third-party) figures of the thesis (v11.2): download, crop and verify.
+"""Reproduced (third-party) figures of the thesis: download, crop and verify six of the ten (Figs 1.4, 1.6, 2.2-2.5 of v11.9).
+Figs 1.1, 1.2, 1.3 and 1.5 were added by hand; docs/FIGURE_CREDITS.txt lists the source and sha256 of all ten.
 GitHub images are fetched at pinned commits and must match the recorded sha256 exactly. Figures from published articles are
 rendered from the publisher PDF (pdftoppm, 600 dpi) or extracted from it (pdfimages) and cropped with the recorded page
 fractions; because rasterisation can differ between poppler versions, their sha256 values are reported, not enforced.

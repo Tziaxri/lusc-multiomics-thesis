@@ -84,7 +84,6 @@ $PY $F/fig_tumour_normal_volcano.py "$OUT/de_s18" $DMP "$FIG" "$OUT/v113/inputs_
 $PY $F/fig_rna_de_detail.py "$OUT/v113" "$LUNG" "$FIG"
 $PY $F/fig_progeny.py $WS "$LUNG" config "$OUT/v113" "$FIG"
 $PY $F/fig_subtypes.py "$OUT/v113" "$LUNG" "$FIG"
-$PY $F/fig_methylome_landscape.py "$LUNG" $DMP "$OUT/cpg_annotation.tsv" "$OUT/v113" "$FIG"
 $PY $F/fig_mirna_landscape.py "$LUNG" "$OUT/de_s18" "$OUT/omics" "$OUT/v113" "$FIG"
 $PY $F/fig_mofa_views.py $WS "$LUNG" "$OUT" "$OUT/v113" "$FIG"
 $PY $F/fig_nrf2_benchmark.py "$OUT/bench_eval" "$FIG"
@@ -110,8 +109,10 @@ $PY workflow/stages/s47_clinical_eda.py $V $P "$OUT/nrf2_labels.tsv" "$CLIN" "$O
 log "4b | review checks, corrections and figure redraws (overwrite the v11.5 versions of the same figures)"
 $PY workflow/stages/s48_review_checks.py .
 $PY workflow/stages/s49_corrections.py .
+$PY workflow/stages/s50_corrections_v119.py . "$OUT/bench_data" "$LUNG" "$CLIN"
 $PY workflow/figures/figs_v116.py . "$FIG"
-$PY workflow/figures/fig_methylation_mirna_corrected.py . "$FIG/fig_methylation_mirna.pdf" "$FIG"
+$PY $F/fig_methylome_landscape.py "$LUNG" $DMP "$OUT/cpg_annotation.tsv" "$OUT/v113" "$ROB/corrections" "$FIG"
+$PY workflow/figures/fig_methylation_mirna_corrected.py . "$OUT/bench_data" "$FIG"
 
 log "5 | single source of truth and tests"
 $PY workflow/stages/s99_metrics_manifest.py "$OUT" $V data/frozen/project/tcga_nrf2_scores_cnv.tsv "$LUNG" results/metrics_manifest.json

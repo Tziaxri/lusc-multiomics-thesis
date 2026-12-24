@@ -1,9 +1,11 @@
-Figure credits and licences | thesis v11.3, 4 Dec 2026
+Figure credits and licences | thesis v11.9, 24 Dec 2026
 
-The thesis has 27 figures: 7 reproduced from tool repositories or published articles (A, B) and 20 original (C, D).
+The thesis has 34 figures: 10 reproduced from tool repositories, published articles or IARC (A, B, E) and 24 original (C, D).
+The same list is Appendix C of the thesis.
 Licences were checked against Crossref licence metadata and the licence statement printed in each article or repository.
 Every reproduced image is unchanged apart from cropping to the figure area; captions were rewritten for this thesis.
-workflow/figures/fetch_literature_figures.py downloads or crops all of them except Fig. 1.2 and checks the sha256 values below.
+workflow/figures/fetch_literature_figures.py downloads or crops six of the ten (Figs 1.4, 1.6, 2.2-2.5) and checks
+their sha256 values. Fig. 1.5 and the figures in E were added by hand.
 
 A. Figures taken from the GitHub repositories of the tools used
 1. Fig. 2.2 decoupler_mlm_github.png. Multivariate linear model used for PROGENy pathway activities.
@@ -22,14 +24,14 @@ A. Figures taken from the GitHub repositories of the tools used
    sha256 98bc14ba68038383eb974d8d05ad0c6dfbdcb8b7e3e4f5e064769e637e4deb6f
 
 B. Figures reproduced from published articles
-4. Fig. 1.1 tcga2012_lusc_fig2.png. Cancer Genome Atlas Research Network (2012) Nature 489:519-525, Fig. 2 (somatically altered
+4. Fig. 1.4 tcga2012_lusc_fig2.png. Cancer Genome Atlas Research Network (2012) Nature 489:519-525, Fig. 2 (somatically altered
    pathways: oxidative-stress response and squamous differentiation). doi:10.1038/nature11404. Licence: CC BY-NC-SA 3.0.
    Rendered from page 3 of the publisher PDF at 600 dpi and cropped to the figure (caption excluded).
    sha256 b5e2d3c6f12c61caa278de32e6b5ed1721f995183fb6ac703c07a3dc7f9b65b3
-5. Fig. 1.2 ballard2024_integration_fig2.png. Ballard JL et al. (2024) BioData Min 17, Fig. 2. doi:10.1186/s13040-024-00391-z.
+5. Fig. 1.5 ballard2024_integration_fig2.png. Ballard JL et al. (2024) BioData Min 17:38, Fig. 2. doi:10.1186/s13040-024-00391-z.
    Licence: CC BY 4.0. Unchanged since v10.
    sha256 6154a8007d71fc2b24b0673874ffdfc58158f2dae9e3a9277e9bc0262588f3ff
-6. Fig. 1.3 cantini2021_jdr_fig1.png. Cantini L et al. (2021) Nat Commun 12:124, Fig. 1 (joint dimensionality reduction and the
+6. Fig. 1.6 cantini2021_jdr_fig1.png. Cantini L et al. (2021) Nat Commun 12:124, Fig. 1 (joint dimensionality reduction and the
    TCGA benchmark that includes MOFA). doi:10.1038/s41467-020-20430-7. Licence: CC BY 4.0. Embedded image extracted from the PDF.
    sha256 9b9e99e412167f65608c13fbd991ffa04d4665ebe0a7f08e06f5bbd7b5998192
 7. Fig. 2.3 yoshihara2013_estimate_fig1.png. Yoshihara K et al. (2013) Nat Commun 4:2612, Fig. 1 (the ESTIMATE algorithm).
@@ -37,9 +39,26 @@ B. Figures reproduced from published articles
    sha256 dd1f46e191501322f7a5d1fb715760727b7095bb9f5201ea1d40e5833dcaf402
 Licences: https://creativecommons.org/licenses/by/4.0/ ; https://creativecommons.org/licenses/by-nc-sa/3.0/ ;
 https://opensource.org/license/bsd-3-clause ; https://www.gnu.org/licenses/lgpl-3.0
-Note on NC licences (Figs 1.1, 2.3): unchanged reproduction is allowed for non-commercial use with attribution, which covers an
+Note on NC licences (Figs 1.4, 2.3): unchanged reproduction is allowed for non-commercial use with attribution, which covers an
 academic thesis and its deposit in a university repository. Any commercial reuse of the thesis would need permission for these two
 figures or their removal.
+
+E. Figures that are not under an open licence (added in v11.9; permission not yet granted)
+8. Fig. 1.1 iarc2024_lung_incidence_map.pdf and iarc2024_lung_mortality_map.pdf. Cancer Today, GLOBOCAN 2024, data version 8 July 2026
+   (age-standardised rates, trachea, bronchus and lung, both sexes). https://gco.iarc.who.int/today, downloaded 23 December 2026.
+   Rights printed on the maps: International Agency for Research on Cancer, World Health Organization; (c) All Rights Reserved 2026.
+   IARC's terms (https://publications.iarc.who.int/Terms-Of-Use) allow educational or non-commercial use with limited circulation and
+   acknowledgement; wider circulation, and use of the logos shown on the maps, need written permission. Files unchanged.
+   sha256 2165cf4992471d646bfe72f48b07a88b5af7aec1269ea3c6f5bc9bd22c4663dc (incidence)
+   sha256 d5edd594b6b0a66a759ff8aaac0e05815d9b47770bf675f7ec07809a913dc4ab (mortality)
+9. Fig. 1.2 hendriks2024_nsclc_fig2.pdf. Hendriks LEL et al. (2024) Nat Rev Dis Primers 10:71, Fig. 2, p. 4.
+   doi:10.1038/s41572-024-00551-9. (c) Springer Nature Limited 2024, corrected publication 2025. Cropped to the figure area.
+   The figure contains histology and gross photographs; no separate credit for them was found in the article.
+   sha256 0f0bb0398545a5b93884de8183b063ddc868d6158f025a41b2053bf79b9211ee
+10. Fig. 1.3 chen2014_nsclc_fig2.pdf. Chen Z et al. (2014) Nat Rev Cancer 14:535-546, Fig. 2, p. 540. doi:10.1038/nrc3775.
+   (c) 2014 Macmillan Publishers Limited. All rights reserved. Cropped to the figure area.
+   A correction notice exists (doi:10.1038/nrc3931); its text has not been checked against this figure.
+   sha256 f47526fd4d471799352dda31d57cc473dac737fe66ea588375d5e22eb850c421
 
 Checked and not reproduced: GCN README figure (github.com/tkipf/gcn; shows graph-level batching, not the node classification used
 by MOGONET); fgsea README plot (a generic results table); PROGENy Fig. 1 (Schubert 2018; contains CC BY-SA Wikimedia components);
@@ -47,19 +66,21 @@ Leng 2022 Fig. 1 (generic benchmark schematic); Hoadley 2018, Sanchez-Vega 2018,
 needed); Campbell 2016 and Wilkerson 2010 (no open licence; cited only); Rappoport & Shamir 2018 (CC BY-NC 4.0; cited only).
 Removed in v11 for length: Finotello & Eduati 2018, Schubert 2018, Salcher 2022 LuCA.
 
-D. Original figures whose design follows a tool's own plotting code or a published figure (v11.3; all drawn from this thesis's data)
+D. Original figures whose design follows a tool's own plotting code or a published figure (all drawn from this thesis's data)
 Fig. 3.2  fig_rna_de_detail: panels a-b follow limma's plotSA and plotMA (limma user guide; Ritchie et al. 2015); panel c follows the
           ComplexHeatmap convention of an annotated, row-scaled heatmap. Model refit: workflow/R/s36_limma_diagnostics.R.
 Fig. 3.3  fig_enrichment_de, panels c-f: running-score curves from fgsea::plotEnrichmentData, the data behind fgsea::plotEnrichment
           (github.com/ctlab/fgsea; Korotkevich et al.). workflow/R/s37_fgsea_curves.R.
 Fig. 3.4  fig_progeny: PROGENy pathway activities by the decoupler multivariate linear model (saezlab/progeny, saezlab/decoupler-py).
-Fig. 3.5  fig_subtypes: layout of TCGA (2012) Nature 489:519, Fig. 3 (subtypes with genomic tracks); subtype design of Wilkerson et al. (2010)
+Fig. 3.5  fig_subtypes: layout of TCGA (2012) Nature 489:519, Fig. 3 (subtypes with genomic tracks); panel b shows the subtype
+          proportions as stacked bars; subtype design of Wilkerson et al. (2010)
           Clin Cancer Res 16:4864 (cited only; no image reused). GISTIC2/MC3 calls from the cBioPortal API (stage s35).
 Fig. 3.6  fig_methylome_landscape: beta-density panel as in minfi's densityPlot; scores from workflow/stages/s38_methylome_scores.py.
 Fig. 3.8  fig_mirna_landscape: bipartite microRNA-target network drawn with networkx.
 Fig. 4.4  fig_mofa_views: panel a follows MOFA2's plot_data_overview (github.com/bioFAM/MOFA2).
 
 C. Original figures
-Figs 1.4, 2.1, 3.1-3.9, 4.1-4.4 and 5.1-5.5 were generated for this thesis from the analysis tables, one script per figure in
-workflow/figures of the code repository (run order in run_v11.sh). Fig. 1.4 (KEAP1-NRF2-CUL3 pathway) is an original schematic drawn
+Figs 1.7, 2.1, 3.1-3.9, 4.1-4.5, 5.1-5.5 and A.1-A.3 were drawn for this thesis with the scripts in workflow/figures of the code
+repository (run order in run_v12.sh), from the analysis tables except Fig. 1.7 and the lower part of Fig. 2.1, which are schematics.
+The curves of Fig. 4.5a were recovered from the vector artwork of v11.5. Fig. 1.7 (KEAP1-NRF2-CUL3 pathway) is an original schematic drawn
 after the descriptions in Taguchi & Yamamoto (2017) and Rojo de la Vega et al. (2018); no published image was reused.

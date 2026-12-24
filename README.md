@@ -1,12 +1,13 @@
-# Multi-omic integration of LUSC — analysis code v7 (thesis v11.5)
+# Multi-omic integration of LUSC — analysis code v7.1 (thesis v11.9)
 
 Code for the MSc thesis *Multi-Omic Integration of Lung Squamous Cell Carcinoma* (C. Tziastas, MSc in Applied Bioinformatics,
 Aristotle University of Thessaloniki, 2026).
 
-One cohort (TCGA-LUSC, Rappoport & Shamir benchmark release: RNA, 5,000 CpGs, microRNA) is analysed in three parts: single-omic
+One cohort (TCGA-LUSC, Rappoport & Shamir benchmark release: RNA, 5,000 methylation probes of which 4,935 are CpGs, microRNA) is analysed in three parts: single-omic
 analyses of each layer, MOFA2 integration, and a KEAP1–NRF2–CUL3 case study (MC3 mutations and GISTIC2 copy number of *NFE2L2*,
 *KEAP1*, *CUL3*) that compares elastic net, MOGONET and a 19-gene target score. Version 7 makes the thesis rebuildable from the raw
-release plus a small set of frozen upstream outputs, adds robustness analyses, and checks every quoted number with tests.
+release plus a small set of frozen upstream outputs, adds robustness analyses, and checks the quoted numbers with tests. Version 7.1 adds review checks and corrects some v7 values without
+overwriting the v7 tables; branch `final-v11.9` adds the last corrections (see `docs/CODE_v7.1.md`).
 
 ## Quick start
 
@@ -38,15 +39,15 @@ run_v12.sh             complete run order (raw + data/frozen -> results/v12 -> t
 config/                local_paths.example.env, config.yaml (parameters, documentation), canonical_numbers.tsv (expected values),
                        progeny_human_top500.csv, r_s46_go_themes_packages.tsv
 src/lusc/              cohort.py (cohort rules), metrics.py (every quoted number), robustness.py (shared loaders), figstyle.py
-workflow/stages/       Python stages s00-s47, s99
+workflow/stages/       Python stages s00-s50, s99
 workflow/R/            R stages (limma, fgsea, annotation, survival, PH tests, GO themes)
 workflow/benchmark/    elastic-net and MOGONET runners
-workflow/figures/      one script per thesis figure (counts read from pipeline tables)
+workflow/figures/      figure scripts (counts read from pipeline tables); figs_v116.py redraws most of them
 workflow/robustness/   MOFA2 reconstruction (sensitivity check only)
 data/frozen/           frozen upstream outputs with PROVENANCE.md;  data/verification/  blob IDs and reference tables
 results/v11/           cached benchmark predictions and v11 tables;  results/v12/  output of run_v12.sh
 results/metrics_manifest.json   observed value, precision, source file and SHA-256 of every number
-tests/                 test_headline_numbers.py, test_cohort.py, test_progeny.R
+tests/                 test_headline_numbers.py, test_cohort.py, test_corrections.py, test_progeny.R
 legacy/                scripts kept for provenance only (not run), each with a header saying why
 ```
 
@@ -71,6 +72,8 @@ legacy/                scripts kept for provenance only (not run), each with a h
 | Robustness | `s41_survival_endpoints.py` | OS/DSS/DFI/PFI (TCGA-CDR), causes of death, cause-specific hazards, subtype and factor models per endpoint |
 | Robustness | `s42_ph_diagnostics.py` + `R/s42_ph_tests.R` | Schoenfeld tests, stage-stratified and time-split models, functional form, influence |
 | Robustness | `s39_fetch_gdc_aliquots.py` (optional), `robustness/prep_mofa.py`, `s40_batch_audit.py` | plate/TSS/year linkage, factor η² after biology adjustment, gPCA and DSC, plate-centred sensitivity |
+| Review checks | `s48_review_checks.py` | five purity measures, global subtype tests, paired model differences, classical-only intervals, Brier scores |
+| Corrections | `s49_corrections.py`, `s50_corrections_v119.py` | corrected CpG background, microRNA pairs and enrichment, CpG-only methylation summaries, factor 2 by gene, pack-years (`results/v12/robustness/corrections/`) |
 | Backup | `R/s46_go_themes.R`, `s47_clinical_eda.py` | redundancy-reduced GO themes; clinical exploratory analysis (hypothesis-generating) |
 | All | `s99_metrics_manifest.py` | `results/metrics_manifest.json` |
 
@@ -82,7 +85,7 @@ legacy/                scripts kept for provenance only (not run), each with a h
 also checks the value printed in thesis v11.4. One claim is a known correction: the Figure 3.5 note prints SOX2 amplification in 66%
 of classical tumours, but the data give 127/194 = 65.5% (65%). `canonical_numbers.tsv` is written once from a reviewed run
 (`s99_metrics_manifest.py ... --init-canonical`); later runs only compare against it, so any numeric drift fails the tests.
-`test_cohort.py` checks the cohort rules; `test_progeny.R` checks the PROGENy implementation against fixtures.
+`test_corrections.py` checks the values corrected after v7; `test_cohort.py` checks the cohort rules; `test_progeny.R` checks the PROGENy implementation against fixtures.
 
 ## Environments
 

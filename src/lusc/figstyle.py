@@ -14,6 +14,7 @@ from __future__ import annotations
 import os
 import numpy as np
 import matplotlib as mpl
+import matplotlib.font_manager  # noqa: F401  (mpl.font_manager)
 import matplotlib.pyplot as plt
 
 # ---- physical sizes ---------------------------------------------------------
@@ -21,6 +22,7 @@ MM = 1 / 25.4
 W1 = 89 * MM          # single column
 W15 = 136 * MM        # 1.5 column
 W2 = 183 * MM         # double column
+WTEXT = 160 * MM      # text width of the thesis page
 
 BASE, SMALL, TICK = 8.0, 7.0, 6.0
 GREY = "#4D4D4D"
@@ -75,6 +77,41 @@ def apply_style(sizes=(BASE, SMALL, TICK)):
         "errorbar.capsize": 1.8, "patch.linewidth": 0.5,
         "pdf.fonttype": 42, "ps.fonttype": 42, "svg.fonttype": "none",
     })
+
+
+# ---- thesis pages (v11.9) ----------------------------------------------------
+def thesis_figure(height):
+    """Figure at the thesis text width, saved uncropped, so type prints at its nominal size.
+
+    Returns the figure and box(x, y, w, h), which adds axes from inches measured from the top left corner.
+    """
+    have = {f.name for f in mpl.font_manager.fontManager.ttflist}
+    face = next((f for f in mpl.rcParams["font.sans-serif"] if f in have), "DejaVu Sans")
+    mpl.rcParams.update({"savefig.bbox": "standard", "mathtext.fontset": "custom", "mathtext.rm": face,
+                         "mathtext.it": f"{face}:italic", "mathtext.sf": f"{face}:italic", "mathtext.bf": f"{face}:bold"})
+    fig = plt.figure(figsize=(WTEXT, height))
+
+    def box(x, y, w, h, **k):
+        return fig.add_axes((x / WTEXT, 1 - (y + h) / height, w / WTEXT, h / height), **k)
+    return fig, box
+
+
+def panel_letters(fig, panels):
+    """Bold letters level with the top of each panel title; panels = [(axes, letter, x in inches from the left)]."""
+    fig.canvas.draw(); r = fig.canvas.get_renderer(); inv = fig.transFigure.inverted()
+    for ax, letter, x in panels:
+        top = ax._left_title.get_window_extent(r).transformed(inv).y1
+        fig.text(x / fig.get_figwidth(), top + 0.001, letter, fontsize=9.5, fontweight="bold", va="top", ha="left")
+
+
+def gene(symbol):
+    """Gene symbol in italics inside upright text (the sf slot is italic here, because mathtext keeps digits upright in \\it)."""
+    return f"$\\mathsf{{{symbol}}}$"
+
+
+def signed(text):
+    """Typographic minus sign for numbers formatted in Python."""
+    return str(text).replace("-", "\u2212")
 
 
 # ---- panel primitives -------------------------------------------------------

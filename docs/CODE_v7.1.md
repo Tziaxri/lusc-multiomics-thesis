@@ -1,4 +1,4 @@
-# Code v7.1 (22 December 2026): review checks, corrections and figures for thesis v11.7 and v11.8
+# Code v7.1 (22 December 2026): review checks, corrections and figures for thesis v11.7 to v11.9
 
 This branch starts from code v7 (`8eda7fb`). It adds checks requested by a review of the thesis and redraws figures. It does not refit MOFA2, MOGONET or the elastic nets, and it does not overwrite the v7 result tables.
 
@@ -16,10 +16,21 @@ Stage `workflow/stages/s49_corrections.py` corrects two v7 results from the save
 - The 4,621 methylation probes tested in v7 include 57 SNP control probes (`rs` identifiers). Without them, 4,564 CpGs were tested. The counts of gained (2,658) and lost (1,061) CpGs do not change. The odds ratio of gained CpGs for islands is 3.96 (95% CI 3.49 to 4.50) instead of 4.13. The limma fit was not repeated.
 - `s33_mirna_targets.py` mixed two standard-deviation conventions, which made every rank correlation too large by sqrt(329/328), or 0.15%. After correction 642 candidate pairs remain instead of 647.
 
-`fig_methylation_mirna_corrected.py` redraws panels a and b of Figure 3.7 and keeps the v7 artwork of panels c to f, which need the raw benchmark matrices.
+For v11.8, `fig_methylation_mirna_corrected.py` redrew panels a and b of Figure 3.7 and kept the v7 artwork of panels c to f. Since v11.9 it draws all six panels from tables.
 
 The branch `codex/lusc-v11-6-thesis` (pull request 1) is a separate analysis that refits the models concerned. It gives the same corrected values. Its file names also use `v116`, but its outputs are independent of this branch.
 
+## Added and corrected for thesis v11.9 (branch `final-v11.9`, 24 December 2026)
+
+Stage `workflow/stages/s50_corrections_v119.py` writes six more tables to `results/v12/robustness/corrections/`:
+
+- `mirna_target_control.tsv`: the microRNA target-enrichment tests with the corrected correlations. mir-429 (odds ratio 2.10) and mir-200b remain the only two with q < 0.05.
+- `beta_density.tsv`, `mofa_methylation_rho.tsv`, `mofa_cpg_context.tsv`: methylation summaries over the 4,935 CpGs, without the 65 SNP control probes.
+- `factor2_by_gene.tsv`: the adjusted factor 2 difference for *NFE2L2*, *KEAP1* and *CUL3* separately, with intervals.
+- `pack_years.tsv`: medians among smokers, because the v7 table counts lifelong non-smokers as 0.
+
+Figures 3.2, 3.5, 3.6, 3.7, 4.4 and 5.5 were redrawn. `run_v12.sh` step 4b runs the new stage before the figures.
+
 ## Check
 
-`LUSC_RESULTS=results/v12 pytest tests`: 481 passed, 14 skipped. The full `run_v12.sh` was not rerun from the raw benchmark matrices for v7.1.
+`LUSC_RESULTS=results/v12 pytest tests`: 485 passed, 14 skipped (v7.1: 481 passed, 14 skipped). The skipped tests need the raw benchmark files. The full `run_v12.sh` was not rerun from the raw benchmark matrices for v7.1 or v11.9.

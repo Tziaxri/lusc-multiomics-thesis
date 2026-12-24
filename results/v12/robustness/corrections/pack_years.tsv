@@ -1,0 +1,5 @@
+cohort	rule	patients	never_smokers	median	q1	q3	n_used
+eligible, valid OS	never-smokers as 0	487	18	45.0	30.0	63.0	432
+eligible, valid OS	smokers with a recorded value	487	18	50.0	30.5625	64.75	414
+three views, valid OS	never-smokers as 0	334	12	47.5	30.0	60.0	294
+three views, valid OS	smokers with a recorded value	334	12	50.0	34.25	64.5	282

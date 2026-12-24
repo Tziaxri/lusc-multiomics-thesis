@@ -243,14 +243,15 @@ def fig_mofa_views():
         ax.text(500, i, f"{n} tumours, {d:,} features", va="center", fontsize=T)
     ax.set_xlim(0, 494); ax.set_ylim(2.5, -0.5); ax.set_yticks(range(3)); ax.set_yticklabels(["RNA", "Methylation", "microRNA"]); ax.tick_params(axis="y", length=0); ax.set_xticks([0, 339, 494]); ax.spines["left"].set_visible(False)
     ax.set_xlabel("Tumours: 339 have all three assays; the other 155 enter through those they have", labelpad=1); ax.set_title("Data used by the model")
-    ax = fig.add_axes((0.165, 0.555, 0.395, 0.18)); b = ax; rows = [("island_hyper", "Island gain score"), ("opensea_hypo", "Open-sea lost sites"), ("mean_beta_all", "Mean β, 5,000 CpGs")]
-    M = np.array([[stats.spearmanr(D.loc[SM.index, f], SM[c])[0] for f in FF] for c, _ in rows]); im = heat(ax, M, 1, [[neg(f"{v:.2f}").replace("0.", ".", 1) if abs(v) >= .3 else "" for v in r] for r in M], fs=6)
+    ax = fig.add_axes((0.165, 0.555, 0.395, 0.18)); b = ax; rows = [("island_hyper", "Island gain score"), ("opensea_hypo", "Open-sea lost sites"), ("mean_beta_cpgs", "Mean β, all CpGs")]
+    RH = rd(RB + "corrections/mofa_methylation_rho.tsv", index_col=0); M = RH.loc[[c for c, _ in rows], FF].values;   # stage s50: 4,935 CpGs, SNP control probes removed
+    im = heat(ax, M, 1, [[neg(f"{v:.2f}").replace("0.", ".", 1) if abs(v) >= .3 else "" for v in r] for r in M], fs=6)
     ax.set_yticks(range(3)); ax.set_yticklabels([r[1] for r in rows]); ax.set_xticks(range(13)); ax.set_xticklabels(FL, fontsize=6); boldstable(ax.get_xticklabels()); ax.set_title("Factors and methylation summaries")
     cb = fig.colorbar(im, cax=fig.add_axes((0.245, 0.497, 0.235, 0.012)), orientation="horizontal", ticks=[-1, 0, 1]); cb.set_label("Spearman ρ, 368 tumours (values: |ρ| ≥ 0.3)", labelpad=1); cb.outline.set_visible(False)
     ax = fig.add_axes((0.665, 0.475, 0.325, 0.26)); c = ax; dd = SM.join(D)
     for k in ORD: m = dd.subtype == k; ax.scatter(dd.Factor3[m], dd.island_hyper[m], s=5, color=SUB[k], alpha=0.65, lw=0, label=k, rasterized=True)
     ax.set_xticks([-2, -1, 0, 1, 2]); ax.set_xlabel("F3 score (F3 recurs in 6 of 9 refits)"); ax.set_ylabel("Island gain score (mean β)"); ax.legend(loc="lower left", markerscale=1.6, handletextpad=0.1); ax.set_title("F3 is the island-methylation axis"); ax.text(0.98, 0.98, neg(f"ρ = {stats.spearmanr(dd.Factor3, dd.island_hyper)[0]:.2f}"), transform=ax.transAxes, ha="right", va="top")
-    ax = fig.add_axes((0.145, 0.085, 0.36, 0.275)); d_ = ax; con = RM["context"].replace({"OpenSea": "Open sea"}); bars = [("All 5,000", con)]
+    ax = fig.add_axes((0.145, 0.085, 0.36, 0.275)); d_ = ax; RM = RM[~RM.index.str.match(r"rs\d+$")]; con = RM["context"].replace({"OpenSea": "Open sea"}); bars = [(f"All {len(RM):,}", con)]
     for f in (1, 2, 3): r = RM[f"Factor{f}"]; bars += [(f"F{f} positive", con[r.nlargest(100).index]), (f"F{f} negative", con[r.nsmallest(100).index])]
     yy = [0, 1.3, 2.2, 3.4, 4.3, 5.5, 6.4]; left = np.zeros(7)
     for k, cc in CTX.items(): v = np.array([100 * (x == k).mean() for _, x in bars]); ax.barh(yy, v, left=left, color=cc, height=0.78, label=k); left += v
