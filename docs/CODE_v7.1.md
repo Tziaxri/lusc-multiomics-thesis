@@ -35,8 +35,10 @@ Stage `workflow/stages/s51_target_score_lists.py` checks the 19-gene NRF2 target
 - repeats the evaluation with other lists (`target_score_lists.tsv`): AUROC 0.914 for the 19 genes, 0.913 for the 12 named in the reviews, 0.921 and 0.923 for two lists of earlier drafts, 0.836 for the WikiPathways NRF2 set;
 - leaves out one gene at a time (`target_score_leave_one_out.tsv`): 0.911 to 0.917.
 
+Stage `workflow/stages/s52_target_gene_expression.py` tests each of the 19 genes in the 476 sequenced tumours (`target_gene_expression.tsv`, same folder). It first reproduces the saved target score of every tumour. All 19 genes are higher in NRF2-altered tumours, also after adjustment for subtype and ESTIMATE purity (all q <= 0.021). This is an association; NRF2 binding was not measured.
+
 Figures 3.2, 3.5, 3.6, 3.7, 4.4 and 5.5 were redrawn. `run_v12.sh` step 4b runs the new stages before the figures.
 
 ## Check
 
-`LUSC_RESULTS=results/v12 pytest tests`: 488 passed, 14 skipped (v7.1: 481 passed, 14 skipped). The skipped tests need the raw benchmark files. The full `run_v12.sh` was not rerun from the raw benchmark matrices for v7.1 or v11.9.
+`LUSC_RESULTS=results/v12 pytest tests`: 489 passed, 14 skipped (v7.1: 481 passed, 14 skipped). The skipped tests need the raw benchmark files. The full `run_v12.sh` was not rerun from the raw benchmark matrices for v7.1 or v11.9.

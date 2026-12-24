@@ -57,7 +57,8 @@ E. Figures that are not under an open licence (added in v11.9; permission not ye
    sha256 0f0bb0398545a5b93884de8183b063ddc868d6158f025a41b2053bf79b9211ee
 10. Fig. 1.3 chen2014_nsclc_fig2.pdf. Chen Z et al. (2014) Nat Rev Cancer 14:535-546, Fig. 2, p. 540. doi:10.1038/nrc3775.
    (c) 2014 Macmillan Publishers Limited. All rights reserved. Cropped to the figure area.
-   A correction notice exists (doi:10.1038/nrc3931); its text has not been checked against this figure.
+   An erratum of 19 March 2015 (doi:10.1038/nrc3931) corrects the legend, not the drawing: adenocarcinomas are thought to arise from more
+   distal, not proximal, airway cells. The legend is not reproduced here, and the thesis text and caption already agree with the erratum.
    sha256 f47526fd4d471799352dda31d57cc473dac737fe66ea588375d5e22eb850c421
 
 Checked and not reproduced: GCN README figure (github.com/tkipf/gcn; shows graph-level batching, not the node classification used

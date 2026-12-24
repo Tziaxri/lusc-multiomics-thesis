@@ -111,6 +111,7 @@ $PY workflow/stages/s48_review_checks.py .
 $PY workflow/stages/s49_corrections.py .
 $PY workflow/stages/s50_corrections_v119.py . "$OUT/bench_data" "$LUNG" "$CLIN"
 $PY workflow/stages/s51_target_score_lists.py . "$OUT/bench_data"
+$PY workflow/stages/s52_target_gene_expression.py . "$RNA"
 $PY workflow/figures/figs_v116.py . "$FIG"
 $PY $F/fig_methylome_landscape.py "$LUNG" $DMP "$OUT/cpg_annotation.tsv" "$OUT/v113" "$ROB/corrections" "$FIG"
 $PY workflow/figures/fig_methylation_mirna_corrected.py . "$OUT/bench_data" "$FIG"

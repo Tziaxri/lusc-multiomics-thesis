@@ -69,3 +69,12 @@ def test_target_score_lists():
 def test_target_score_leave_one_out():
     x = pd.read_csv(TS / "target_score_leave_one_out.tsv", sep="\t")
     assert len(x) == 19 and (round(x.AUROC_mean.min(), 3), round(x.AUROC_mean.max(), 3)) == (0.911, 0.917)
+
+
+def test_target_gene_expression():
+    e = pd.read_csv(TS / "target_gene_expression.tsv", sep="\t").set_index("gene")
+    assert len(e) == 19 and (e.n_altered == 145).all() and (e.n_wild_type == 331).all()
+    assert (e.diff_log2 > 0).all() and (e.subtype_lo > 0).all() and (e.subtype_purity_lo > 0).all() and (e[["q", "q_subtype", "q_subtype_purity"]] < 0.05).all().all()
+    c = ["diff_subtype_purity", "subtype_purity_lo", "subtype_purity_hi"]
+    assert e.diff_subtype_purity.idxmin() == "ABCC1" and e.loc["ABCC1", c].round(2).tolist() == [0.32, 0.05, 0.58] and round(e.q_subtype_purity.max(), 3) == 0.021
+    assert e.diff_subtype_purity.idxmax() == "ABCC2" and e.loc["ABCC2", c].round(2).tolist() == [2.39, 1.72, 3.07]
